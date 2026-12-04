@@ -1,7 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T14:28:49Z",
+  "generatedAt": "2026-12-04T14:13:04Z",
   "editions": [
+    {
+      "id": "wf_2026_12_04",
+      "revision": 1,
+      "publishedAt": "2026-12-04T14:15:00Z",
+      "displayDate": "December 4, 2026",
+      "title": "Watchfront Weekly Brief — November 27–December 4, 2026",
+      "edition": "Weekly Intelligence Brief",
+      "pageCount": 10,
+      "manifestPath": "archive/editions/wf_2026_12_04-r1/brief.json",
+      "manifestSHA256": "6b37c3d823d2ef5a558f140122d4d780fe04eb9f94c78d7ce38d6836008d8314"
+    },
     {
       "id": "wf_2026_11_22",
       "revision": 1,
