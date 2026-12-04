@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
- "id": "wf_2026_11_22",
+ "id": "wf_2026_12_04",
  "revision": 1,
- "publishedAt": "2026-11-23T14:28:00Z",
- "displayDate": "November 22, 2026",
- "coveragePeriod": "November 15–22, 2026",
+ "publishedAt": "2026-12-04T14:15:00Z",
+ "displayDate": "December 4, 2026",
+ "coveragePeriod": "November 27–December 4, 2026",
  "edition": "Weekly Intelligence Brief",
- "title": "Watchfront Weekly Brief — November 15–22, 2026",
+ "title": "Watchfront Weekly Brief — November 27–December 4, 2026",
  "width": 1200,
  "height": 1900,
  "pages": [
@@ -14,20 +14,20 @@
    "id": "cover",
    "title": "WEEKLY BRIEF",
    "kind": "cover",
-   "imagePath": "brief-2026-11-22-01-cover.png",
+   "imagePath": "brief-2026-12-04-01-cover.png",
    "bundleAsset": "",
-   "sha256": "ba91de44cfd70bed7308ecf96c9d5839d0efc95a0324292fe6ad2ac85f137023",
-   "accessibleText": "WEEKLY BRIEF\n\n15 – 22 NOVEMBER 2026",
+   "sha256": "71768afecd837d35a6756cac9e61361e61893bf8bbda6b6f92d1fded73e32a08",
+   "accessibleText": "WEEKLY BRIEF\n\n27 NOV – 4 DEC 2026",
    "links": []
   },
   {
    "id": "overview",
-   "title": "KEY DEVELOPMENTS, 15–22 NOVEMBER",
+   "title": "KEY DEVELOPMENTS, 27 NOVEMBER–4 DECEMBER",
    "kind": "story",
-   "imagePath": "brief-2026-11-22-02-overview.png",
+   "imagePath": "brief-2026-12-04-02-overview.png",
    "bundleAsset": "",
-   "sha256": "f0a1990705d632a540ea19e9d6a32d418f6ee5eb39b70d9f7be8f0927777c7e6",
-   "accessibleText": "REPORTING CUTOFF: 22 NOV 2026, 17:00 UTC\n\nKEY DEVELOPMENTS, 15–22 NOVEMBER\n\nA U.S. strike on Iran's Qeshm Island drew Iranian drone attacks on a U.S.-hosting air base in Kuwait and on Bahrain. Ukraine collapsed part of the Crimean Bridge while Russia hit Kyiv's bridges. [1][2][3]\n\nTrump, Xi and Putin met in Shenzhen without a deal on Ukraine or Iran. Houthi forces pressed toward Aden. The World Court found Myanmar responsible for genocide against the Rohingya. [4][5][6]\n\nA week of unrelated U.S. system failures, with no evidence of an attack, showed how few providers can halt national services. Courts handled new state-directed plot and espionage cases. [7][8]\n\nDevelopments after the reporting cutoff may not be included.",
+   "sha256": "d3ba1ada6674f37ad8c919f1b3206349c0420c39880ada9566997b36202674f1",
+   "accessibleText": "REPORTING CUTOFF: 4 DEC 2026, 14:00 UTC\n\nKEY DEVELOPMENTS, 27 NOVEMBER–4 DECEMBER\n\nA cyberattack disrupted UK benefit services and Woolworths disclosed a breach of a 14-million-record database; nothing shows the incidents are linked. [1][2]\n\nEstonia suspended road crossings with Russia over alleged sabotage, Poland pressed NATO to intercept Russian missiles over Ukraine, and satellite imagery showed Russian construction near Finland. [3][4][5]\n\nBritain wrote to its Strategic Reserve, saying the letters were not a call-up. Iran claimed tankers struck mines in Hormuz, and Russia struck Ukraine's grid and cities and said it targeted ships bound for Odesa. [6][7][8]\n\nSpecial rolling-week edition. Developments after the cutoff may not be included.",
    "links": [
     {
      "id": "citation_1",
@@ -112,13 +112,13 @@
    ]
   },
   {
-   "id": "gulf",
-   "title": "IRAN WIDENS GULF ATTACKS AFTER U.S. STRIKE ON QESHM",
+   "id": "cyber",
+   "title": "CYBERATTACKS HIT UK BENEFITS AND WOOLWORTHS",
    "kind": "story",
-   "imagePath": "brief-2026-11-22-03-gulf.png",
+   "imagePath": "brief-2026-12-04-03-cyber.png",
    "bundleAsset": "",
-   "sha256": "dd755de467b87388f035dff1abe650d79fd81d28c4b02a7e42817ec40241d32f",
-   "accessibleText": "KUWAIT AND BAHRAIN REPEL IRANIAN DRONES\n\nIRAN WIDENS GULF ATTACKS AFTER U.S. STRIKE ON QESHM\n\nThe United States struck an Iranian missile launch site on Qeshm Island, calling it self-defense after an Iranian drone attack on a U.S. radar at Bahrain's Sheikh Isa air base. Iranian officials said the strike caused no serious damage. [9][10]\n\nOn 18 November Iran targeted an air base in Kuwait that hosts U.S. forces and launched several attacks on Bahrain. Kuwait activated its air defenses against drones for the first time since early September; both countries said they repelled the attacks. [11][1]\n\nPresident Trump said Tehran may be working on chemical or biological weapons; no evidence for the claim has been published. [12]\n\nAssessment: Each side presents its strikes as defensive, lowering the threshold for repeated exchanges that expose Gulf bases, shipping and energy sites. Indicators: attacks on energy sites or shipping, new U.S. deployments, and casualties at a host-nation base.",
+   "sha256": "7fa3b571998f01ca79a0b5a155c410e24d2d365c84055a5dfad339aa1d8d381d",
+   "accessibleText": "TWO SEPARATE INCIDENTS, NO EVIDENCE OF A LINK\n\nCYBERATTACKS HIT UK BENEFITS AND WOOLWORTHS\n\nThe UK Department for Work and Pensions took online services offline at the end of November and later confirmed a cyberattack. The disruption hit Universal Credit, PIP and State Pension services. The department said it had no evidence of customer data loss and was working with the National Cyber Security Centre. [9][1]\n\nOn 4 December Woolworths said criminals had accessed a customer database of about 14 million Australian records, including names, birth dates, addresses, contact details and Everyday Rewards card numbers. It said card details, bank details and passwords were not affected and that it had received no ransom demand. [2][10][11]\n\nStill unknown: how the DWP systems were breached, who was responsible, and how many Woolworths customers were actually affected; the 14 million figure describes the database, not confirmed victims. [10]\n\nAssessment: Neither incident has been attributed, and nothing indicates coordination or state direction. Together they show how a single intrusion can halt services that millions depend on. Indicators: full restoration of DWP services, a confirmed Woolworths victim count, and regulator findings.",
    "links": [
     {
      "id": "citation_9",
@@ -131,10 +131,30 @@
      }
     },
     {
+     "id": "citation_1",
+     "sourceNumber": 1,
+     "rect": {
+      "x": 0.165,
+      "y": 0.8831578947368421,
+      "width": 0.08333333333333333,
+      "height": 0.031578947368421054
+     }
+    },
+    {
+     "id": "citation_2",
+     "sourceNumber": 2,
+     "rect": {
+      "x": 0.26,
+      "y": 0.8831578947368421,
+      "width": 0.08333333333333333,
+      "height": 0.031578947368421054
+     }
+    },
+    {
      "id": "citation_10",
      "sourceNumber": 10,
      "rect": {
-      "x": 0.165,
+      "x": 0.355,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
@@ -144,17 +164,29 @@
      "id": "citation_11",
      "sourceNumber": 11,
      "rect": {
-      "x": 0.26046875,
+      "x": 0.45046875,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
-    },
+    }
+   ],
+   "story": "cyber"
+  },
+  {
+   "id": "estonia",
+   "title": "ESTONIA SUSPENDS ROAD CROSSINGS WITH RUSSIA",
+   "kind": "story",
+   "imagePath": "brief-2026-12-04-04-estonia.png",
+   "bundleAsset": "",
+   "sha256": "d2aa6f9d820f2bf48f31552f085540a12d7362ef3e7bd236fd3d5f2cf11e90bf",
+   "accessibleText": "TALLINN CITES RUSSIAN SABOTAGE\n\nESTONIA SUSPENDS ROAD CROSSINGS WITH RUSSIA\n\nEstonia suspended crossings on its road border with Russia from 1 December at all five road crossing points: Narva-1, Narva-2, Koidula, Luhamaa and Saatse. The government will assess after six months whether to change the restriction. [3][12]\n\nThe government links the decision to sabotage against its defense industry: an August fire at Milrem Robotics and an attempted arson attack on drone maker Threod Systems on 14 November, which Estonia's domestic intelligence service blames on Russia. Kremlin spokesman Dmitry Peskov said Russia completely denies the accusations, and its foreign ministry called the closure an anti-Russian stunt. [12]\n\nThe attribution is Estonia's; the evidence behind it has not been made public. The suspension halts road travel across the border and adds to friction along NATO's eastern flank. [3]\n\nAssessment: The move shifts Estonia's response from protest to physical measures and signals how seriously Tallinn treats attacks on its defense industry. Indicators: charges or evidence in the arson cases, any Russian countermeasures, and similar steps by Latvia, Lithuania or Finland.",
+   "links": [
     {
-     "id": "citation_1",
-     "sourceNumber": 1,
+     "id": "citation_3",
+     "sourceNumber": 3,
      "rect": {
-      "x": 0.3559375,
+      "x": 0.07,
       "y": 0.8831578947368421,
       "width": 0.08333333333333333,
       "height": 0.031578947368421054
@@ -164,27 +196,27 @@
      "id": "citation_12",
      "sourceNumber": 12,
      "rect": {
-      "x": 0.4509375,
+      "x": 0.165,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
     }
    ],
-   "story": "gulf"
+   "story": "estonia"
   },
   {
-   "id": "crimean-bridge",
-   "title": "UKRAINIAN STRIKES COLLAPSE PART OF THE CRIMEAN BRIDGE",
+   "id": "poland",
+   "title": "POLAND SEEKS NATO INTERCEPTIONS OVER UKRAINE",
    "kind": "story",
-   "imagePath": "brief-2026-11-22-04-crimean-bridge.png",
+   "imagePath": "brief-2026-12-04-05-poland.png",
    "bundleAsset": "",
-   "sha256": "3a42b4e34aa0fb7bea04e84fd52deb80a4a65252a45cd41d10fab5bc5936fa07",
-   "accessibleText": "RUSSIA STRIKES KYIV'S BRIDGES AND RESCUERS\n\nUKRAINIAN STRIKES COLLAPSE PART OF THE CRIMEAN BRIDGE\n\nUkraine's General Staff said an arch and a road span of the Crimean Bridge collapsed after strikes overnight on 17 November; the Security Service said no vehicles could cross. Zelensky said Palianytsia drones hit the road and Neptune missiles with Ruta and FP-5 drones hit the railway, which Neptunes struck again on 19 November. [2][13][14][15]\n\nRussian ballistic missiles had hit Kyiv's North and South bridges. Putin vowed to rebuild the Crimean Bridge and threatened a far more painful response. On 21 November a triple-tap strike on Kryvyi Rih killed a 7-year-old and an emergency worker. [3][16][17]\n\nAssessment: Both sides are targeting infrastructure that sustains the other's war effort and civilian life before winter. Russia has not accepted the Coalition of the Willing's call for a winter energy truce. Indicators: retaliation against Ukrainian transport and energy, bridge repairs, and any answer on the truce. [18]",
+   "sha256": "2656480bfbf2233570ab6f5125275aec9f2dcc127642b840d920eaad411c11d2",
+   "accessibleText": "A PROPOSAL, NOT AN AGREED POLICY\n\nPOLAND SEEKS NATO INTERCEPTIONS OVER UKRAINE\n\nPoland wants allies to be able to shoot down Russian missiles and drones over Ukraine, an idea it pressed at NATO this week. [4] A letter from Poland's defence chief, reported by Reuters, warned that NATO lacks the air defenses to handle Russian threats. [13]\n\nAt the 2 December foreign ministers' meeting, Secretary General Mark Rutte said there was no consensus on the idea. Secretary of State Marco Rubio said he did not see why it would be controversial. The Kremlin warned of a symmetric response. [4][14][15]\n\nNATO has taken no decision and allies remain divided. [4] Interceptions over Ukraine would need new rules of engagement and coordination with Kyiv; no such arrangements have been announced.\n\nAssessment: The debate reflects allied concern about missiles straying into NATO territory and thin air-defense stocks. Adoption would raise the risk of direct incidents with Russia but would not make conflict inevitable. Indicators: a NATO decision, national policies, and Russian military signaling.",
    "links": [
     {
-     "id": "citation_2",
-     "sourceNumber": 2,
+     "id": "citation_4",
+     "sourceNumber": 4,
      "rect": {
       "x": 0.07,
       "y": 0.8831578947368421,
@@ -221,12 +253,24 @@
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
-    },
+    }
+   ],
+   "story": "poland"
+  },
+  {
+   "id": "finland",
+   "title": "RUSSIA EXPANDS MILITARY SITES NEAR FINLAND",
+   "kind": "story",
+   "imagePath": "brief-2026-12-04-06-finland.png",
+   "bundleAsset": "",
+   "sha256": "7603c821ed25edb959a03aa74fe6dc57671ca69a0f12109797ef864638fa60a5",
+   "accessibleText": "SATELLITE IMAGES SHOW NEW CONSTRUCTION\n\nRUSSIA EXPANDS MILITARY SITES NEAR FINLAND\n\nSatellite imagery from October 2025 and October 2026, analysed for Reuters, shows a forested area the size of 116 football pitches cleared for a new military town near Novaya Vilga, close to Petrozavodsk. At least 13 buildings are visible, and parts of the newly formed 44th Army Corps will be housed there. [5][16]\n\nAt Kamenka on the Karelian Isthmus, about 60 km from the Finnish border and home of the 69th Motor Rifle Division, analysts noted new firing ranges and storage facilities. Russia's defence ministry has made no secret of the projects. [5][16]\n\nThe imagery shows buildings and infrastructure, not units in place. Analysts expect the expanded divisions eventually to bring tens of thousands more troops to the area, but say those troops are not there yet because they are fighting in Ukraine. [5]\n\nAssessment: The construction prepares the ground for a larger permanent force facing Finland. It does not show that an attack is planned. Indicators: arrival of units and equipment, completion of barracks, and exercise patterns near the border.",
+   "links": [
     {
-     "id": "citation_3",
-     "sourceNumber": 3,
+     "id": "citation_5",
+     "sourceNumber": 5,
      "rect": {
-      "x": 0.45140625,
+      "x": 0.07,
       "y": 0.8831578947368421,
       "width": 0.08333333333333333,
       "height": 0.031578947368421054
@@ -236,17 +280,29 @@
      "id": "citation_16",
      "sourceNumber": 16,
      "rect": {
-      "x": 0.54640625,
+      "x": 0.165,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
-    },
+    }
+   ],
+   "story": "finland"
+  },
+  {
+   "id": "uk-reserve",
+   "title": "BRITAIN WRITES TO ITS STRATEGIC RESERVE",
+   "kind": "story",
+   "imagePath": "brief-2026-12-04-07-uk-reserve.png",
+   "bundleAsset": "",
+   "sha256": "f48b09f90c02d9f4b9dd1888789cb1cdc35fa713fd64265598c9e457014b7cec",
+   "accessibleText": "THE GOVERNMENT SAYS IT IS NOT A CALL-UP\n\nBRITAIN WRITES TO ITS STRATEGIC RESERVE\n\nFrom 26 November the heads of the three services began writing to former personnel in the Strategic Reserve, about 95,000 people who keep a legal liability to be recalled in the most extreme circumstances. Defence Secretary Wes Streeting cited a deteriorating threat environment. [17][18]\n\nThe government says the letters are not a call-up. The ministry says it aims to explain reservists' liability, update contact and skills details, and test and improve mobilization arrangements. [6]\n\nThe services are writing to reservists for whom they hold email addresses, so the exercise also tests how much of the reserve can be reached. Any actual recall would require a separate government decision. [6]\n\nAssessment: Restoring contact with former personnel is basic preparation for expanding the armed forces in a crisis. It does not signal imminent war or a decision to recall anyone. Indicators: survey response rates, changes to recall terms, and NATO force-generation plans.",
+   "links": [
     {
      "id": "citation_17",
      "sourceNumber": 17,
      "rect": {
-      "x": 0.641875,
+      "x": 0.07,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
@@ -256,27 +312,37 @@
      "id": "citation_18",
      "sourceNumber": 18,
      "rect": {
-      "x": 0.73734375,
+      "x": 0.16546875,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
+    },
+    {
+     "id": "citation_6",
+     "sourceNumber": 6,
+     "rect": {
+      "x": 0.2609375,
+      "y": 0.8831578947368421,
+      "width": 0.08333333333333333,
+      "height": 0.031578947368421054
+     }
     }
    ],
-   "story": "crimean-bridge"
+   "story": "uk-reserve"
   },
   {
-   "id": "shenzhen",
-   "title": "SHENZHEN SUMMIT YIELDS NO DEAL ON UKRAINE OR IRAN",
+   "id": "hormuz",
+   "title": "IRAN CLAIMS TANKERS HIT MINES IN HORMUZ",
    "kind": "story",
-   "imagePath": "brief-2026-11-22-05-shenzhen.png",
+   "imagePath": "brief-2026-12-04-08-hormuz.png",
    "bundleAsset": "",
-   "sha256": "f080b1e9f85bcddf5f8d1ec2f06dcb43a7ac32bfcca2d58ac0a500a3d91d2a3c",
-   "accessibleText": "LEADERS AGREE ONLY TO NUCLEAR-RISK TALKS\n\nSHENZHEN SUMMIT YIELDS NO DEAL ON UKRAINE OR IRAN\n\nPresidents Trump, Xi and Putin met on 19 November on the sidelines of APEC in Shenzhen. Their short statement backed United Nations reform, higher oil supply and reduced nuclear risk, without details, and did not mention Ukraine or Iran. [4][19]\n\nThe leaders committed to a dialogue on nuclear risk but announced no agreement to reduce their arsenals. Analysts cited by RFE/RL judged Putin the main beneficiary, having conceded nothing on Ukraine. [19][4]\n\nAssessment: The summit may marginally lower the risk of miscalculation among three nuclear powers but leaves both wars untouched. Indicators: a date for nuclear-risk talks, any trilateral follow-up, and Chinese positions on Iran and Ukraine at the UN.",
+   "sha256": "51b5e159e292e21b1235bd57c6c6490921a13cd590b0378c90e0e4e081a8404f",
+   "accessibleText": "THE CLAIM HAS NOT BEEN VERIFIED\n\nIRAN CLAIMS TANKERS HIT MINES IN HORMUZ\n\nIran's Revolutionary Guard said three tankers struck naval mines in the Strait of Hormuz from the night of 3 December, two north of Oman's Khasab port and one off Musandam. The statement did not identify the vessels. [7][19]\n\nThe Guards said two other tankers sailing with them were forced to turn back toward the Gulf. The claims could not be independently verified. In October the U.S. military rejected an earlier Iranian mine-strike claim and said the transit lanes were clear. [7][20]\n\nSubstantial volumes of oil continue to leave the region through tankers crossing the strait under U.S. military protection and through pipelines that bypass it, while Iran has stepped up threats against ships sailing under U.S. protection. [7]\n\nAssessment: Even unverified mine claims can raise insurance costs and deter some operators, giving Iran leverage without a confirmed attack. A verified mining campaign would sharply raise risks to energy shipments. Indicators: confirmed vessel damage, mine-clearing operations, and tanker traffic levels.",
    "links": [
     {
-     "id": "citation_4",
-     "sourceNumber": 4,
+     "id": "citation_7",
+     "sourceNumber": 7,
      "rect": {
       "x": 0.07,
       "y": 0.8831578947368421,
@@ -293,44 +359,34 @@
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
-    }
-   ],
-   "story": "shenzhen"
-  },
-  {
-   "id": "us-outages",
-   "title": "U.S. SYSTEM FAILURES EXPOSE CONCENTRATION RISK",
-   "kind": "story",
-   "imagePath": "brief-2026-11-22-06-us-outages.png",
-   "bundleAsset": "",
-   "sha256": "81c12139cee5334f273659bcdcfc097f2faf9989bb147c49a16d1d98a842bd7d",
-   "accessibleText": "OFFICIALS SEE NO COORDINATED ATTACK\n\nU.S. SYSTEM FAILURES EXPOSE CONCENTRATION RISK\n\nConfirmed: within a week, Microsoft's email and Teams failed, the FAA halted all U.S. departures on 13 November, Chase and United had separate outages on 16 November, and Apple services were disrupted. Downdetector logged 6.4 million U.S. reports. [7][20]\n\nChase said its problems were not a cyberattack; a pilots' union memo placed United's issue in its weight and balance system. A White House tiger team now aims to prevent another ground stop, and the intelligence director dismissed suspicions of malicious activity. [21][22][23][24]\n\nAssessment: The record shows separate failures, not a campaign; speculation about foreign involvement has no published evidence. The risk is concentration: a few systems can halt aviation, banking and communications. Indicators: root-cause reports, any official attribution, and the tiger team's findings.",
-   "links": [
-    {
-     "id": "citation_7",
-     "sourceNumber": 7,
-     "rect": {
-      "x": 0.07,
-      "y": 0.8831578947368421,
-      "width": 0.08333333333333333,
-      "height": 0.031578947368421054
-     }
     },
     {
      "id": "citation_20",
      "sourceNumber": 20,
      "rect": {
-      "x": 0.165,
+      "x": 0.26046875,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
-    },
+    }
+   ],
+   "story": "hormuz"
+  },
+  {
+   "id": "ukraine",
+   "title": "RUSSIA INTENSIFIES STRIKES ACROSS UKRAINE",
+   "kind": "story",
+   "imagePath": "brief-2026-12-04-09-ukraine.png",
+   "bundleAsset": "",
+   "sha256": "cb284c3d9111d3306a758fa286b5fc127922de7709208a80007419b7240a2051",
+   "accessibleText": "STRIKES HIT KYIV AND THE ENERGY GRID\n\nRUSSIA INTENSIFIES STRIKES ACROSS UKRAINE\n\nRussian drone and missile strikes on 1 December killed six people and damaged the British ambassador's residence in Kyiv. On 3 December a strike on Kyiv killed at least 10 people, Mayor Vitali Klitschko said. [21][22][8]\n\nRussia's defence ministry said it targeted two cargo ships it alleged were carrying military equipment to Odesa; that claim is not independently confirmed. Overnight on 4 December, Ukrainian officials said, drones hit a power facility in Kharkiv region and substations in Kyiv and Dnipropetrovsk. [8][23]\n\nUkraine kept up its own long-range attacks: Russia's defence ministry said it shot down some 918 Ukrainian drones overnight into 3 December. [8]\n\nAssessment: Russia is combining pressure on the grid with strikes on cities and shipping, stretching Ukraine's air defenses as temperatures fall. Repeated strikes on cargo ships would threaten the Black Sea export route. Indicators: power outage duration, shipping insurance, and any energy-truce talks.",
+   "links": [
     {
      "id": "citation_21",
      "sourceNumber": 21,
      "rect": {
-      "x": 0.26046875,
+      "x": 0.07,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
@@ -340,9 +396,19 @@
      "id": "citation_22",
      "sourceNumber": 22,
      "rect": {
-      "x": 0.3559375,
+      "x": 0.16546875,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
+      "height": 0.031578947368421054
+     }
+    },
+    {
+     "id": "citation_8",
+     "sourceNumber": 8,
+     "rect": {
+      "x": 0.2609375,
+      "y": 0.8831578947368421,
+      "width": 0.08333333333333333,
       "height": 0.031578947368421054
      }
     },
@@ -350,229 +416,23 @@
      "id": "citation_23",
      "sourceNumber": 23,
      "rect": {
-      "x": 0.45140625,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_24",
-     "sourceNumber": 24,
-     "rect": {
-      "x": 0.546875,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    }
-   ],
-   "story": "us-outages"
-  },
-  {
-   "id": "aden",
-   "title": "HOUTHI ADVANCE BRINGS THE FRONT CLOSE TO ADEN",
-   "kind": "story",
-   "imagePath": "brief-2026-11-22-07-aden.png",
-   "bundleAsset": "",
-   "sha256": "20488336b1d5bb10c9ae954e31e1ec5b1f911d3349e976aaa85e1cdf3c7b2d8c",
-   "accessibleText": "GOVERNMENT FORCES REGROUP AROUND THE CITY\n\nHOUTHI ADVANCE BRINGS THE FRONT CLOSE TO ADEN\n\nHouthi forces advanced toward Aden, seat of Yemen's recognized government. Military sources put them about 60 km away on 15 November, and government forces withdrew from Bab al-Mandeb to defend the city. [5][25]\n\nThe Saudi-led coalition said it struck 60 Houthi sites; fighting continued in Taiz and near Mabaq in northern Lahij. WHO said front lines were approaching Aden's main referral hospitals. [26][27][28]\n\nAssessment: An assault on Aden would threaten the government's last major city and the main hospitals of the health response. The front's exact position is not independently verified. Indicators: fighting in Abyan or around Aden, fuel disruption, and coalition air activity.",
-   "links": [
-    {
-     "id": "citation_5",
-     "sourceNumber": 5,
-     "rect": {
-      "x": 0.07,
-      "y": 0.8831578947368421,
-      "width": 0.08333333333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_25",
-     "sourceNumber": 25,
-     "rect": {
-      "x": 0.165,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_26",
-     "sourceNumber": 26,
-     "rect": {
-      "x": 0.26046875,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_27",
-     "sourceNumber": 27,
-     "rect": {
       "x": 0.3559375,
       "y": 0.8831578947368421,
       "width": 0.08380208333333333,
       "height": 0.031578947368421054
      }
-    },
-    {
-     "id": "citation_28",
-     "sourceNumber": 28,
-     "rect": {
-      "x": 0.45140625,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
     }
    ],
-   "story": "aden"
-  },
-  {
-   "id": "myanmar-icj",
-   "title": "WORLD COURT FINDS MYANMAR COMMITTED GENOCIDE",
-   "kind": "story",
-   "imagePath": "brief-2026-11-22-08-myanmar-icj.png",
-   "bundleAsset": "",
-   "sha256": "2b18a484497117f13a41bc635a41757e9d8796dc79fc91b69055262326f05802",
-   "accessibleText": "FIRST SUCH RULING AGAINST A STATE\n\nWORLD COURT FINDS MYANMAR COMMITTED GENOCIDE\n\nOn 19 November the International Court of Justice ruled, in a case brought by The Gambia, that Myanmar committed genocide against the Rohingya in northern Rakhine State. Its president said security forces had killed some 10,000 Rohingya. [6][29]\n\nIt is the court's first finding of state responsibility for genocide. Guterres welcomed the ruling; rights groups urged sanctions. [30][31][32]\n\nAssessment: The judgment is a legal finding on the 2017 campaign, not a new incident, and the court cannot enforce it. Its effect depends on state action through sanctions, arms restrictions or refugee policy. Indicators: Security Council discussion, new sanctions, and the military government's response.",
-   "links": [
-    {
-     "id": "citation_6",
-     "sourceNumber": 6,
-     "rect": {
-      "x": 0.07,
-      "y": 0.8831578947368421,
-      "width": 0.08333333333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_29",
-     "sourceNumber": 29,
-     "rect": {
-      "x": 0.165,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_30",
-     "sourceNumber": 30,
-     "rect": {
-      "x": 0.26046875,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_31",
-     "sourceNumber": 31,
-     "rect": {
-      "x": 0.3559375,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_32",
-     "sourceNumber": 32,
-     "rect": {
-      "x": 0.45140625,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    }
-   ],
-   "story": "myanmar-icj"
-  },
-  {
-   "id": "state-plots",
-   "title": "STATE-DIRECTED PLOTS REACH WESTERN COURTS",
-   "kind": "story",
-   "imagePath": "brief-2026-11-22-09-state-plots.png",
-   "bundleAsset": "",
-   "sha256": "4f5bbe53c34943bc86047154ed77ec70583c84a58fca18e00eb2bf7db12a9a51",
-   "accessibleText": "CASES LINKED TO INDIA, IRAN AND RUSSIA\n\nSTATE-DIRECTED PLOTS REACH WESTERN COURTS\n\nNikhil Gupta, an Indian national, was sentenced to 235 months on 20 November over a scheme directed by an Indian government employee to assassinate a Sikh activist in New York. Canadian and U.S. authorities link it to a wider effort against Indian dissidents. [8][33]\n\nAsif Merchant, described by the Justice Department as an Iranian intelligence agent, received 330 months for a plot against U.S. officials. Russian national Igor D'iu was indicted over a scheme targeting Silicon Valley firms. A U.S. soldier held in the UK on suspicion of spying was handed to the U.S. military, and Germany is prosecuting a Ukrainian man accused of spying for Russia. [34][35][36][37]\n\nAssessment: Three governments with different aims are involved; the cases do not indicate coordination, but show state-directed targeting continuing despite prosecutions. Indicators: further indictments and responses from New Delhi, Tehran and Moscow.",
-   "links": [
-    {
-     "id": "citation_8",
-     "sourceNumber": 8,
-     "rect": {
-      "x": 0.07,
-      "y": 0.8831578947368421,
-      "width": 0.08333333333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_33",
-     "sourceNumber": 33,
-     "rect": {
-      "x": 0.165,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_34",
-     "sourceNumber": 34,
-     "rect": {
-      "x": 0.26046875,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_35",
-     "sourceNumber": 35,
-     "rect": {
-      "x": 0.3559375,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_36",
-     "sourceNumber": 36,
-     "rect": {
-      "x": 0.45140625,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    },
-    {
-     "id": "citation_37",
-     "sourceNumber": 37,
-     "rect": {
-      "x": 0.546875,
-      "y": 0.8831578947368421,
-      "width": 0.08380208333333333,
-      "height": 0.031578947368421054
-     }
-    }
-   ],
-   "story": "state-plots"
+   "story": "ukraine"
   },
   {
    "id": "sources",
    "title": "SOURCES",
    "kind": "sources",
-   "imagePath": "brief-2026-11-22-10-sources.png",
+   "imagePath": "brief-2026-12-04-10-sources.png",
    "bundleAsset": "",
-   "sha256": "4f164f118922f22a7ab50f48ddbbe5ed729753074368f97f2ccba5d2e16f76e5",
-   "accessibleText": "Primary Reporting And Sources\n\nSOURCES\n\n\n\n[1] Al Jazeera — New attacks on Kuwait, Bahrain — https://www.aljazeera.com/news/2026/11/18/kuwait-bahrain-face-new-iran-attacks-after-us-strike-on-qeshm-island\n[2] Ukrinform — Bridge span collapse — https://www.ukrinform.net/rubric-ato/4185542-arch-and-road-span-collapse-general-staff-confirms-results-of-strike-on-crimean-bridge.html\n[3] Kyiv Independent — Kyiv bridges hit — https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/\n[4] RFE/RL — Summit takeaways — https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html\n[5] France 24 — Houthis near Aden — https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say\n[6] Al Jazeera — ICJ genocide ruling — https://www.aljazeera.com/news/2026/11/19/un-top-court-finds-myanmar-killed-10000-rohingya-as-it-rules-on-genocide\n[7] Fortune — 6.4 million reports — https://fortune.com/2026/11/19/outlook-faa-chase-crashed-down-detector-outages-ai-agents-hack\n[8] DOJ — Gupta sentenced — https://www.justice.gov/opa/pr/indian-national-sentenced-over-19-years-prison-plotting-assassinate-us-citizen-new-york-city\n[9] Al Jazeera — Qeshm and Bahrain attacks — https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain\n[10] CNN — U.S. self-defense strike — https://www.cnn.com/2026/11/17/politics/us-iran-self-defense-strikes\n[11] PBS/AP — Kuwait and Bahrain targeted — https://www.pbs.org/newshour/world/iran-widens-gulf-attacks-by-targeting-u-s-air-base-in-kuwait-and-sites-in-bahrain\n[12] CBS — Chemical, biological claim — https://cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz\n[13] Ukrainska Pravda — SSU on the bridge — https://www.pravda.com.ua/eng/news/2026/11/17/8063248/\n[14] Ukrainska Pravda — Weapons used — https://www.pravda.com.ua/eng/news/2026/11/17/8063242/\n[15] Kyiv Independent — Rail section hit — https://kyivindependent.com/ukrainian-forces-once-more-hit-russias-crimean-bridge-days-after-devastating-strike/\n[16] Ukrainska Pravda — Putin's threat — https://www.pravda.com.ua/eng/news/2026/11/19/8063622/\n[17] CNN — Kryvyi Rih triple-tap — https://edition.cnn.com/2026/11/21/europe/kryvyi-rih-ukraine-russia-attack-intl\n[18] Kyiv Independent — Energy truce call — https://kyivindependent.com/coalition-of-the-willing-calls-on-russia-to-accept-winter-energy-truce/\n[19] PBS — Summit takeaways — https://www.pbs.org/newshour/world/3-takeaways-from-trump-xi-and-putins-historic-summit\n[20] CNBC — Apple joins outage list — https://www.cnbc.com/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html\n[21] PBS/AP — Chase outage — https://www.pbs.org/newshour/nation/customers-at-major-banks-are-experiencing-issues-accessing-their-accounts\n[22] CBS — United outage — https://www.cbsnews.com/news/united-airlines-system-outage-departing-flights/\n[23] CBS — White House tiger team — https://www.cbsnews.com/news/white-house-tiger-team-ground-stop/\n[24] KPRC — Are the outages connected? — https://www.click2houston.com/enough/2026/11/18/recent-tech-outages-are-microsoft-faa-chase-and-united-disruptions-connected/\n[25] Al Jazeera — Bab al-Mandeb pullout — https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb\n[26] Al Jazeera — Coalition strikes — https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites\n[27] Critical Threats — Iran Update, 21 Nov — https://www.criticalthreats.org/analysis/iran-update-november-21-2026\n[28] WHO — Yemen situation report 12 — https://reliefweb.int/report/yemen/conflict-escalation-yemen-situation-report-12-reporting-period-11-17-november-2026-issued-17-november-2026\n[29] HRW — World court ruling — https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide\n[30] RFA — Landmark ruling — https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/\n[31] UN News — Guterres welcomes ruling — https://news.un.org/en/story/2026/11/1168836\n[32] ABC/AP — Sanctions urged — https://abcnews.com/US/wireStory/rights-groups-urge-sanctions-after-top-court-finds-138315054\n[33] Globe and Mail — Gupta, Sikh activist — https://www.theglobeandmail.com/world/article-indian-man-sentenced-us-plot-kill-sikh-separatist/\n[34] DOJ — Merchant sentenced — https://www.justice.gov/opa/pr/iranian-intelligence-agent-sentenced-over-27-years-prison-foiled-plot-assassinate-us\n[35] DOJ — Russian agent indicted — https://www.justice.gov/opa/pr/russian-national-indicted-acting-foreign-agent-russia-target-silicon-valley-technology-and\n[36] BBC — U.S. soldier in custody — https://www.bbc.co.uk/news/articles/c6x284ez38vdo\n[37] tagesschau — Spy arrest, Brandenburg — https://www.tagesschau.de/inland/gesellschaft/spion-russland-festnahme-brandenburg-100.html",
+   "sha256": "e44ddd0cb8bfb095250d208e3ca764372c2cfedd330a867290955c37b497cdc3",
+   "accessibleText": "Primary Reporting And Sources\n\nSOURCES\n\n\n\n[1] PublicTechnology — DWP cyberattack — https://www.publictechnology.net/2026/11/30/defence-and-security/dwp-confirms-cyberattack-services-remain-disrupted-but-no-evidence-of-customer-data-loss-as-yet/\n[2] ABC — Woolworths database hacked — https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078\n[3] Estonian government — Crossings suspended — https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border\n[4] TVP World — No consensus, Rutte — https://tvpworld.com/96834879/no-consensus-on-intercepting-russian-missiles-over-ukraine-mark-rutte\n[5] Reuters — Sites near Finland — https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/analysis-russia-expands-military-sites-near-finland-as-tensions-with-europe-mount\n[6] Defense Post — Not a call-up — https://thedefensepost.com/2026/11/27/uk-strategic-reserve-veterans/\n[7] AP — Iran's mine claim — https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/\n[8] France 24 — Kyiv strike kills 10 — https://france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships\n[9] GOV.UK — DWP online services — https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services\n[10] BleepingComputer — Woolworths breach — https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/\n[11] RNZ — Woolworths breach — https://www.rnz.co.nz/news/business/3013215/woolworths-database-breached-by-cyber-criminals\n[12] AP — Estonia closes border (WSB-TV) — https://www.wsbtv.com/news/world/estonia-closes-its/Z3F2J3PZ4UZX3OQK7FKYADDITA/\n[13] Reuters — Polish letter on air defence — https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/exclusive-polish-defence-chief-warns-nato-lacks-air-defence-to-handle-russia-threats-letter-shows\n[14] Kyiv Independent — Rubio on the proposal — https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/\n[15] h.ua — Russia's warning — https://en.h.ua/2026/12/03/russia-threatens-symmetric-measures-poland-missile-interception\n[16] ArcticToday — Sites near Finland — https://www.arctictoday.com/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/\n[17] RAF — Strategic Reserve — https://www.raf.mod.uk/news/articles/raf-strategic-reserve/\n[18] Forces News — Letters to reservists — https://www.forcesnews.com/services/tri-service/your-country-may-need-you-serve-once-again-ex-personnel-strategic-reserve-told\n[19] Baird Maritime — Mine claim — https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-claims-three-oil-tankers-struck-naval-mines-in-strait-of-hormuz\n[20] Gulf News — U.S. rejects mine claims — https://gulfnews.com/world/mena/us-military-rejects-iranian-mine-strike-claims-says-hormuz-transit-lanes-remain-clear-1.500727648\n[21] AP — UK residence damaged — https://www.ajc.com/news/2026/12/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/\n[22] AP — UK residence damaged (Inquirer) — https://www.inquirer.com/news/nation-world/russia-ukraine-war-kyiv-attack-uk-ambassador-residence-zelensky-putin-20261201.html\n[23] Censor.net — Energy attack, 4 Dec — https://censor.net/en/news/4037032/russia-has-attacked-energy-sector-and-civilian-infrastructure-in-six-regions-of-ukraine-koretskyi",
    "links": [
     {
      "id": "source_1",
@@ -698,8 +558,8 @@
      "id": "source_13",
      "sourceNumber": 13,
      "rect": {
-      "x": 0.07,
-      "y": 0.608125,
+      "x": 0.5075,
+      "y": 0.21654605263157894,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -708,8 +568,8 @@
      "id": "source_14",
      "sourceNumber": 14,
      "rect": {
-      "x": 0.07,
-      "y": 0.6407565789473684,
+      "x": 0.5075,
+      "y": 0.24917763157894737,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -718,8 +578,8 @@
      "id": "source_15",
      "sourceNumber": 15,
      "rect": {
-      "x": 0.07,
-      "y": 0.6733881578947368,
+      "x": 0.5075,
+      "y": 0.2818092105263158,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -728,8 +588,8 @@
      "id": "source_16",
      "sourceNumber": 16,
      "rect": {
-      "x": 0.07,
-      "y": 0.7060197368421053,
+      "x": 0.5075,
+      "y": 0.3144407894736842,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -738,8 +598,8 @@
      "id": "source_17",
      "sourceNumber": 17,
      "rect": {
-      "x": 0.07,
-      "y": 0.7386513157894737,
+      "x": 0.5075,
+      "y": 0.34707236842105266,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -748,8 +608,8 @@
      "id": "source_18",
      "sourceNumber": 18,
      "rect": {
-      "x": 0.07,
-      "y": 0.7712828947368421,
+      "x": 0.5075,
+      "y": 0.37970394736842106,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -758,8 +618,8 @@
      "id": "source_19",
      "sourceNumber": 19,
      "rect": {
-      "x": 0.07,
-      "y": 0.8039144736842105,
+      "x": 0.5075,
+      "y": 0.41233552631578946,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -769,7 +629,7 @@
      "sourceNumber": 20,
      "rect": {
       "x": 0.5075,
-      "y": 0.21654605263157894,
+      "y": 0.4449671052631579,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -779,7 +639,7 @@
      "sourceNumber": 21,
      "rect": {
       "x": 0.5075,
-      "y": 0.24917763157894737,
+      "y": 0.4775986842105263,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -789,7 +649,7 @@
      "sourceNumber": 22,
      "rect": {
       "x": 0.5075,
-      "y": 0.2818092105263158,
+      "y": 0.5102302631578948,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -799,147 +659,7 @@
      "sourceNumber": 23,
      "rect": {
       "x": 0.5075,
-      "y": 0.3144407894736842,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_24",
-     "sourceNumber": 24,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.34707236842105266,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_25",
-     "sourceNumber": 25,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.37970394736842106,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_26",
-     "sourceNumber": 26,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.41233552631578946,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_27",
-     "sourceNumber": 27,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.4449671052631579,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_28",
-     "sourceNumber": 28,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.4775986842105263,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_29",
-     "sourceNumber": 29,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.5102302631578948,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_30",
-     "sourceNumber": 30,
-     "rect": {
-      "x": 0.5075,
       "y": 0.5428618421052631,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_31",
-     "sourceNumber": 31,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.5754934210526316,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_32",
-     "sourceNumber": 32,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.608125,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_33",
-     "sourceNumber": 33,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.6407565789473684,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_34",
-     "sourceNumber": 34,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.6733881578947368,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_35",
-     "sourceNumber": 35,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.7060197368421053,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_36",
-     "sourceNumber": 36,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.7386513157894737,
-      "width": 0.42916666666666664,
-      "height": 0.029473684210526315
-     }
-    },
-    {
-     "id": "source_37",
-     "sourceNumber": 37,
-     "rect": {
-      "x": 0.5075,
-      "y": 0.7712828947368421,
       "width": 0.42916666666666664,
       "height": 0.029473684210526315
      }
@@ -950,193 +670,123 @@
  "sources": [
   {
    "number": 1,
-   "title": "Al Jazeera — Kuwait, Bahrain face new Iran attacks after US strike on Qeshm Island",
-   "url": "https://www.aljazeera.com/news/2026/11/18/kuwait-bahrain-face-new-iran-attacks-after-us-strike-on-qeshm-island"
+   "title": "PublicTechnology — DWP confirms cyberattack: services remain disrupted but no evidence of customer data loss",
+   "url": "https://www.publictechnology.net/2026/11/30/defence-and-security/dwp-confirms-cyberattack-services-remain-disrupted-but-no-evidence-of-customer-data-loss-as-yet/"
   },
   {
    "number": 2,
-   "title": "Ukrinform — Arch and road span collapse: General Staff confirms results of strike on Crimean Bridge",
-   "url": "https://www.ukrinform.net/rubric-ato/4185542-arch-and-road-span-collapse-general-staff-confirms-results-of-strike-on-crimean-bridge.html"
+   "title": "ABC News (Australia) — Woolworths database hacked by cyber criminals",
+   "url": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078"
   },
   {
    "number": 3,
-   "title": "Kyiv Independent — 2 key bridges in Kyiv struck in massive Russian ballistic missile attack",
-   "url": "https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/"
+   "title": "Government of Estonia — Government to suspend crossings on the Estonia–Russia road border",
+   "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border"
   },
   {
    "number": 4,
-   "title": "RFE/RL — Trump, Xi, and Putin make history, but no breakthroughs: 4 takeaways",
-   "url": "https://www.rferl.org/a/trump-xi-putin-summit-four-key-takeaways/33902100.html"
+   "title": "TVP World — NATO remains divided over Poland's push to intercept Russian missiles over Ukraine",
+   "url": "https://tvpworld.com/96834879/no-consensus-on-intercepting-russian-missiles-over-ukraine-mark-rutte"
   },
   {
    "number": 5,
-   "title": "France 24 — Yemen's Houthis advance on Aden as government forces retreat",
-   "url": "https://www.france24.com/en/middle-east/20261115-yemen-houthis-advance-to-within-60-kilometres-of-aden-military-sources-say"
+   "title": "Reuters via Internazionale — Analysis: Russia expands military sites near Finland as tensions with Europe mount",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/analysis-russia-expands-military-sites-near-finland-as-tensions-with-europe-mount"
   },
   {
    "number": 6,
-   "title": "Al Jazeera — UN's top court finds Myanmar guilty of genocide against Rohingya",
-   "url": "https://www.aljazeera.com/news/2026/11/19/un-top-court-finds-myanmar-killed-10000-rohingya-as-it-rules-on-genocide"
+   "title": "The Defense Post — UK begins contacting Strategic Reserve veterans, says letters are not a call-up",
+   "url": "https://thedefensepost.com/2026/11/27/uk-strategic-reserve-veterans/"
   },
   {
    "number": 7,
-   "title": "Fortune — Microsoft, FAA, Chase and Apple outages drove 6.4 million U.S. Downdetector reports in one week",
-   "url": "https://fortune.com/2026/11/19/outlook-faa-chase-crashed-down-detector-outages-ai-agents-hack"
+   "title": "AP via KSAT — Iran says 3 tankers struck mines in Strait of Hormuz",
+   "url": "https://www.ksat.com/news/world/2026/12/04/iran-says-3-tankers-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
   },
   {
    "number": 8,
-   "title": "U.S. Department of Justice — Indian national sentenced to over 19 years for plotting to assassinate U.S. citizen",
-   "url": "https://www.justice.gov/opa/pr/indian-national-sentenced-over-19-years-prison-plotting-assassinate-us-citizen-new-york-city"
+   "title": "France 24 — Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack",
+   "url": "https://france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
   },
   {
    "number": 9,
-   "title": "Al Jazeera — Kuwait reports drone attacks as Iran, US trade attacks on Qeshm and Bahrain",
-   "url": "https://www.aljazeera.com/news/2026/11/17/kuwait-reports-drone-attacks-as-iran-us-trade-attacks-on-qeshm-and-bahrain"
+   "title": "GOV.UK — Temporary disruption to some DWP online services",
+   "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
   },
   {
    "number": 10,
-   "title": "CNN — Iran widens Gulf attacks after US strikes missile launch site",
-   "url": "https://www.cnn.com/2026/11/17/politics/us-iran-self-defense-strikes"
+   "title": "BleepingComputer — Woolworths discloses data breach affecting up to 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/"
   },
   {
    "number": 11,
-   "title": "PBS NewsHour/AP — Iran widens Gulf attacks by targeting U.S. air base in Kuwait and sites in Bahrain",
-   "url": "https://www.pbs.org/newshour/world/iran-widens-gulf-attacks-by-targeting-u-s-air-base-in-kuwait-and-sites-in-bahrain"
+   "title": "RNZ — Woolworths database breached by cyber criminals",
+   "url": "https://www.rnz.co.nz/news/business/3013215/woolworths-database-breached-by-cyber-criminals"
   },
   {
    "number": 12,
-   "title": "CBS News — Trump says Tehran may be working on chemical or biological weapons",
-   "url": "https://cbsnews.com/live-updates/iran-war-us-gulf-retaliation-strikes-strait-of-hormuz"
+   "title": "AP via WSB-TV — Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots",
+   "url": "https://www.wsbtv.com/news/world/estonia-closes-its/Z3F2J3PZ4UZX3OQK7FKYADDITA/"
   },
   {
    "number": 13,
-   "title": "Ukrainska Pravda — Security Service on Crimean Bridge strike: road section destroyed",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063248/"
+   "title": "Reuters via Internazionale — Polish defence chief warns NATO lacks air defence to handle Russia threats, letter shows",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/exclusive-polish-defence-chief-warns-nato-lacks-air-defence-to-handle-russia-threats-letter-shows"
   },
   {
    "number": 14,
-   "title": "Ukrainska Pravda — Zelenskyy details weapons used to strike Crimean Bridge",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/17/8063242/"
+   "title": "Kyiv Independent — Rubio signals openness to Poland's proposal to intercept Russian missiles over Ukraine",
+   "url": "https://kyivindependent.com/i-dont-see-why-that-would-be-controversial-rubio-signals-openness-to-intercepting-russian-missiles-over-ukraine/"
   },
   {
    "number": 15,
-   "title": "Kyiv Independent — Crimean Bridge hit by Neptune missiles, railway traffic halted",
-   "url": "https://kyivindependent.com/ukrainian-forces-once-more-hit-russias-crimean-bridge-days-after-devastating-strike/"
+   "title": "h.ua — Russia threatens symmetric measures over Poland's missile-interception proposal",
+   "url": "https://en.h.ua/2026/12/03/russia-threatens-symmetric-measures-poland-missile-interception"
   },
   {
    "number": 16,
-   "title": "Ukrainska Pravda — Putin vows to rebuild the Crimean Bridge and threatens a far more painful response",
-   "url": "https://www.pravda.com.ua/eng/news/2026/11/19/8063622/"
+   "title": "ArcticToday — Russia expands military sites near Finland as tensions with Europe mount",
+   "url": "https://www.arctictoday.com/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/"
   },
   {
    "number": 17,
-   "title": "CNN — Russian 'triple-tap' attack kills emergency worker and 7-year-old in Zelensky's home city",
-   "url": "https://edition.cnn.com/2026/11/21/europe/kryvyi-rih-ukraine-russia-attack-intl"
+   "title": "Royal Air Force — The RAF Strategic Reserve: staying connected",
+   "url": "https://www.raf.mod.uk/news/articles/raf-strategic-reserve/"
   },
   {
    "number": 18,
-   "title": "Kyiv Independent — Coalition of the Willing calls on Russia to accept winter energy truce",
-   "url": "https://kyivindependent.com/coalition-of-the-willing-calls-on-russia-to-accept-winter-energy-truce/"
+   "title": "Forces News — Your country may need you to serve once again, ex-personnel on Strategic Reserve told",
+   "url": "https://www.forcesnews.com/services/tri-service/your-country-may-need-you-serve-once-again-ex-personnel-strategic-reserve-told"
   },
   {
    "number": 19,
-   "title": "PBS NewsHour — 3 takeaways from Trump, Xi and Putin's historic summit",
-   "url": "https://www.pbs.org/newshour/world/3-takeaways-from-trump-xi-and-putins-historic-summit"
+   "title": "Baird Maritime — Iran claims three oil tankers struck naval mines in Strait of Hormuz",
+   "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-claims-three-oil-tankers-struck-naval-mines-in-strait-of-hormuz"
   },
   {
    "number": 20,
-   "title": "CNBC — Apple outage follows Microsoft, FAA and JPMorgan disruptions",
-   "url": "https://www.cnbc.com/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html"
+   "title": "Gulf News — US military rejects Iranian mine-strike claims, says Hormuz transit lanes remain 'clear'",
+   "url": "https://gulfnews.com/world/mena/us-military-rejects-iranian-mine-strike-claims-says-hormuz-transit-lanes-remain-clear-1.500727648"
   },
   {
    "number": 21,
-   "title": "PBS NewsHour/AP — Technical issue at JPMorgan Chase triggers online delays for major U.S. banks",
-   "url": "https://www.pbs.org/newshour/nation/customers-at-major-banks-are-experiencing-issues-accessing-their-accounts"
+   "title": "AP via AJC — UK ambassador residence in Kyiv damaged as Russia pounds Ukraine with drones and missiles",
+   "url": "https://www.ajc.com/news/2026/12/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/"
   },
   {
    "number": 22,
-   "title": "CBS News — United Airlines says it resolved a system outage",
-   "url": "https://www.cbsnews.com/news/united-airlines-system-outage-departing-flights/"
+   "title": "AP via The Philadelphia Inquirer — UK ambassador residence in Kyiv damaged in Russian attack",
+   "url": "https://www.inquirer.com/news/nation-world/russia-ukraine-war-kyiv-attack-uk-ambassador-residence-zelensky-putin-20261201.html"
   },
   {
    "number": 23,
-   "title": "CBS News — \"Tiger team\" formed to head off another nationwide ground stop",
-   "url": "https://www.cbsnews.com/news/white-house-tiger-team-ground-stop/"
-  },
-  {
-   "number": 24,
-   "title": "KPRC Click2Houston — Recent tech outages: are Microsoft, FAA, Chase and United disruptions connected?",
-   "url": "https://www.click2houston.com/enough/2026/11/18/recent-tech-outages-are-microsoft-faa-chase-and-united-disruptions-connected/"
-  },
-  {
-   "number": 25,
-   "title": "Al Jazeera — Houthis edge closer to Aden as Yemeni forces pull out of Bab al-Mandeb",
-   "url": "https://www.aljazeera.com/news/2026/11/16/houthis-edge-closer-to-aden-as-yemeni-forces-pull-out-of-bab-al-mandeb"
-  },
-  {
-   "number": 26,
-   "title": "Al Jazeera — Saudi coalition hits 60 Houthi military sites; Taiz sees 'fierce battles'",
-   "url": "https://www.aljazeera.com/news/2026/11/18/houthis-advance-on-aden-as-saudi-coalition-targets-military-sites"
-  },
-  {
-   "number": 27,
-   "title": "Critical Threats — Iran Update, November 21, 2026",
-   "url": "https://www.criticalthreats.org/analysis/iran-update-november-21-2026"
-  },
-  {
-   "number": 28,
-   "title": "WHO Health Cluster via ReliefWeb — Yemen conflict escalation situation report 12",
-   "url": "https://reliefweb.int/report/yemen/conflict-escalation-yemen-situation-report-12-reporting-period-11-17-november-2026-issued-17-november-2026"
-  },
-  {
-   "number": 29,
-   "title": "Human Rights Watch — World court finds Myanmar committed Rohingya genocide",
-   "url": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide"
-  },
-  {
-   "number": 30,
-   "title": "RFA — World Court finds Myanmar responsible for Rohingya genocide in landmark ruling",
-   "url": "https://rfa.org/english/myanmar/2026/11/19/rohingya-genocide-icj-ruling-myanmar/"
-  },
-  {
-   "number": 31,
-   "title": "UN News — ICJ finds Myanmar guilty of genocide against Rohingya",
-   "url": "https://news.un.org/en/story/2026/11/1168836"
-  },
-  {
-   "number": 32,
-   "title": "ABC News/AP — Rights groups urge sanctions after top UN court finds Myanmar committed genocide",
-   "url": "https://abcnews.com/US/wireStory/rights-groups-urge-sanctions-after-top-court-finds-138315054"
-  },
-  {
-   "number": 33,
-   "title": "The Globe and Mail — Indian man sentenced to more than 19 years in U.S. for plot to kill Sikh separatist",
-   "url": "https://www.theglobeandmail.com/world/article-indian-man-sentenced-us-plot-kill-sikh-separatist/"
-  },
-  {
-   "number": 34,
-   "title": "U.S. Department of Justice — Iranian intelligence agent sentenced to over 27 years for foiled assassination plot",
-   "url": "https://www.justice.gov/opa/pr/iranian-intelligence-agent-sentenced-over-27-years-prison-foiled-plot-assassinate-us"
-  },
-  {
-   "number": 35,
-   "title": "U.S. Department of Justice — Russian national indicted for acting as a foreign agent to target Silicon Valley firms",
-   "url": "https://www.justice.gov/opa/pr/russian-national-indicted-acting-foreign-agent-russia-target-silicon-valley-technology-and"
-  },
-  {
-   "number": 36,
-   "title": "BBC News — American soldier arrested by UK police on suspicion of spying taken into US military custody",
-   "url": "https://www.bbc.co.uk/news/articles/c6x284ez38vdo"
-  },
-  {
-   "number": 37,
-   "title": "tagesschau — Festnahme in Brandenburg: Wie ein Ukrainer für Russland spioniert haben soll",
-   "url": "https://www.tagesschau.de/inland/gesellschaft/spion-russland-festnahme-brandenburg-100.html"
+   "title": "Censor.net — Russia attacked energy and civilian infrastructure in six regions, says Koretskyi",
+   "url": "https://censor.net/en/news/4037032/russia-has-attacked-energy-sector-and-civilian-infrastructure-in-six-regions-of-ukraine-koretskyi"
   }
  ],
  "home": {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-22T17:45:00Z",
+  "reviewedAt": "2026-12-04T14:00:00Z",
   "reviewCadence": "Weekly",
   "editorialPolicyVersion": 1,
   "sources": [
@@ -1587,28 +1237,53 @@
    },
    {
     "number": 90,
-    "title": "Critical Threats — Iran Update, November 21, 2026",
-    "url": "https://www.criticalthreats.org/analysis/iran-update-november-21-2026"
+    "title": "ABC News/AP — Houthi rebels close in on Aden as Yemeni forces dig in behind a fortified line (December 2026)",
+    "url": "https://abcnews.com/International/wireStory/houthi-rebels-close-aden-yemeni-forces-dig-fortified-138404636"
    },
    {
     "number": 91,
-    "title": "CNN — Russian 'triple-tap' attack kills emergency worker and 7-year-old in Kryvyi Rih (21 November 2026)",
-    "url": "https://edition.cnn.com/2026/11/21/europe/kryvyi-rih-ukraine-russia-attack-intl"
+    "title": "Al Jazeera — Houthis attack Saudi gas station as fighting in Yemen displaces 370,000 (1 December 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
    },
    {
     "number": 92,
-    "title": "Kyiv Independent — 2 key bridges in Kyiv struck in massive Russian ballistic missile attack (16 November 2026)",
-    "url": "https://kyivindependent.com/key-bridges-in-kyiv-struck-in-massive-russian-ballistic-missile-attack-across-ukraine/"
+    "title": "France 24 — Russian strike kills 10 in Kyiv as Ukraine launches massive drone attack (3 December 2026)",
+    "url": "https://france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
    },
    {
     "number": 93,
-    "title": "U.S. Department of Justice — Iranian intelligence agent sentenced to over 27 years for foiled assassination plot (17 November 2026)",
-    "url": "https://www.justice.gov/opa/pr/iranian-intelligence-agent-sentenced-over-27-years-prison-foiled-plot-assassinate-us"
+    "title": "AP via AJC — UK ambassador residence in Kyiv damaged as Russia pounds Ukraine (1 December 2026)",
+    "url": "https://www.ajc.com/news/2026/12/uk-ambassador-residence-in-kyiv-damaged-as-russia-pounds-ukraine-with-drones-and-missiles/"
    },
    {
     "number": 94,
-    "title": "PICSS — Terror attacks in Pakistan drop 37% in October 2026 (1 November 2026)",
-    "url": "https://picss.net/terror-attacks-in-pakistan-october-2026-copy/"
+    "title": "Al Jazeera — UN chief condemns drone strike on humanitarian site in Sudan (3 December 2026)",
+    "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan"
+   },
+   {
+    "number": 95,
+    "title": "Reuters via Internazionale — Myanmar military strikes central heartland to crush resistance (1 December 2026)",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/01/myanmar-military-strikes-central-heartland-to-crush-resistance"
+   },
+   {
+    "number": 96,
+    "title": "AP via WCAX — Forces snatch critical territory back from Haitian gangs (3 December 2026)",
+    "url": "https://www.wcax.com/2026/12/03/forces-snatch-critical-territory-back-haitian-gangs-many-celebrate/"
+   },
+   {
+    "number": 97,
+    "title": "Anadolu Agency — 4 Syrian security personnel injured in drone attack in Suwayda",
+    "url": "https://www.aa.com.tr/en/middle-east/4-syrian-security-personnel-injured-in-drone-attack-in-suwayda-2nd-incident-this-week/4140831"
+   },
+   {
+    "number": 98,
+    "title": "Dawn/PICSS — Terror attacks fall 12pc in November (December 2026)",
+    "url": "https://www.dawn.com/news/2048486/terror-attacks-fall-12pc-in-november-picss"
+   },
+   {
+    "number": 99,
+    "title": "The Nation — Attacks decline, militant fatalities rise in November (2 December 2026)",
+    "url": "https://www.nation.com.pk/02-Dec-2026/attacks-decline-militant-fatalities-rise-november"
    }
   ],
   "assessments": [
@@ -1621,8 +1296,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Localized U.S. demonstrations and election-related disruptions; this is not a nationwide violence designation.",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "ACLED described active U.S. protest movements before the November 3 elections [1]. Richmond election officials reported several threats at polling sites [2], while national election-security monitoring reported limited disruption and quick resolution of many incidents [3]. Additional localized disruptions are plausible, but sustained nationwide violent unrest is not established by these sources.",
       "sourceNumbers": [
        1,
@@ -1634,7 +1309,7 @@
        "sourceClaims": "Richmond election officials described the local threats and police response [2]; national election-security monitoring characterized threat activity on election day as limited [3].",
        "counterevidence": "The available national reporting does not establish widespread post-election violent disorder [3]. The Richmond threats were not confirmed as actual attacks [2].",
        "alternativeExplanation": "The activity may reflect separate local grievances and hoaxes rather than an organized campaign. ACLED recorded distinct protest issues rather than one national command structure [1].",
-       "limitations": "Reporting does not cover every city or incident, and demonstrations alone do not establish violent civil unrest. National-level monitoring can undercount local disturbances [1][3]. Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [1]",
+       "limitations": "Reporting does not cover every city or incident, and demonstrations alone do not establish violent civil unrest. National-level monitoring can undercount local disturbances [1][3]. Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess if corroborated violent incidents spread across several metropolitan areas, if repeated threats disrupt essential services, or if fresh incident data contradict the present localized pattern [1][2][3].",
        "sourceNumbers": [
         1,
@@ -1649,31 +1324,29 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "United States nationwide baseline; risk from disparate actors, not a finding of a specific imminent plot.",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "The 2026 intelligence assessment describes a persistent, varied terrorism threat to U.S. interests and the homeland [4]. DOJ identifies lone-offender violence and online radicalization among the continuing challenges [5], while CSIS finds no single dominant terrorist actor [7]. This supports a continued, non-specific threat assessment rather than a claim of an imminent nationwide attack [6]. A federal indictment unsealed on 10 November alleges that a man jailed on terrorism charges relayed messages to Iranian operatives planning an attack on a British air base used by U.S. forces; the charges are allegations, and the case is consistent with the existing level. [87] Weekly review, 15–22 November: an Iranian intelligence agent was sentenced to 330 months for a foiled plot to assassinate US officials. [93]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "The 2026 intelligence assessment describes a persistent, varied terrorism threat to U.S. interests and the homeland [4]. DOJ identifies lone-offender violence and online radicalization among the continuing challenges [5], while CSIS finds no single dominant terrorist actor [7]. This supports a continued, non-specific threat assessment rather than a claim of an imminent nationwide attack [6]. A federal indictment unsealed on 10 November alleges that a man jailed on terrorism charges relayed messages to Iranian operatives planning an attack on a British air base used by U.S. forces; the charges are allegations, and the case is consistent with the existing level. [87]",
       "sourceNumbers": [
        4,
        5,
-       6,
        7,
-       87,
-       93
+       6,
+       87
       ],
       "evidenceReview": {
        "facts": "ODNI evaluates a geographically varied terrorism threat and homeland risk [4]. DOJ describes evolving terrorist tactics and online mobilization [5]. An indictment unsealed in New York on 10 November charges three men in an alleged Iran-backed effort that included a planned bombing of a British air base used by the U.S. Air Force. [87]",
        "sourceClaims": "DOJ characterizes the threat environment as heightened in its 2026–2030 strategic plan [5]. CSIS separately identifies a fragmented landscape of groups, networks, and individuals [7]. Prosecutors allege the case is part of Iran-backed plotting of nearly 20 attacks on Jewish communities in Europe and the United States; these are unadjudicated charges, and two defendants are not in U.S. custody. [87]",
        "counterevidence": "The DHS National Terrorism Advisory System is the mechanism for public advisories, and its listed status should be checked separately; a persistent background threat does not itself mean a specific imminent operation [6].",
        "alternativeExplanation": "Some apparent increases in public warnings may reflect intelligence collection and improved reporting, not a confirmed acceleration in attempted attacks. Threat actors and motivations are heterogeneous [7].",
-       "limitations": "Open reporting cannot determine the status of undisclosed investigations or forecast an individual attacker. Annual assessments are strategic baselines rather than real-time tactical warnings [4][6]. Weekly review, 15–22 November: the 17 November sentencing concerns a foiled, state-directed plot and supports the existing state-linked threat picture rather than a higher level. [93]",
+       "limitations": "Open reporting cannot determine the status of undisclosed investigations or forecast an individual attacker. Annual assessments are strategic baselines rather than real-time tactical warnings [4][6]. Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Raise the assessment only after corroborated recent attacks, disrupted plots, or a credible specific advisory; lower it if sustained threat indicators weaken. Consult DHS advisories and current case reporting [5][6][7].",
        "sourceNumbers": [
         4,
         5,
-        6,
-        7,
         87,
-        93
+        7,
+        6
        ]
       }
      },
@@ -1683,8 +1356,8 @@
       "trend": "No Comparison",
       "confidence": "Low",
       "scope": "Armed fighting within U.S. territory only; U.S. deployments and combat operations overseas are excluded.",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "ODNI describes threats to the U.S. homeland while emphasizing its geographic and deterrent advantages [4]. ACLED monitors U.S. political violence and demonstrations [8], but isolated criminal or political incidents do not by themselves constitute sustained organized armed conflict. The reviewed material does not establish an active domestic war; this is a low-confidence national baseline, not a guarantee against localized violence.",
       "sourceNumbers": [
        4,
@@ -1695,7 +1368,7 @@
        "sourceClaims": "ODNI warns that hostile states and nonstate actors have capabilities to threaten the homeland; this is a capability assessment, not a declaration of active fighting within U.S. territory [4].",
        "counterevidence": "A background threat of terrorism or political violence must not be misclassified as sustained armed conflict. ACLED tracks discrete violent events as well as conflicts [8].",
        "alternativeExplanation": "Localized violent incidents may be criminal, ideological, or interpersonal rather than part of an organized armed campaign. Event classification must distinguish those possibilities [8].",
-       "limitations": "This baseline is derived from strategic public reporting and event-monitoring coverage, not an exhaustive audit of every U.S. jurisdiction. It may miss rapidly developing organized activity [4][8]. Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [4]",
+       "limitations": "This baseline is derived from strategic public reporting and event-monitoring coverage, not an exhaustive audit of every U.S. jurisdiction. It may miss rapidly developing organized activity [4][8]. Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reclassify if verified sustained exchanges of fire between organized groups, seizure and defense of territory, or repeated coordinated military-style attacks emerge on U.S. soil [4][8].",
        "sourceNumbers": [
         4,
@@ -1714,8 +1387,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Kyiv region and isolated urban protest locations, not all of Ukraine",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Clashes with security forces at a National Guard facility near Kyiv on 2 November establish a localized violent civic disturbance distinct from the frontline war. [9][10]",
       "sourceNumbers": [
        9,
@@ -1726,7 +1399,7 @@
        "sourceClaims": "The Ukrainian security service reported detaining alleged organizers; its account of paid provocation is an investigative allegation rather than an adjudicated finding. [9][10]",
        "counterevidence": "Investigations remain underway, and the reporting does not demonstrate sustained riots across Ukrainian cities. [9][10]",
        "alternativeExplanation": "Conscription grievances, rumor circulation and possible organized agitation may have contributed simultaneously. [9][10]",
-       "limitations": "No verified national incident series allows a claim of nationwide escalating disorder. [9][10] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [9]",
+       "limitations": "No verified national incident series allows a claim of nationwide escalating disorder. [9][10] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess if comparable violent clashes recur in other regions or police release verified incident totals. [9][10]",
        "sourceNumbers": [
         9,
@@ -1740,8 +1413,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Rivne, Kyiv and other sites identified in security investigations",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Ukraine reports multiple intercepted bombing plots away from active combat zones; the threat is material but the reported plans were disrupted. [11][12]",
       "sourceNumbers": [
        11,
@@ -1752,7 +1425,7 @@
        "sourceClaims": "The Ukrainian service attributes the plots to Russian-directed agents; arrests and suspicions are not court convictions. [11][12]",
        "counterevidence": "Both cited examples were described as thwarted, not completed mass-casualty attacks. [11][12]",
        "alternativeExplanation": "State-directed sabotage overlaps with wartime intelligence operations; not every attack on military infrastructure is terrorism. [11][12]",
-       "limitations": "Independent access to case files and undisclosed investigations is limited. [11][12] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [11]",
+       "limitations": "Independent access to case files and undisclosed investigations is limited. [11][12] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Change classification if independently corroborated civilian-targeted attacks occur or the allegations fail evidentiary review. [11][12]",
        "sourceNumbers": [
         11,
@@ -1766,24 +1439,24 @@
       "trend": "Rising",
       "confidence": "High",
       "scope": "Frontline regions and nationwide exposure to missiles and drones",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "Verified sustained Russian–Ukrainian military operations and recurring civilian harm meet the ongoing-armed-conflict threshold. [13] Strikes continued in the week to 15 November: attacks killed at least seven civilians and injured 80 over the day reported on 14 November, and the grid operator kept all-day power cuts after strikes on the energy system. [60][61] The UN monitoring mission reported on 17 November that civilian deaths in the first ten months of 2026 already exceed all of 2025, and that intensified October attacks on the energy system forced nationwide rolling power outages. [73] The UN humanitarian coordinator said attacks on civilians and energy infrastructure are intensifying ahead of winter, which supports the Rising trend. [74] Weekly review, 15–22 November: Russian ballistic missiles hit Kyiv's North and South bridges, and a triple-tap strike on Kryvyi Rih on 21 November killed a child and an emergency worker. [91][92]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "Verified sustained Russian–Ukrainian military operations and recurring civilian harm meet the ongoing-armed-conflict threshold. [13] Strikes continued in the week to 15 November: attacks killed at least seven civilians and injured 80 over the day reported on 14 November, and the grid operator kept all-day power cuts after strikes on the energy system. [60][61] The UN monitoring mission reported on 17 November that civilian deaths in the first ten months of 2026 already exceed all of 2025, and that intensified October attacks on the energy system forced nationwide rolling power outages. [73] The UN humanitarian coordinator said attacks on civilians and energy infrastructure are intensifying ahead of winter, which supports the Rising trend. [74] Review, 23 November–4 December: Russian strikes on 1 December killed six people and damaged the British ambassador's residence in Kyiv, and a strike on Kyiv on 3 December killed at least 10. [92][93]",
       "sourceNumbers": [
        13,
        60,
        61,
        73,
        74,
-       91,
-       92
+       92,
+       93
       ],
       "evidenceReview": {
        "facts": "UN monitors verified 328 civilians killed and 2,105 injured in September, with casualties across 22 regions and Kyiv. [13] On 14 November regional authorities reported at least seven civilians killed and 80 injured in Russian attacks over the previous day, with 96 Shahed-type drones launched; Ukrenergo scheduled all-day power cuts on 13 November after strikes on the grid. [60][61] In October 2026 UN monitors recorded 372 civilians killed and 1,981 injured, 95 per cent more than in October 2025; Ukrainian authorities reported on 16 November that bombs striking a school and shelter in Komyshuvakha on 2 November killed 72 people, a toll the UN was still verifying. [73]",
        "sourceClaims": "The UN mission documented a year-over-year increase in civilian casualties, which is a measure of exposure rather than territorial control. [13] The UN Resident and Humanitarian Coordinator described Russian attacks on civilians and energy infrastructure as intensifying ahead of winter. [74]",
        "counterevidence": "Monthly casualty totals cannot establish the outcome of individual operations or guarantee the same intensity in each region. [13] The UN also recorded Ukrainian attacks on electricity infrastructure in Russian-occupied territory, so energy strikes are not one-sided; this does not alter the level. [73]",
        "alternativeExplanation": "More frequent urban strikes can raise casualty totals independently of any movement of the front. [13]",
-       "limitations": "The cited UN monthly datasets run to October; November events require separate verification. [13] Weekly review, 15–22 November: strikes on Kyiv's bridges and repeated strikes on responders support the existing Rising trend; casualty counts change between reports. [91][92]",
+       "limitations": "The cited UN monthly datasets run to October; November events require separate verification. [13] Review, 23 November–4 December: escalating strikes on cities and the grid support the Rising trend; casualty counts change between reports. [92][93]",
        "revisionTriggers": "Monitor verified ceasefires, strikes and geographic shifts in active military engagements. [13]",
        "sourceNumbers": [
         13,
@@ -1791,8 +1464,8 @@
         61,
         73,
         74,
-        91,
-        92
+        92,
+        93
        ]
       }
      }
@@ -1807,27 +1480,27 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Khartoum and conflict-affected Darfur, Kordofan and Blue Nile; nationwide displacement and fragmented governance, with unequal regional intensity",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Fragmented civilian governance, coercive territorial control by opposing authorities, interrupted essential services and large-scale displacement establish severe internal instability independent of protest counts. [48][49] Khartoum teachers’ strikes are an additional, not primary, indicator of civic disruption. [14][15] The civil war itself is assessed separately under Armed Conflict.",
       "sourceNumbers": [
-       14,
-       15,
        48,
-       49
+       49,
+       14,
+       15
       ],
       "evidenceReview": {
        "facts": "UK Home Office country reporting describes Sudan’s wartime security situation, including territory held by opposing authorities and disrupted state functions. [48] UN refugee and migration agencies, cited by Reuters on 6 November, warned that millions of displaced Sudanese risk losing shelter as funds run low. [49] Khartoum teachers have sustained a strike since late October. [14][15]",
        "sourceClaims": "Displacement and shelter warnings are UN agency assessments relayed by Reuters. [49] Union representatives attribute the teachers’ strike to inadequate pay and conditions. [14][15]",
        "counterevidence": "Some states and cities experience lower levels of direct violence and retain functioning institutions. [48] The teachers’ labor action does not establish widespread violent rioting, and some staff reportedly returned to work. [14][15]",
        "alternativeExplanation": "Much of the disruption follows from the war and humanitarian funding shortfalls rather than organized anti-government protest; this rating measures loss of civil order and governance, not battlefield casualties. [48][49]",
-       "limitations": "Wartime reporting has major coverage and attribution gaps, and conditions vary sharply between regions; the rating does not imply continuous riots in every part of Sudan. [48][49] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [14]",
+       "limitations": "Wartime reporting has major coverage and attribution gaps, and conditions vary sharply between regions; the rating does not imply continuous riots in every part of Sudan. [48][49] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess on verified restoration or deterioration of civic institutions, a sustained return of residents, extension of emergency restrictions, or independently documented mass unrest. [48][49]",
        "sourceNumbers": [
-        14,
-        15,
         48,
-        49
+        49,
+        14,
+        15
        ]
       }
      },
@@ -1837,8 +1510,8 @@
       "trend": "No Comparison",
       "confidence": "Low",
       "scope": "Threat associated with designated armed Islamist networks; incident-level geography uncertain",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "A U.S. terrorist organization designation establishes an identified threat actor, but publicly accessible evidence does not separate all reported abuses from Sudan’s battlefield violence. [16][17]",
       "sourceNumbers": [
        16,
@@ -1849,7 +1522,7 @@
        "sourceClaims": "The State Department also flags a terrorism concern in its Sudan travel advisory; designation is a U.S. governmental legal determination, not an independent count of attacks. [16][17]",
        "counterevidence": "War-related atrocities and fighting are independently prominent; the two sources do not supply a distinct October–November terrorism event total. [16][17]",
        "alternativeExplanation": "Some actions attributed to the designated organization may overlap with direct participation in the civil war. [16][17]",
-       "limitations": "Classification has low confidence because open-source incident attribution is poor. [16][17] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [16]",
+       "limitations": "Classification has low confidence because open-source incident attribution is poor. [16][17] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Escalate only with independently documented intentional terror attacks distinct from battlefield hostilities, or lower after verified demobilization. [16][17]",
        "sourceNumbers": [
         16,
@@ -1863,25 +1536,27 @@
       "trend": "No Comparison",
       "confidence": "High",
       "scope": "Darfur, Kordofan, Blue Nile, Abyei, and drone-strike exposure elsewhere",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "The Sudanese Armed Forces–Rapid Support Forces war remains active, including strikes far from main frontlines. [18] Fighting continued in Kordofan in the week to 15 November. [62] On 16 November a local rights group reported an army airstrike that killed at least 13 people in the Abu Qalb area of West Kordofan. [75]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "The Sudanese Armed Forces–Rapid Support Forces war remains active, including strikes far from main frontlines. [18] Fighting continued in Kordofan in the week to 15 November. [62] On 16 November a local rights group reported an army airstrike that killed at least 13 people in the Abu Qalb area of West Kordofan. [75] Review, 23 November–4 December: a suspected drone strike hit a humanitarian guesthouse in Nyala on 2 December, and the UN says drones have killed more than 1,630 civilians this year. [94]",
       "sourceNumbers": [
        18,
        62,
-       75
+       75,
+       94
       ],
       "evidenceReview": {
        "facts": "The UN reported further deadly drone attacks across multiple states and injuries at an Abyei market in October. [18] On 13 November army sources said troops seized areas around al-Khuway in West Kordofan after clashes with the RSF, and the army said it shot down a drone that crossed into Blue Nile from Ethiopia. [62] Political.org reported that the Emergency Lawyers group said an army airstrike killed at least 13 people, including women and children, in Abu Qalb, Abu Zabad locality, West Kordofan, announced on 16 November. [75]",
        "sourceClaims": "UN officials attributed the broader crisis to continuing battles between SAF, RSF and aligned forces. [18] Advances and drone interceptions are claims by one party's military sources. [62] The toll and attribution come from Emergency Lawyers; a second monitor put the toll at 15, and the army had not publicly addressed the allegation. [75]",
        "counterevidence": "Individual strike attribution and the total number of casualties are sometimes preliminary. [18]",
        "alternativeExplanation": "The spread of drones creates risk outside conventional ground fronts. [18]",
-       "limitations": "Combatant control and casualty verification remain difficult in access-restricted zones. [18] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): other reports of West Kordofan strikes and a UN drone-strike report could not be read and are not cited; the cited report is consistent with the existing level and scope. [75]",
+       "limitations": "Combatant control and casualty verification remain difficult in access-restricted zones. [18] Review, 23 November–4 December: drone warfare continues; attribution of the Nyala strike is disputed and unverified. [94]",
        "revisionTriggers": "Adjust only on evidence of a sustained ceasefire, withdrawal or substantial escalation in verified combat. [18]",
        "sourceNumbers": [
         18,
         62,
-        75
+        75,
+        94
        ]
       }
      }
@@ -1896,14 +1571,14 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Yangon, Mandalay, Ayeyarwady and contested regions, including conflict-affected states; urban repression and territorial fighting are distinct",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Sustained military repression of civilian opposition, mass arrests and surveillance, restricted civic freedoms, forced recruitment and political fragmentation warrant High domestic instability. [50][51] Demonstrations continue in urban centers despite fear of repression [19][20], and military strikes on civilian sites compound disruption of ordinary life. [52] Fighting between the junta and organized resistance is assessed separately as Ongoing Conflict.",
       "sourceNumbers": [
-       19,
-       20,
        50,
        51,
+       19,
+       20,
        52
       ],
       "evidenceReview": {
@@ -1911,14 +1586,14 @@
        "sourceClaims": "Casualty details for the 2 November strikes come from sources cited by Reuters. [52] Canadian government advice warns that demonstrations can turn violent; it does not state that each gathering has been violent. [19]",
        "counterevidence": "Fear of repression suppresses visible demonstrations, and some cities retain administrative functions despite these conditions. [19][50] The November Yangon march was not independently described as a riot. [20]",
        "alternativeExplanation": "Low visible protest counts may reflect coercion rather than reduced grievances; resistance attacks belong under armed conflict or terrorism assessments, not protest activity. [50][51]",
-       "limitations": "Access restrictions, surveillance and communications controls make protests, arrests and forced recruitment difficult to enumerate independently. [50][51][52] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [19]",
+       "limitations": "Access restrictions, surveillance and communications controls make protests, arrests and forced recruitment difficult to enumerate independently. [50][51][52] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess after verified mass arrests, civil disobedience or crowd violence, or after durable restoration of rights and reduced coercive restrictions. [19][50][51]",
        "sourceNumbers": [
-        19,
-        20,
         50,
         51,
-        52
+        20,
+        52,
+        19
        ]
       }
      },
@@ -1928,8 +1603,8 @@
       "trend": "No Comparison",
       "confidence": "Low",
       "scope": "Urban public sites and politically linked targets, especially Yangon and Mandalay",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Governments warn of politically motivated bomb attacks and IED threats beyond conventional battlefronts, but attribution varies. [19][21]",
       "sourceNumbers": [
        19,
@@ -1940,7 +1615,7 @@
        "sourceClaims": "The UK description concerns opposition-targeted attacks and not a single globally designated terrorist organization. [19][21]",
        "counterevidence": "Many operations against military outposts belong under armed conflict rather than terrorism, and no independently checked November public-target attack total is available. [19][21]",
        "alternativeExplanation": "Urban sabotage, targeted resistance operations and terrorist violence require separate intent-and-target review. [19][21]",
-       "limitations": "There is uncertainty in actor attribution and whether individual attacks primarily target civilians. [19][21] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [19]",
+       "limitations": "There is uncertainty in actor attribution and whether individual attacks primarily target civilians. [19][21] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Upgrade after independently corroborated deliberate attacks on civilian public venues; downgrade if recent targeted-IED evidence weakens. [19][21]",
        "sourceNumbers": [
         19,
@@ -1954,29 +1629,31 @@
       "trend": "No Comparison",
       "confidence": "High",
       "scope": "Rakhine, Mon, Bago, Sagaing and other active theatres",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "Sustained conflict between Myanmar’s armed forces and organized opposition is well established. [22][23] On 19 November the International Court of Justice found Myanmar responsible for genocide against the Rohingya in Rakhine State, a binding legal finding about the 2017 operations rather than a new incident. [76] The UN Secretary-General said on 16 November that suffering had reached epic proportions and urged protection of civilians [77], and Insecurity Insight attributes most attacks on health care since the coup to the military, with airstrikes the leading cause of facility damage. [78]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "Sustained conflict between Myanmar’s armed forces and organized opposition is well established. [22][23] On 19 November the International Court of Justice found Myanmar responsible for genocide against the Rohingya in Rakhine State, a binding legal finding about the 2017 operations rather than a new incident. [76] The UN Secretary-General said on 16 November that suffering had reached epic proportions and urged protection of civilians [77], and Insecurity Insight attributes most attacks on health care since the coup to the military, with airstrikes the leading cause of facility damage. [78] Review, 23 November–4 December: the UN human rights chief said military strikes killed nearly 80 people, including children, in attacks on a wedding venue, a residential area and a school. [95]",
       "sourceNumbers": [
        22,
        23,
        76,
        77,
-       78
+       78,
+       95
       ],
       "evidenceReview": {
        "facts": "UN investigators documented a deadly Rakhine market airstrike under investigation; November reporting described continued military operations near the Mon–Bago border. [22][23] Insecurity Insight recorded at least 1,979 attacks on health care between the February 2021 coup and 15 October 2026, over 65% attributed to the Myanmar armed forces. [78] The ICJ judgment in The Gambia v. Myanmar is final and binding on the parties. [76]",
        "sourceClaims": "Myanmar state media claimed capture of eleven opposition facilities; the Associated Press could not independently verify the claim. [22][23] The Secretary-General called on all parties to protect civilians and allow unhindered humanitarian access, and repeated calls for the release of Aung San Suu Kyi. [77]",
        "counterevidence": "Claims about exact territorial control require verification, and the UN investigation does not yet adjudicate responsibility for the market attack. [22][23] The ICJ ruling concerns 2017 clearance operations and does not itself measure current fighting intensity. [76]",
        "alternativeExplanation": "Air power and contested ground positions explain risks to civilians without proving a single nationwide front. [22][23]",
-       "limitations": "Independent access to battle zones is curtailed. [22][23] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no new battlefield incident in the period could be read from an accessible source; the new material is consistent with the existing level and scope. [76][78]",
+       "limitations": "Independent access to battle zones is curtailed. [22][23] Review, 23 November–4 December: an intensified air campaign supports the existing level; the military denies civilian harm. [95]",
        "revisionTriggers": "Monitor independently confirmed changes in frontlines, verified airstrikes and cessation-of-hostilities agreements. [22][23]",
        "sourceNumbers": [
         22,
         23,
+        78,
         76,
         77,
-        78
+        95
        ]
       }
      }
@@ -1991,8 +1668,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Sanaa, Aden, Shabwa, Hadramawt and west-coast conflict effects; intensity differs between north and south",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Multiple competing authorities, repression of demonstrators, arbitrary detentions, weakened public institutions and extensive civilian disruption merit High civil unrest. [24][25][53] This is assessed separately from Houthi–government and cross-border hostilities [54]; Houthi military attacks are not counted as additional terrorist or protest incidents. The 15 November release of 600 conflict-related detainees by the Sana'a authorities is a de-escalatory signal but does not change the level. [82]",
       "sourceNumbers": [
        24,
@@ -2006,11 +1683,11 @@
        "sourceClaims": "HRW reports allegations of deaths and arbitrary detentions after protest actions. [25] The Saudi-led coalition’s account of intercepting Houthi missiles fired towards Riyadh on 10 November is a party claim reported by Reuters. [54] The ICRC reported that authorities in Sana'a unilaterally released 600 conflict-related detainees on 15 November. [82]",
        "counterevidence": "Not all demonstrations were violent, and some political rallies proceeded without major clashes. [24][25] Civil unrest varies substantially between north and south. [24] A large detainee release is a de-escalatory signal, but it does not establish an end to arbitrary detention or restore unified governance. [82]",
        "alternativeExplanation": "Mobilization may be driven by governance failures, unpaid salaries and southern political demands rather than battlefield activity; Houthi capability is relevant to the separate terrorism assessment. [24][53][54]",
-       "limitations": "Limited independent access and shifting territorial control weaken comparison of protest and detention frequency, and state actors and armed movements may give partisan incident accounts. [24][53] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [24]",
+       "limitations": "Limited independent access and shifting territorial control weaken comparison of protest and detention frequency, and state actors and armed movements may give partisan incident accounts. [24][53] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess on violent protest cycles, new detention campaigns, verified restoration of governance or a durable settlement. [25][53]",
        "sourceNumbers": [
-        24,
         25,
+        24,
         53,
         54,
         82
@@ -2023,8 +1700,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Abyan, Shabwah, Hadramawt, public infrastructure and population centers",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "AQAP and other extremist networks remain active while the designated Houthi organization presents a separate persistent attack threat. [26][27]",
       "sourceNumbers": [
        26,
@@ -2035,7 +1712,7 @@
        "sourceClaims": "South24 reported a strike on a suspected AQAP operative near Mukalla; the suspect’s identity and the strike’s outcome were not independently confirmed. [26][27]",
        "counterevidence": "The Mukalla report alone does not prove a completed AQAP attack; the broader advisory describes a persistent threat rather than a specific imminent operation. [26][27]",
        "alternativeExplanation": "Extremist attacks and military strikes by parties to the civil war can overlap and must be counted carefully. [26][27]",
-       "limitations": "Public reports cannot confirm every cell’s capacity, and military sources have incentives in attribution. [26][27] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [26]",
+       "limitations": "Public reports cannot confirm every cell’s capacity, and military sources have incentives in attribution. [26][27] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Lower only if incident reporting and independent threat evidence decline; escalate on corroborated major civilian attacks. [26][27]",
        "sourceNumbers": [
         26,
@@ -2049,37 +1726,39 @@
       "trend": "Rising",
       "confidence": "High",
       "scope": "Active frontlines across Yemen, most intensely Lahj, Taiz and Marib and the approaches to Aden, with cross-border strike exposure",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "UN diplomats reported Yemen had returned to full-scale war by early October. [28] Hostilities continued in the week to 15 November, including claimed Houthi strikes on Saudi infrastructure. [63][64] The trend is Rising compared with the 15 November review: WHO reported on 17 November that front lines had moved rapidly through Lahj and were approaching Aden [80]; UNHCR said clashes had reached Kharaz refugee camp in Lahj [81]; government forces withdrew from Bab al-Mandeb as the Houthis advanced [89]; and the Saudi-led coalition struck 60 Houthi military sites while fierce battles were reported in Taiz. [88] UNICEF reported Houthi forces about 60 kilometres from Aden. [79] Weekly review, 15–22 November: on 21 November government-aligned forces were fighting Houthi units near Mabaq in northern Lahij, on the Taiz–Aden supply route. [90]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "UN diplomats reported Yemen had returned to full-scale war by early October. [28] Hostilities continued in the week to 15 November, including claimed Houthi strikes on Saudi infrastructure. [63][64] The trend is Rising compared with the 15 November review: WHO reported on 17 November that front lines had moved rapidly through Lahj and were approaching Aden [80]; UNHCR said clashes had reached Kharaz refugee camp in Lahj [81]; government forces withdrew from Bab al-Mandeb as the Houthis advanced [89]; and the Saudi-led coalition struck 60 Houthi military sites while fierce battles were reported in Taiz. [88] UNICEF reported Houthi forces about 60 kilometres from Aden. [79] Review, 23 November–4 December: Houthi forces were reported about 60 km from Aden, where defenders have built a fortified line, and the WFP said fighting since September had displaced more than 370,000 people. [90][91]",
       "sourceNumbers": [
        28,
        63,
        64,
-       79,
        80,
        81,
-       88,
        89,
-       90
+       88,
+       79,
+       90,
+       91
       ],
       "evidenceReview": {
        "facts": "The UN Special Envoy described renewed hostilities on several frontlines and a deterioration from the earlier truce. [28] On 11 November both sides claimed heavy losses in intensified attacks; on 13 November the Houthis said they struck a Saudi pipeline that bypasses Hormuz. [63][64] WHO's health emergency operations count reached 12,779 casualties, including 2,260 deaths, by 16 November, with Marib and Lahj carrying the burden; it reported front lines moving through Lahj towards Aden. [80] UNHCR reported clashes at Kharaz camp, putting some 9,600 refugees at increased risk. [81] UNICEF reported at least 64 children killed and the same number injured since 3 September, mainly in Taiz and Lahj. [79] On 16 November Yemeni government forces pulled out of Bab al-Mandeb as the Houthis edged closer to Aden [89]; on 18 November the Saudi-led coalition said it hit 60 Houthi military sites, with fierce battles reported in Taiz. [88]",
        "sourceClaims": "Each warring party may give competing claims about territorial gains and military losses. [28] The government's figure of 190 Houthi fighters killed and wounded and the Houthi pipeline claim are unverified party claims. [63][64] UNICEF gives the 60-kilometre distance of Houthi forces from Aden as reported, not as an independently verified position. [79]",
        "counterevidence": "An official description of full-scale war does not imply every governorate is equally exposed at all times. [28] WHO's daily casualty average fell to about 128 from about 225, although it notes incomplete reporting, so the figures are a minimum and do not show de-escalation. [80]",
        "alternativeExplanation": "Drones, missiles and interlinked regional operations may raise exposure outside ground combat areas. [28]",
-       "limitations": "Independent civilian casualty verification and precise battlefield positions remain limited. [28] Weekly review, 15–22 November: fighting on the Taiz–Aden route on 21 November supports the Rising trend; the front's exact position is not independently verified. [90] For the Al Jazeera reports, only their headlines and summaries were verified. [88][89]",
+       "limitations": "Independent civilian casualty verification and precise battlefield positions remain limited. [28] For the Al Jazeera reports, only their headlines and summaries were verified. [88][89] Review, 23 November–4 December: continued advances and mass displacement support the Rising trend; front positions are not independently verified. [90][91]",
        "revisionTriggers": "Monitor documented ceasefires, territorial offensives, maritime attacks and cross-border escalation. [28] Revert the trend if the front stabilises away from Aden or a verified ceasefire takes hold. [80]",
        "sourceNumbers": [
         28,
         63,
         64,
-        79,
         80,
         81,
-        88,
+        79,
         89,
-        90
+        88,
+        90,
+        91
        ]
       }
      }
@@ -2094,15 +1773,15 @@
       "trend": "No Comparison",
       "confidence": "High",
       "scope": "Port-au-Prince, Ouest, Centre, Artibonite and vulnerable transport routes; not every department is equally affected",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Armed gangs exercising quasi-governmental territorial control, intimidation of residents, broken transport corridors, mass displacement, retaliatory attacks and impaired civilian governance justify High civil disorder. [30][55] Security operations remain contested [29], and police confrontations at demonstrations are additional rather than primary indicators [31][32]; ordinary political demonstrations are not assumed to be violent. Gang control continues to displace residents beyond the capital's core, as in Kenscoff. [67] OHCHR reported on 17 November that violent armed groups still control large areas of Port-au-Prince and beyond, with an estimated 1.49 million people displaced [83], and IOM tracked new displacement after armed violence in Saint-Marc, Artibonite, during 9–16 November. [84]",
       "sourceNumbers": [
-       29,
        30,
+       55,
+       29,
        31,
        32,
-       55,
        67,
        83,
        84
@@ -2112,17 +1791,17 @@
        "sourceClaims": "The Haitian prime minister’s 7 November statement on a gang leader’s death is an official claim reported by Reuters. [29] Protest organizers attributed responsibility for the July injury to police. [31]",
        "counterevidence": "Gang suppression operations reportedly recovered some areas and reduced attacks on civilians in some districts, although gains are patchy and fragile. [29][30] Recent November rallies have not been established as violent. [29]",
        "alternativeExplanation": "Much of the disorder stems from criminal competition for territory and revenue; crime, terrorism and armed-conflict classifications overlap without being identical. [30][55]",
-       "limitations": "Territorial control shifts quickly and reporting from gang-held areas is incomplete; the July and September protest clashes do not show a continuous nationwide protest wave. [30][31][32] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): new UN and IOM reporting is consistent with the existing level and scope, including Artibonite. [83][84]",
+       "limitations": "Territorial control shifts quickly and reporting from gang-held areas is incomplete; the July and September protest clashes do not show a continuous nationwide protest wave. [30][31][32] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess on verified territorial recapture, restored police access and basic services, gang retaliation, or a material change in civilian control. [29][30][55]",
        "sourceNumbers": [
-        29,
         30,
+        55,
         31,
         32,
-        55,
         67,
         83,
-        84
+        84,
+        29
        ]
       }
      },
@@ -2132,8 +1811,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Port-au-Prince, Artibonite, Centre and gang-influenced transit areas",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "The United States formally designated Viv Ansanm and Gran Grif as terrorist organizations; the UN continues to document lethal coercive attacks by Haitian armed groups. [30][33] OHCHR reports that, as security operations intensify, armed groups have carried out retaliatory attacks on residents suspected of cooperating [83], and Amnesty International documented the 23 August Kenscoff attack by Viv Ansanm gangs. [85]",
       "sourceNumbers": [
        30,
@@ -2146,13 +1825,13 @@
        "sourceClaims": "The designation represents the U.S. legal position; the UN describes gangs and violence without labeling every member or incident as terrorism. [30][33] OHCHR's account of retaliatory attacks is drawn from UN monitoring and does not label each incident as terrorism. [83]",
        "counterevidence": "Not all gang homicides are necessarily politically motivated attacks; allegations about individual events require separate corroboration. [30][33]",
        "alternativeExplanation": "The violence also has criminal and territorial incentives and should not be collapsed into one ideological campaign. [30][33]",
-       "limitations": "Open sources are incomplete about each perpetrator’s organization and motive. [30][33] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): new reporting is consistent with the existing level; the Kenscoff events predate the review period. [85]",
+       "limitations": "Open sources are incomplete about each perpetrator’s organization and motive. [30][33] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess following verified attacks by named designated groups and documented changes in their territorial control. [30][33]",
        "sourceNumbers": [
         30,
         33,
-        83,
-        85
+        85,
+        83
        ]
       }
      },
@@ -2162,33 +1841,35 @@
       "trend": "No Comparison",
       "confidence": "High",
       "scope": "Port-au-Prince/Ouest, Artibonite and Centre, with spillover concerns; hostilities are regionally concentrated, not nationwide",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "Geneva Academy’s War WATCH project classifies a continuing non-international armed conflict between Haiti, supported by the Gang Suppression Force, and the Viv Ansanm coalition. [56][57] UN reporting documents hostilities, joint security operations, territorial control and rival gang fighting. [30][34] This reflects organized, persistent armed fighting rather than a conventional front-line war across the whole country. Police operations and gunfights continued into November. [65][66] OHCHR documented 4,595 people killed and 2,050 injured by armed violence between January and 31 October and said the Gang Suppression Force has yet to be fully deployed. [83]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "Geneva Academy’s War WATCH project classifies a continuing non-international armed conflict between Haiti, supported by the Gang Suppression Force, and the Viv Ansanm coalition. [56][57] UN reporting documents hostilities, joint security operations, territorial control and rival gang fighting. [30][34] This reflects organized, persistent armed fighting rather than a conventional front-line war across the whole country. Police operations and gunfights continued into November. [65][66] OHCHR documented 4,595 people killed and 2,050 injured by armed violence between January and 31 October and said the Gang Suppression Force has yet to be fully deployed. [83] Review, 23 November–4 December: Haitian, Salvadoran and Gang Suppression Force units retook a power plant, the Coast Guard headquarters and the national penitentiary and pushed into Carrefour. [96]",
       "sourceNumbers": [
-       30,
-       34,
        56,
        57,
+       30,
+       34,
        65,
        66,
-       83
+       83,
+       96
       ],
       "evidenceReview": {
        "facts": "War WATCH classifies the situation as a continuing non-international armed conflict and reviewed related legal developments in October 2026. [56][57] The UN documented hostilities, joint security operations and attacks against multinational personnel [30], and BINUH recorded killings in rival gang fighting during the second quarter. [34] Haitian police said they had neutralised Boston gang leader Mathias Saintil in Cité Soleil; on 6 November the 400 Mawozo gang said it had contacted the state disarmament commission while gunfights persisted. [65][66] OHCHR documented 4,595 killed and 2,050 injured due to armed violence from January to 31 October, including 1,167 killed between July and September. [83]",
        "sourceClaims": "The non-international armed conflict classification is a legal assessment by War WATCH. [56][57] Casualty attributions to specific gangs or operations come from UN monitoring. [30][34]",
        "counterevidence": "Hostilities concentrate in particular regions, and security operations have recovered some neighborhoods. [30][34] The legal classification does not describe a conventional front-line war. [56] A powerful gang's outreach to the disarmament commission may signal pressure from security operations, but no disarmament has followed. [66] The Gang Suppression Force is not yet fully deployed, so the scale of joint operations remains limited. [83]",
        "alternativeExplanation": "Some violence reflects criminal competition for territory and illicit revenue alongside organized hostilities against the state. [34]",
-       "limitations": "Confidence is high for the existence of the conflict but lower for fine-grained, real-time territorial lines; aggregate casualties combine incident types. [30][34][56] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): new UN reporting is consistent with the existing level and scope. [83]",
+       "limitations": "Confidence is high for the existence of the conflict but lower for fine-grained, real-time territorial lines; aggregate casualties combine incident types. [30][34][56] Review, 23 November–4 December: offensive operations against gangs continue around the capital; outcomes are not yet established. [96]",
        "revisionTriggers": "Reassess on a verified end of organized hostilities, demobilization, lasting recovery of state control, or escalation into previously unaffected regions. [30][56][57]",
        "sourceNumbers": [
-        30,
-        34,
         56,
         57,
+        30,
+        34,
         65,
         66,
-        83
+        83,
+        96
        ]
       }
      }
@@ -2203,29 +1884,29 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Suwayda, Daraa, Quneitra, some northern regions and other sites of political demonstrations or communal tension",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Fragmented domestic authority, unresolved communal tensions, demonstrations against foreign incursions, restrictions on civilian life and continued militia confrontations create severe political and civil instability. [36][58][59] Suwayda protests over education access and governance persist [35], and official guidance notes armed clashes involving former regime factions. [37] ISIS plots and localized military fighting are assessed separately under Terrorism and Armed Conflict.",
       "sourceNumbers": [
-       35,
        36,
-       37,
        58,
-       59
+       59,
+       35,
+       37
       ],
       "evidenceReview": {
        "facts": "ACLED described Suwayda student demonstrations and road closures [35]; a UN briefing recorded an October demonstration amid continuing factional tension. [36] Security Council Report’s November forecast and a September House of Commons Library briefing describe the transition and unresolved security tensions. [58][59] The State Department notes armed clashes involving former regime factions. [37]",
        "sourceClaims": "The UN said some Suwayda demonstrators displayed Israeli flags and cautioned that this did not represent the wider Druze community. [36] Characterizations of militia confrontations come from official advisories and parliamentary briefings. [37][59]",
        "counterevidence": "The Assad-era civil war ended in 2024; an interim government controls much of the country and is integrating some formerly autonomous forces. [58][59] UN officials noted fewer violent incidents on Suwayda contact lines in October. [36]",
        "alternativeExplanation": "Local protests may address civic access, services and autonomy rather than organized armed opposition; the country is not repeating the earlier nationwide civil-war pattern. [35][58]",
-       "limitations": "Event datasets and diplomatic reporting cannot capture every local protest or confirm every allegation, and matched counts for trend comparison are unavailable. [35][36][58] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [35]",
+       "limitations": "Event datasets and diplomatic reporting cannot capture every local protest or confirm every allegation, and matched counts for trend comparison are unavailable. [35][36][58] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess on new mass communal unrest, fracture of territorial administration, sustained protests, or successful integration and reconciliation. [36][58][59]",
        "sourceNumbers": [
         35,
         36,
-        37,
         58,
-        59
+        59,
+        37
        ]
       }
      },
@@ -2235,8 +1916,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Localized extremist activity, insecure borders and public-event threat areas",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "The State Department continues to identify active terrorist organizations and specific threats within Syria. [37] Recent incidents confirm an active ISIS threat. [68][69]",
       "sourceNumbers": [
        37,
@@ -2248,7 +1929,7 @@
        "sourceClaims": "That advisory expresses a government security judgment rather than publishing a comprehensive monthly database of attacks. [37]",
        "counterevidence": "Not every violent episode in Syria involves terrorism; state-security operations and intergroup fighting must be separated. [37]",
        "alternativeExplanation": "Extremist cells can exploit fragmented authority, but intent and operational capacity vary by area. [37]",
-       "limitations": "No complete independently verified October attack inventory was assembled for this indicator. [37] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [37]",
+       "limitations": "No complete independently verified October attack inventory was assembled for this indicator. [37] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Update on validated plots, attacks, arrests, regional warnings and documented organizational capability. [37]",
        "sourceNumbers": [
         37,
@@ -2263,25 +1944,27 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Southern Syria, Suwayda and localized armed-group areas",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "Organized armed clashes and foreign military incidents continue, but the evidence does not demonstrate uniformly intensive nationwide warfare. [36][37][38]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "Organized armed clashes and foreign military incidents continue, but the evidence does not demonstrate uniformly intensive nationwide warfare. [36][37][38] Review, 23 November–4 December: a drone attack injured four internal security personnel in Suwayda. [97]",
       "sourceNumbers": [
        36,
        37,
-       38
+       38,
+       97
       ],
       "evidenceReview": {
        "facts": "The State Department notes armed clashes involving former regime factions; the UK House of Commons describes persistent communal security tensions after the transition. [36][37][38]",
        "sourceClaims": "Official advisories warn of broad exposure while specific incidents tend to cluster in particular regions. [36][37][38]",
        "counterevidence": "UN officials reported a decrease in violent incidents on Suwayda contact lines during October, a meaningful local counterindicator. [36][37][38]",
        "alternativeExplanation": "Violence may be episodic and intercommunal instead of one uninterrupted national front. [36][37][38]",
-       "limitations": "Local ceasefires and changes in actor control cannot be inferred from nationwide travel warnings. [36][37][38] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [36]",
+       "limitations": "Local ceasefires and changes in actor control cannot be inferred from nationwide travel warnings. [36][37][38] Review, 23 November–4 December: localized attacks continue; coverage of Syria in this period is thin and the level rests largely on earlier evidence. [97]",
        "revisionTriggers": "Escalate to Ongoing Conflict only with verified sustained organized fighting; lower following documented durable de-escalation. [36][37][38]",
        "sourceNumbers": [
         36,
         37,
-        38
+        38,
+        97
        ]
       }
      }
@@ -2296,8 +1979,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Herat and Kabul; incidents under severe assembly restrictions",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "A deadly crackdown on a women’s rights protest and documented recent enforcement actions indicate significant localized civic tension, not broad open street mobilization. [39][40]",
       "sourceNumbers": [
        39,
@@ -2308,7 +1991,7 @@
        "sourceClaims": "The Taliban’s justification centers on claimed dress-rule enforcement; UN monitors describe arrests and threats as human-rights concerns. [39][40]",
        "counterevidence": "The best documented violent protest incident is months old, and repression sharply limits publicly visible demonstrations. [39][40]",
        "alternativeExplanation": "Low protest counts may reflect fear and prohibitions rather than public acceptance. [39][40]",
-       "limitations": "Current street-level incident coverage is limited and repression is distinct from civil armed conflict. [39][40] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [39]",
+       "limitations": "Current street-level incident coverage is limited and repression is distinct from civil armed conflict. [39][40] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Increase after corroborated renewed lethal suppression or recurring violent protests; lower after verifiable easing of restrictions. [39][40]",
        "sourceNumbers": [
         39,
@@ -2322,8 +2005,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Kabul, northern provinces and reported IS-K network areas",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Afghanistan retains a significant extremist-attack threat including Islamic State Khorasan activity, according to official security reporting. [41] The Taliban said on 7 November that Islamic State had been cleared from Afghanistan; the claim is unverified and does not by itself lower the rating. [70]",
       "sourceNumbers": [
        41,
@@ -2334,7 +2017,7 @@
        "sourceClaims": "The U.S. advisory assesses risk to travelers; it does not establish an imminent attack in every province. [41] On 7 November the Taliban said Afghanistan had been cleared of Islamic State and that the group operates from Pakistan; this is an unverified claim by an interested party. [70]",
        "counterevidence": "The advisory cannot substitute for a complete 30-day verified attack count; IS-K activity is separate from the Taliban–Pakistan border conflict. [41] The Taliban's claim that Islamic State has been cleared from Afghanistan, if borne out by independent reporting, would support a lower rating. [70]",
        "alternativeExplanation": "Terrorist networks may be active even when large public attacks decline. [41]",
-       "limitations": "Underreporting, limited international presence and opaque security operations restrict confirmation. [41] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [41]",
+       "limitations": "Underreporting, limited international presence and opaque security operations restrict confirmation. [41] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Monitor corroborated attacks, UN counterterrorism monitoring and verifiable disruption of IS-K networks. [41]",
        "sourceNumbers": [
         41,
@@ -2348,8 +2031,8 @@
       "trend": "No Comparison",
       "confidence": "High",
       "scope": "Kunar, Helmand, Nangarhar and other Afghanistan–Pakistan border provinces",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Cross-border airstrikes and armed exchanges created sustained localized military risk in 2026, although they do not establish war across all Afghan territory. [42] Pakistan said on 2 November that it struck several Taliban border posts after gunfire. [72] Border clashes with Pakistani forces were reported repeatedly from 29 October to 12 November. [86]",
       "sourceNumbers": [
        42,
@@ -2361,7 +2044,7 @@
        "sourceClaims": "The UN documented casualties but did not independently verify every party’s account of why a target was attacked. [42]",
        "counterevidence": "Border hostilities and the Taliban’s limited domestic armed opposition differ from a nationwide multi-front civil war. [42]",
        "alternativeExplanation": "The conflict can intensify and recede episodically depending on cross-border retaliation. [42]",
-       "limitations": "Public sources do not provide complete information on troop concentrations and the latest bilateral contacts. [42] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the period warrants a change; the reported clashes support the existing level and border scope. [86]",
+       "limitations": "Public sources do not provide complete information on troop concentrations and the latest bilateral contacts. [42] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Raise if sustained large-scale frontlines open; lower after verifiable ceasefire compliance and sharp reductions in strikes. [42]",
        "sourceNumbers": [
         42,
@@ -2381,8 +2064,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Azad Jammu and Kashmir, Balochistan and other protest locations",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Recent public demonstrations, road closures and reported clashes support a distinct localized civic unrest rating. [43][44]",
       "sourceNumbers": [
        43,
@@ -2393,7 +2076,7 @@
        "sourceClaims": "Parties dispute who initiated violence in AJK; police reported a security-force fatality, while opposition sources alleged disproportionate force. [43][44]",
        "counterevidence": "The Qila Abdullah sit-in ended through negotiation, showing not all protests are sustained or violent. [43][44]",
        "alternativeExplanation": "Local demands about rights, crime and governance do not necessarily form one nationwide movement. [43][44]",
-       "limitations": "Disputed casualty figures and different political jurisdictions constrain comparisons. [43][44] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the review period warrants a change of level, trend or scope; the absence of new incidents was not treated as evidence of a lower level. [43]",
+       "limitations": "Disputed casualty figures and different political jurisdictions constrain comparisons. [43][44] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Reassess after independently confirmed further clashes, mass road closures or successful settlements. [43][44]",
        "sourceNumbers": [
         43,
@@ -2407,29 +2090,31 @@
       "trend": "Falling",
       "confidence": "High",
       "scope": "Khyber Pakhtunkhwa, Balochistan and occasional other urban targets",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
-      "rationale": "Independent Pakistani conflict tracking documents a high attack burden despite a decline from September. [45][46] Security operations continued in the week to 15 November. [71] The TTP claimed an 11 November ambush that killed 10 police in Kohat, Khyber Pakhtunkhwa. [86] Weekly review, 15–22 November: PICSS's October report recorded fewer attacks and fewer casualties than September, with deaths down 57 percent and injuries down 71 percent, while kidnappings rose 22 percent. [94]",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
+      "rationale": "Independent Pakistani conflict tracking documents a high attack burden despite a decline from September. [45][46] Security operations continued in the week to 15 November. [71] The TTP claimed an 11 November ambush that killed 10 police in Kohat, Khyber Pakhtunkhwa. [86] Review, 23 November–4 December: PICSS recorded 135 attacks in November, down 12 percent from 154 in October, and 50 security personnel killed against 57; attacks in Khyber Pakhtunkhwa rose 12 percent and quadcopter attacks increased. [98][99]",
       "sourceNumbers": [
        45,
        46,
        71,
        86,
-       94
+       98,
+       99
       ],
       "evidenceReview": {
        "facts": "PICSS data published by Dawn recorded 143 terrorist attacks during October, down from 226 in September; the State Department identifies several active violent extremist groups. [45][46] On 13 November Pakistan's military said it killed 74 'terrorists' in raids. [71] The TTP claimed responsibility for an attack on 11 November that killed 10 Pakistani policemen in Kohat district. [86]",
        "sourceClaims": "PICSS reports a falling October attack count; this is not proof the underlying extremist networks have been dismantled. [45][46] The military's figure of 74 killed is an official claim not independently verified. [71]",
        "counterevidence": "Even a sharp monthly decline leaves a substantial level of attacks and kidnapping. [45][46] A single large attack does not by itself reverse the Falling monthly trend, which rests on PICSS's October count; November data are not yet published. [86]",
        "alternativeExplanation": "Changes may reflect seasonal operational patterns, security action or tactical pauses. [45][46]",
-       "limitations": "Event coding and competing attributions may differ among monitors. [45][46] Weekly review, 15–22 November (re-checked 23 November): the Falling trend rests on PICSS's documented September–October comparison, in which both attack frequency (143 attacks, down from 226) and casualty severity (deaths down 57 percent, injuries down 71 percent) fell, while kidnappings rose. November monthly data are not yet published; Dawn's narrower count of deaths uses a different definition; and the Kohat ambush shows that high-casualty attacks continue. [94][86]",
+       "limitations": "Event coding and competing attributions may differ among monitors. [45][46] Review, 23 November–4 December: the Falling trend is kept because national attack frequency and security-force deaths fell for a second month; Khyber Pakhtunkhwa worsened, and the decline is not uniform across provinces. [98][99]",
        "revisionTriggers": "Monitor monthly confirmed attacks, civilians harmed, responsibility claims and verified security changes. [45][46]",
        "sourceNumbers": [
         45,
         46,
         71,
         86,
-        94
+        98,
+        99
        ]
       }
      },
@@ -2439,8 +2124,8 @@
       "trend": "No Comparison",
       "confidence": "Moderate",
       "scope": "Afghanistan border, Khyber Pakhtunkhwa and Baloch insurgency areas",
-      "assessedAt": "2026-11-22T17:45:00Z",
-      "reviewBy": "2026-11-29T17:45:00Z",
+      "assessedAt": "2026-12-04T14:00:00Z",
+      "reviewBy": "2026-12-11T14:00:00Z",
       "rationale": "Cross-border hostilities and insurgency-linked clashes support High localized armed conflict risk, not a claim of general nationwide war. [42][47] Border exchanges with Taliban forces continued in November. [72] Long War Journal reported repeated Taliban–Pakistani border clashes since 29 October. [86]",
       "sourceNumbers": [
        42,
@@ -2453,7 +2138,7 @@
        "sourceClaims": "Pakistani officials described the Balochistan counterterrorism operation; some militant casualty figures are security-force claims. [42][47]",
        "counterevidence": "Cross-border incidents are geographically concentrated and the fighting does not extend equally to major cities. [42][47]",
        "alternativeExplanation": "Insurgency and border exchanges are related but distinct conflict dynamics. [42][47]",
-       "limitations": "Attribution of individual border strikes and casualty counts can be contested. [42][47] Weekly review, 15–22 November (evidence last verified on 19 November; no new readable reporting from 20–22 November was found): no verified reporting in the period warrants a change; border clashes reported through 12 November support the existing level. [86]",
+       "limitations": "Attribution of individual border strikes and casualty counts can be contested. [42][47] Review, 23 November–4 December: the previous ratings expired on 29 November and this is a fresh review. No new category-specific verified reporting from this period was found; the level rests on evidence last verified on 22 November, and is kept because no verified reporting indicates a change.",
        "revisionTriggers": "Escalate on sustained large-scale bilateral fighting; lower after documented cessation of border strikes and militant clashes. [42][47]",
        "sourceNumbers": [
         42,
