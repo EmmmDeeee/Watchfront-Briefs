@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "DEU",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-05T08:17:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -550,61 +550,6 @@
       "status": "active",
       "subcategory": "strike",
       "occurredUntil": "2026-11-06"
-    },
-    {
-      "id": "deu-2026-10-31-gen-z-protests-turn-violent",
-      "title": "Youth-Led Protests Turn To Rioting And Looting In German Cities",
-      "summary": "Youth-led \"Gen Z regelt\" demonstrations for education, health and affordable living took place in cities across Germany on 31 October. The marches were largely peaceful during the day, but rioting broke out after dark in cities including Frankfurt, Cologne, Hamburg and Berlin. In Frankfurt, shops were looted and a gun shop was attacked; police said they seized two weapons there. Organisers distanced themselves from the violence.",
-      "location": {
-        "city": "Frankfurt",
-        "region": "Hesse",
-        "country": "Germany"
-      },
-      "geo": {
-        "latitude": 50.11,
-        "longitude": 8.682,
-        "precision": "city"
-      },
-      "category": "civil-unrest",
-      "occurredOn": "2026-10-31",
-      "firstReportedAt": "2026-10-31",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Euronews",
-          "title": "Germany 'Gen Z' protests turn violent as shops looted",
-          "url": "https://www.euronews.com/2026/11/01/germany-gen-z-protests-turn-violent-as-shops-looted",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Reuters via Insurance Journal",
-          "title": "German Protests Turn Violent as Activists Clash With Police",
-          "url": "https://www.insurancejournal.com/news/international/2026/11/02/891102.htm",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        }
-      ],
-      "status": "active",
-      "subcategory": "riot"
     }
   ]
 }

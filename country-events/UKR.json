@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "UKR",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-05T08:17:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -618,148 +618,6 @@
       "status": "active",
       "publishedAt": "2026-11-12T00:34:00Z",
       "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "ukr-2026-11-02-komyshuvakha-aid-point-strike",
-      "title": "Russian Strike On Aid Point Kills Dozens In Zaporizhzhia Region",
-      "summary": "Russian aerial bombs struck a school building used as a shelter and humanitarian aid hub in the village of Komyshuvakha, in Ukraine's Zaporizhzhia region, on 2 November. President Volodymyr Zelensky said Russia dropped at least nine bombs on the building and called it one of the deadliest attacks of the war. By 7 November, Ukrainian authorities said the death toll had risen to 55.",
-      "location": {
-        "city": "Komyshuvakha",
-        "region": "Zaporizhzhia Oblast",
-        "country": "Ukraine"
-      },
-      "geo": {
-        "latitude": 47.719,
-        "longitude": 35.525,
-        "precision": "locality"
-      },
-      "category": "armed-conflict",
-      "occurredOn": "2026-11-02",
-      "firstReportedAt": "2026-11-02",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Kyiv Independent",
-          "title": "Death toll from Russian strike on Komyshuvakha rises to 55 as search operation enters 6th day",
-          "url": "https://kyivindependent.com/death-toll-from-russian-strike-on-komyshuvakha-rises-to-53-as-search-operation-enters-5th-day/",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        },
-        {
-          "publisher": "CNN",
-          "title": "Russian bombing of Ukrainian aid center is one of the war's 'deadliest attacks,' Zelensky says",
-          "url": "https://www.cnn.com/2026/11/03/europe/ukraine-russia-zaporiszhzha-school-strike-intl",
-          "type": "national",
-          "publishedAt": "2026-11-03"
-        },
-        {
-          "publisher": "UNN",
-          "title": "The death toll following the Russian airstrike on Komyshuvakha has risen to 55",
-          "url": "https://unn.ua/en/news/the-death-toll-following-the-russian-airstrike-on-komyshuvakha-has-risen-to-55",
-          "type": "national",
-          "publishedAt": "2026-11-07"
-        }
-      ],
-      "status": "active",
-      "subcategory": "air-strike"
-    },
-    {
-      "id": "ukr-2026-10-29-dnipro-station-drone-strike",
-      "title": "Drone Strike On Dnipro Railway Station Kills At Least 14",
-      "summary": "A Russian drone strike on a busy platform at Dnipro's main railway station on 29 October killed at least 14 people, Ukrainian officials said. Russian attacks across Ukraine killed at least 19 people that day. The strike drew outrage in Europe.",
-      "location": {
-        "city": "Dnipro",
-        "region": "Dnipropetrovsk Oblast",
-        "country": "Ukraine"
-      },
-      "geo": {
-        "latitude": 48.477,
-        "longitude": 35.015,
-        "precision": "city"
-      },
-      "category": "armed-conflict",
-      "occurredOn": "2026-10-29",
-      "firstReportedAt": "2026-10-29",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "title": "At least 14 people killed in Russian attack on Dnipro train station",
-          "url": "https://www.aljazeera.com/news/2026/10/29/russia-says-more-than-600-drones-launched-towards-moscow-overnight",
-          "type": "national",
-          "publishedAt": "2026-10-29"
-        },
-        {
-          "publisher": "The Guardian",
-          "title": "Ukraine war briefing: Outrage in Europe after Russian drone kills 14 on rail platform in Dnipro",
-          "url": "https://www.theguardian.com/world/2026/oct/30/ukraine-war-briefing-russian-drone-attack-dnipro-rail-platform",
-          "type": "national",
-          "publishedAt": "2026-10-30"
-        }
-      ],
-      "status": "active",
-      "subcategory": "drone-strike"
-    },
-    {
-      "id": "ukr-2026-10-29-chernihiv-strike-kills-teenagers",
-      "title": "Russian Strike On Central Chernihiv Kills Two Teenage Girls",
-      "summary": "A daytime Russian strike on central Chernihiv on 29 October killed two 15-year-old girls and injured 31 people, including a baby, according to Ukrainian officials. The city's mayor said a Banderol drone-launched cruise missile hit the crowded city centre.",
-      "location": {
-        "city": "Chernihiv",
-        "region": "Chernihiv Oblast",
-        "country": "Ukraine"
-      },
-      "geo": {
-        "latitude": 51.494,
-        "longitude": 31.289,
-        "precision": "city"
-      },
-      "category": "armed-conflict",
-      "occurredOn": "2026-10-29",
-      "firstReportedAt": "2026-10-29",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Ukrainska Pravda",
-          "title": "Two 15-year-old girls killed and 31 people injured, including baby, in Russian attack on central Chernihiv – photos, video",
-          "url": "https://www.pravda.com.ua/eng/news/2026/10/29/8060232/",
-          "type": "national",
-          "publishedAt": "2026-10-29"
-        },
-        {
-          "publisher": "Euronews",
-          "title": "Video. Ukraine: Russian strike kills two teenage girls in Chernihiv",
-          "url": "https://www.euronews.com/video/2026/10/30/ukraine-russian-strike-kills-two-teenage-girls-in-chernihiv",
-          "type": "national",
-          "publishedAt": "2026-10-30"
-        }
-      ],
-      "status": "active",
-      "subcategory": "air-strike"
     }
   ]
 }
