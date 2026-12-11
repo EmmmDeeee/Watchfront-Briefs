@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "DEU",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-11T15:38:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -330,61 +330,6 @@
       "updatedAt": "2026-11-12T00:34:00Z"
     },
     {
-      "id": "deu-2026-11-09-aigner-presidential-candidate",
-      "title": "Ilse Aigner Nominated As Union Candidate For Federal President",
-      "summary": "The CDU's federal executive on 9 November backed Chancellor Friedrich Merz's proposal to nominate Ilse Aigner, the CSU president of the Bavarian state parliament, as the Union's candidate for federal president. The SPD leadership said it supports her. If elected by the Federal Convention, she would be Germany's first female head of state. On 10 November she presented herself to the Bundestag groups, but not to the AfD or the Left.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-09",
-      "firstReportedAt": "2026-11-09",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "tagesschau",
-          "title": "Aigner stellt sich Fraktionen vor - nicht bei AfD und Linken",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-vorstellung-bundestagsfraktionen-100.html",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "SRF",
-          "title": "Ilse Aigner soll erste Bundespräsidentin werden",
-          "url": "https://www.srf.ch/news/international/bundespraesidentenwahl-ilse-aigner-soll-erste-bundespraesidentin-werden-die-reaktionen",
-          "type": "national",
-          "publishedAt": "2026-11-09"
-        },
-        {
-          "publisher": "Der Tagesspiegel (dpa)",
-          "title": "Kandidatin für das Bundespräsidentenamt: AfD-Fraktion kritisiert Aigner nach Besuchsabsage",
-          "url": "https://tagesspiegel.de/politik/dpa-kandidatin-fur-das-bundesprasidentenamt-aigner-lehnt-vorstellung-bei-der-afd-fraktion-offenbar-ab-16259352.html",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "CDU",
-          "title": "Ilse Aigner: Bundespräsidentin mit Würde und Herz",
-          "url": "https://www.cdu.de/aktuelles/cdu-deutschlands/ilse-aigner-kandidatin-fuer-das-amt-der-bundespraesidentin-und-cdu-bundeskanzler-friedrich-merz/",
-          "type": "official",
-          "publishedAt": "2026-11-09"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
       "id": "deu-2026-11-04-hubert-aiwanger-dies",
       "title": "Bavarian Deputy Premier And Free Voters Leader Hubert Aiwanger Dies At 55",
       "summary": "Hubert Aiwanger, Bavaria's deputy minister-president and economy minister and the national leader of the Free Voters, was found dead in a Berlin hotel room on the evening of 4 November at the age of 55. Police and prosecutors opened an investigation into the cause of death, and investigators later said there was no indication of third-party involvement. Premier Markus Söder called his death an absolute tragedy, and a state memorial ceremony was held in Munich on 14 November.",
@@ -508,103 +453,6 @@
       "status": "active",
       "publishedAt": "2026-11-21T19:54:00Z",
       "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "deu-2026-11-01-ig-metall-warning-strikes",
-      "title": "Hundreds Of Thousands Join Metal Industry Warning Strikes",
-      "summary": "Workers in Germany's metal and electrical industries began warning strikes on 1 November, after the peace obligation in the IG Metall pay talks expired. The union said more than 413,000 employees had joined strikes and rallies by 6 November. IG Metall is seeking a 5 percent pay rise, while employers have offered 1.3 percent from July 2028.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "protest",
-      "occurredOn": "2026-11-01",
-      "firstReportedAt": "2026-11-01",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "title": "German unions launch wave of strikes over cost-of-living pressures",
-          "url": "https://www.aljazeera.com/news/2026/11/2/german-unions-launch-wave-of-strikes-over-cost-of-living-pressures",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        },
-        {
-          "publisher": "IG Metall",
-          "title": "Warnstreik-Welle: 413.000 Beschäftigte fordern von Arbeitgebern Bewegung und Verbindlichkeit",
-          "url": "https://www.igmetall.de/presse/pressemitteilungen/2026/warnstreik-welle-ueber-400000-beschaeftigte-fordern-von-arbeitgebern-bewegung-und-verbindlichkeit",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        }
-      ],
-      "status": "active",
-      "subcategory": "strike",
-      "occurredUntil": "2026-11-06"
-    },
-    {
-      "id": "deu-2026-10-31-gen-z-protests-turn-violent",
-      "title": "Youth-Led Protests Turn To Rioting And Looting In German Cities",
-      "summary": "Youth-led \"Gen Z regelt\" demonstrations for education, health and affordable living took place in cities across Germany on 31 October. The marches were largely peaceful during the day, but rioting broke out after dark in cities including Frankfurt, Cologne, Hamburg and Berlin. In Frankfurt, shops were looted and a gun shop was attacked; police said they seized two weapons there. Organisers distanced themselves from the violence.",
-      "location": {
-        "city": "Frankfurt",
-        "region": "Hesse",
-        "country": "Germany"
-      },
-      "geo": {
-        "latitude": 50.11,
-        "longitude": 8.682,
-        "precision": "city"
-      },
-      "category": "civil-unrest",
-      "occurredOn": "2026-10-31",
-      "firstReportedAt": "2026-10-31",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Euronews",
-          "title": "Germany 'Gen Z' protests turn violent as shops looted",
-          "url": "https://www.euronews.com/2026/11/01/germany-gen-z-protests-turn-violent-as-shops-looted",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Reuters via Insurance Journal",
-          "title": "German Protests Turn Violent as Activists Clash With Police",
-          "url": "https://www.insurancejournal.com/news/international/2026/11/02/891102.htm",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        }
-      ],
-      "status": "active",
-      "subcategory": "riot"
     }
   ]
 }
