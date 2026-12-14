@@ -1,10 +1,528 @@
 {
   "schemaVersion": 1,
   "countryID": "DEU",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-14T14:40:00Z",
   "windowDays": 30,
   "events": [
+    {
+      "id": "deu-2026-12-12-nationwide-protests-against-afd-government",
+      "title": "Tens Of Thousands Protest Across Germany Against AfD-Led State Government",
+      "summary": "Tens of thousands of people demonstrated in Berlin, Leipzig, Hamburg, Stuttgart, Frankfurt, Munich, Magdeburg and other cities on 12 December, four days after the AfD's Ulrich Siegmund was elected minister-president of Saxony-Anhalt. The campaign group Campact put nationwide turnout at about 130,000; police figures were lower where given, with Düsseldorf police counting about 4,000 against Campact's 10,000. Protesters called for proceedings to ban the AfD to be launched. Smaller protests had already taken place in Magdeburg and Berlin on the day of the vote.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Germany"
+      },
+      "geo": null,
+      "category": "protest",
+      "subcategory": "mass-protest",
+      "occurredOn": "2026-12-12",
+      "firstReportedAt": "2026-12-12",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "motive": {
+          "status": "not-applicable"
+        },
+        "ideology": {
+          "label": "not-applicable",
+          "status": "not-applicable"
+        },
+        "terrorism": {
+          "status": "none"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "evangelisch.de (epd)",
+          "title": "Zehntausende bei bundesweiten Protesten gegen die AfD",
+          "url": "https://www.evangelisch.de/inhalte/261942/12-12-2026/zehntausende-bei-bundesweiten-protesten-gegen-die-afd",
+          "type": "national",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "ORF",
+          "title": "Zehntausende bei deutschlandweiten Demos gegen AfD",
+          "url": "https://orf.at/stories/3450859/",
+          "type": "national",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "inFranken.de (dpa)",
+          "title": "Nach Siegmund-Wahl: Zehntausende protestieren gegen AfD-Regierung",
+          "url": "https://www.infranken.de/deutschland/proteste-gegen-afd-zehntausende-gehen-bundesweit-auf-die-strasse-art-6418146",
+          "type": "local",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "Volksstimme",
+          "title": "Hunderte demonstrieren in Berlin nach Wahl in Sachsen-Anhalt",
+          "url": "https://www.volksstimme.de/panorama/hunderte-demonstrieren-in-berlin-nach-wahl-in-sachsen-anhalt-4370566",
+          "type": "local",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-12-08-afd-siegmund-elected-premier",
+      "title": "AfD's Ulrich Siegmund Elected Premier Of Saxony-Anhalt In Second Round",
+      "summary": "The Saxony-Anhalt state parliament elected the AfD's Ulrich Siegmund as minister-president on 8 December in a secret second-round ballot, with 44 of 83 votes after he fell one vote short with 41 in the first round. The AfD group holds 39 seats, so at least five votes came from other parties. He is the first AfD politician to lead a German state; the party's Saxony-Anhalt branch is classified as confirmed right-wing extremist by the domestic intelligence service. Siegmund appointed an eight-member, all-male cabinet the same day, while more than 2,000 people protested in Magdeburg, according to dpa.",
+      "location": {
+        "city": "Magdeburg",
+        "region": "Saxony-Anhalt",
+        "country": "Germany"
+      },
+      "geo": {
+        "latitude": 52.131,
+        "longitude": 11.64,
+        "precision": "city"
+      },
+      "category": "politics",
+      "subcategory": "government",
+      "occurredOn": "2026-12-08",
+      "firstReportedAt": "2026-12-08",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ZDFheute",
+          "title": "Sachsen-Anhalt: Ulrich Siegmund zum Ministerpräsidenten gewählt",
+          "url": "https://zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Germany's AfD to lead first far-right state government since World War II",
+          "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "Jüdische Allgemeine",
+          "title": "Ulrich Siegmund bekam in Magdeburg 44 Stimmen: Erster rechtsextremer Ministerpräsident gewählt",
+          "url": "https://www.juedische-allgemeine.de/politik/zweiter-wahlgang-ulrich-siegmund-ist-ministerpraesident/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "ORF",
+          "title": "Siegmund zu erstem AfD-Ministerpräsidenten gewählt",
+          "url": "https://orf.at/stories/3450440/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "ZDFheute",
+          "title": "AfD-Regierung: Diese Minister beruft Ulrich Siegmund",
+          "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-regierung-kabinett-100.html",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "Jüdische Allgemeine",
+          "title": "Keine einzige Frau in Siegmund-Kabinett",
+          "url": "https://www.juedische-allgemeine.de/politik/keine-einzige-frau-in-siegmund-kabinett/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "inFranken.de (dpa)",
+          "title": "Rangeleien nach AfD-Wahl in Magdeburg - Polizei greift ein",
+          "url": "https://www.infranken.de/deutschland/2000-menschen-protestieren-gegen-afd-wahl-in-magdeburg-art-6416946,PRINT",
+          "type": "local",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-12-01-russia-spies-charged-drone-supplier",
+      "title": "Two Charged With Spying On Ukraine Drone Supplier For Russian Intelligence",
+      "summary": "Germany's Federal Prosecutor has charged a Ukrainian man and a woman with Romanian, Moldovan and Turkish citizenship before the Munich Higher Regional Court with acting as agents for a Russian intelligence service, it was reported on 1 December. Prosecutors allege they spied on a businessman who supplies drones and components to Ukraine, which they describe as preparation for an intelligence killing operation. The two were arrested earlier in North Rhine-Westphalia and Spain; the court has yet to decide whether the case goes to trial.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Germany"
+      },
+      "geo": null,
+      "category": "security-operation",
+      "subcategory": "arrests",
+      "occurredOn": "2026-12-01",
+      "firstReportedAt": "2026-12-01",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 2,
+        "motive": {
+          "status": "attributed",
+          "attributedTo": "Federal Prosecutor (Generalbundesanwalt)"
+        },
+        "ideology": {
+          "label": "not-applicable",
+          "status": "not-applicable"
+        },
+        "terrorism": {
+          "status": "none"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ORF",
+          "title": "Deutschland: Zwei mutmaßliche Russland-Spione angeklagt",
+          "url": "https://orf.at/stories/3449812/",
+          "type": "national",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "publisher": "Volksstimme (dpa)",
+          "title": "Zwei mutmaßliche Russland-Spione angeklagt",
+          "url": "https://www.volksstimme.de/deutschland-und-welt/deutschland/zwei-mutmassliche-russland-spione-angeklagt-4366018",
+          "type": "local",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "publisher": "NV (The New Voice of Ukraine)",
+          "title": "Germany charges two over plot to assassinate Ukraine drone supplier",
+          "url": "https://english.nv.ua/nation/germany-charges-two-over-plot-to-assassinate-ukraine-drone-supplier-50664350.html",
+          "type": "national",
+          "publishedAt": "2026-12-01"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-11-30-trier-christmas-market-closed-threat",
+      "title": "Trier Christmas Market Closed For Hours As Police Arrest Wanted Man",
+      "summary": "Police closed the Christmas market in Trier and urged people to avoid the city centre on 30 November after receiving early-morning indications of a threat, then searched a flat in Trier-Olewig. A 22-year-old man was arrested in the city centre in the afternoon and slightly injured. Citing a statement from the Koblenz public prosecutor general's office, ZDF reported that the man had announced a suicide attack; a police spokesman said the threat did not specifically concern the Christmas market. The market reopened that evening, and the man's motive is under investigation.",
+      "location": {
+        "city": "Trier",
+        "region": "Rhineland-Palatinate",
+        "country": "Germany"
+      },
+      "geo": {
+        "latitude": 49.75,
+        "longitude": 6.637,
+        "precision": "city"
+      },
+      "category": "security-operation",
+      "subcategory": "emergency-measures",
+      "occurredOn": "2026-11-30",
+      "firstReportedAt": "2026-11-30",
+      "significance": "major-regional",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "motive": {
+          "status": "under-investigation"
+        },
+        "ideology": {
+          "label": "unknown",
+          "status": "unknown"
+        },
+        "terrorism": {
+          "status": "none"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ZDFheute",
+          "title": "Trier: Festgenommener kündigte Selbstmordattentat an",
+          "url": "https://www.zdfheute.de/politik/deutschland/trier-gefahrenlage-generalstaatsanwaltschaft-ermittlungen-attentat-100.html",
+          "type": "national",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "publisher": "Stuttgarter Zeitung (dpa)",
+          "title": "Weihnachtsmarkt geschlossen: Gefährdungslage - Polizei nimmt gesuchten Mann in Trier fest",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/weihnachtsmarkt-geschlossen-gefaehrdungslage-polizei-nimmt-gesuchten-mann-in-trier-fest-79801667.html",
+          "type": "national",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "publisher": "The Local Germany",
+          "title": "Tuesday's top story: Trier Christmas market closed and man arrested after security threat",
+          "url": "https://www.thelocal.de/20261201/today-in-germany-a-roundup-of-the-latest-news-on-tuesday-151",
+          "type": "national",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "publisher": "ORF",
+          "title": "Schließung von Adventmarkt in Trier: Mann festgenommen",
+          "url": "https://orf.at/stories/3449724/",
+          "type": "national",
+          "publishedAt": "2026-11-30"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-11-27-bundestag-passes-2027-budget",
+      "title": "Bundestag Passes 2027 Federal Budget Of About €556 Billion",
+      "summary": "The Bundestag approved the 2027 federal budget on 27 November in a roll-call vote after a 90-minute final debate, with spending of €555.94 billion. The Bundestag's press service recorded 316 votes in favour and 260 against, while dpa reported 317 in favour. Lawmakers also passed the accompanying budget law, which includes the electricity tax cut agreed by the coalition and a sugar tax.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Germany"
+      },
+      "geo": null,
+      "category": "economy",
+      "subcategory": "budget",
+      "occurredOn": "2026-11-27",
+      "firstReportedAt": "2026-11-27",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Deutscher Bundestag (hib)",
+          "title": "27.11.2026 Bundestagsnachrichten — Bericht — hib 980/2026",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1238868",
+          "type": "official",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "publisher": "Stuttgarter Zeitung (dpa)",
+          "title": "556-Milliarden-Etat: Bundestag beschließt Haushalt für 2027",
+          "url": "https://www.stuttgarter-zeitung.de/politik/556-milliarden-etat-bundestag-beschliesst-haushalt-fuer-2027-79791894.html",
+          "type": "national",
+          "publishedAt": "2026-11-27"
+        },
+        {
+          "publisher": "Berliner Zeitung",
+          "title": "556 Milliarden Euro: Bundestag stimmt für neuen Haushalt",
+          "url": "https://berliner-zeitung.de/article/556-milliarden-euro-bundestag-stimmt-fuer-neuen-haushalt-10642982",
+          "type": "national",
+          "publishedAt": "2026-11-27"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-11-26-cologne-synagogue-plot-arrests",
+      "title": "Two Iraqi Men Arrested Over Alleged Plan To Attack A Cologne Synagogue",
+      "summary": "Federal police officers acting for Germany's Federal Prosecutor arrested two Iraqi nationals, Mostafa Al-R. and Ameer J., in Heidelberg and Cologne on 26 November on suspicion of membership in a terrorist organisation. Prosecutors allege they belong to a pro-Iranian group on whose behalf unknown persons approached a synagogue in Cologne in late March 2026, presumably with explosive devices, and a synagogue in another European city on a separate night; no attack took place. Searches were carried out at 17 sites in Baden-Württemberg, Hesse and North Rhine-Westphalia.",
+      "location": {
+        "city": "Cologne",
+        "region": "North Rhine-Westphalia",
+        "country": "Germany"
+      },
+      "geo": {
+        "latitude": 50.938,
+        "longitude": 6.96,
+        "precision": "city"
+      },
+      "category": "terrorism",
+      "subcategory": "arrests",
+      "occurredOn": "2026-11-26",
+      "firstReportedAt": "2026-11-26",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "motive": {
+          "status": "under-investigation"
+        },
+        "ideology": {
+          "label": "other",
+          "status": "attributed",
+          "attributedTo": "Federal Prosecutor (Generalbundesanwalt), which describes the group as a pro-Iranian terrorist organisation"
+        },
+        "terrorism": {
+          "status": "investigated-as",
+          "authority": "Federal Prosecutor (Generalbundesanwalt)"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "SRF",
+          "title": "Zwei Festnahmen wegen Anschlagsplänen auf Synagoge in Köln",
+          "url": "https://www.srf.ch/news/international/anschlag-im-maerz-geplant-zwei-festnahmen-wegen-anschlagsplaenen-auf-synagoge-in-koeln",
+          "type": "national",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "publisher": "Euronews",
+          "title": "Terrorverdacht in Deutschland: Zwei Islamisten festgenommen",
+          "url": "https://de.euronews.com/2026/11/26/terrorverdacht-in-deutschland-zwei-islamisten-festgenommen",
+          "type": "national",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "publisher": "evangelisch.de (epd)",
+          "title": "Anschlag auf Synagoge in Köln geplant",
+          "url": "https://www.evangelisch.de/inhalte/261440/26-11-2026/anschlag-auf-synagoge-koeln-geplant",
+          "type": "national",
+          "publishedAt": "2026-11-26"
+        },
+        {
+          "publisher": "Innenministerium Baden-Württemberg",
+          "title": "Festnahme mutmaßlicher Mitglieder einer pro-iranischen terroristischen Vereinigung",
+          "url": "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/festnahme-mutmasslicher-mitglieder-einer-pro-iranischen-terroristischen-vereinigung",
+          "type": "official",
+          "publishedAt": "2026-11-26"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-11-25-terror-18-arrests",
+      "title": "Federal Prosecutors Arrest Three Teenagers Over Alleged Far-Right Terror Group",
+      "summary": "Germany's Federal Prosecutor had three suspects aged 14 and 15 arrested on 25 November in Teltow-Fläming (Brandenburg), Helmstedt district (Lower Saxony) and Itzehoe (Schleswig-Holstein) on suspicion of membership in a far-right terrorist organisation. Prosecutors say the group grew out of a rapidly radicalising online group called \"Terror 18\" and that an arson attack on a refugee home in Winsen, Lower Saxony, planned for late October was prevented by police. The teenagers were later released subject to conditions.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Germany"
+      },
+      "geo": null,
+      "category": "terrorism",
+      "subcategory": "arrests",
+      "occurredOn": "2026-11-25",
+      "firstReportedAt": "2026-11-25",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "motive": {
+          "status": "attributed",
+          "attributedTo": "Federal Prosecutor (Generalbundesanwalt)"
+        },
+        "ideology": {
+          "label": "far-right",
+          "status": "attributed",
+          "attributedTo": "Federal Prosecutor (Generalbundesanwalt)"
+        },
+        "terrorism": {
+          "status": "investigated-as",
+          "authority": "Federal Prosecutor (Generalbundesanwalt)"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "evangelisch.de (epd)",
+          "title": "Ermittlungen gegen mutmaßliche Mitglieder rechtsextremer Terrorgruppe",
+          "url": "https://www.evangelisch.de/inhalte/261392/25-11-2026/ermittlungen-gegen-mutmassliche-mitglieder-rechtsextremer-terrorgruppe",
+          "type": "national",
+          "publishedAt": "2026-11-25"
+        },
+        {
+          "publisher": "Jüdische Allgemeine (dpa)",
+          "title": "Razzia bei rechter Terrorgruppe: Jugendliche festgenommen",
+          "url": "https://www.juedische-allgemeine.de/politik/razzia-bei-rechter-terrorgruppe-jugendliche-festgenommen/",
+          "type": "national",
+          "publishedAt": "2026-11-25"
+        },
+        {
+          "publisher": "ZDFheute",
+          "title": "Bundesweite Durchsuchungen bei Neonazi-Gruppe \"Terror 18\"",
+          "url": "https://zdfheute.de/panorama/kriminalitaet/neonazi-terror-18-durchsuchungen-polizei-bka-100.html",
+          "type": "national",
+          "publishedAt": "2026-11-25"
+        },
+        {
+          "publisher": "Stuttgarter Zeitung (dpa)",
+          "title": "Nach Razzia und Festnahme: Mutmaßliche junge Rechtsextremisten vorläufig wieder frei",
+          "url": "https://www.stuttgarter-zeitung.de/panorama/bundesgerichtshof-in-karlsruhe-nach-razzia-und-festnahme-mutmassliche-junge-rechtsextremisten-vorlaeufig-wieder-frei-79783610.html",
+          "type": "national",
+          "publishedAt": "2026-11-26"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "deu-2026-11-23-school-bomb-threats",
+      "title": "Emailed Bomb Threats Disrupt Hundreds Of Schools Across Germany",
+      "summary": "Schools in several German states received largely identical bomb threats by email on 23 November, prompting searches, evacuations and some cancelled lessons. Freiburg police said more than 450 schools in Baden-Württemberg alone were targeted, and other states including Saxony, Thuringia and Schleswig-Holstein were also affected; reported national totals vary widely. Police said there was no concrete danger, and investigators have not identified the sender.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Germany"
+      },
+      "geo": null,
+      "category": "security-operation",
+      "subcategory": "emergency-measures",
+      "occurredOn": "2026-11-23",
+      "firstReportedAt": "2026-11-23",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "motive": {
+          "status": "unknown"
+        },
+        "ideology": {
+          "label": "unknown",
+          "status": "unknown"
+        },
+        "terrorism": {
+          "status": "none"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ZDFheute",
+          "title": "Bombendrohungen gegen Schulen in mehreren Bundesländern",
+          "url": "https://www.zdfheute.de/panorama/kriminalitaet/bombendrohung-schule-thueringen-sachsen-niedersachsen-bremen-bayern-baden-wuerttemberg-brandenburg-100.html",
+          "type": "national",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "publisher": "Volksstimme (dpa)",
+          "title": "Bombendrohung per Massenmail: Schulen bundesweit betroffen",
+          "url": "https://www.volksstimme.de/panorama/bombendrohung-per-massenmail-schulen-bundesweit-betroffen-4361139",
+          "type": "local",
+          "publishedAt": "2026-11-23"
+        },
+        {
+          "publisher": "News4teachers",
+          "title": "Bundesweite Welle von Bombendrohungen: Hunderte Schulen betroffen – Polizei gibt Entwarnung",
+          "url": "https://www.news4teachers.de/2026/11/bundesweite-welle-von-bombendrohungen-hunderte-schulen-betroffen-polizei-gibt-entwarnung/?amp=1",
+          "type": "national",
+          "publishedAt": "2026-11-23"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
     {
       "id": "deu-2026-11-19-coalition-of-the-willing-berlin",
       "title": "Coalition Of The Willing Meets In Berlin And Urges A Winter Energy Truce",
@@ -203,188 +721,6 @@
       "updatedAt": "2026-11-21T19:54:00Z"
     },
     {
-      "id": "deu-2026-11-13-bundestag-passes-intelligence-reform",
-      "title": "Bundestag Passes Reform Giving Intelligence Services Wider Powers",
-      "summary": "The Bundestag on 13 November passed a reform that gives Germany's intelligence services broader powers, including secretly entering homes and carrying out hacking operations; the foreign intelligence service BND gains operational powers such as disabling servers of state hacking groups abroad. The coalition presented it as a response to a sharper threat, and Interior Minister Alexander Dobrindt said intelligence agencies would become real secret services. The AfD and the Left criticised the expansion as excessive.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "legislation",
-      "occurredOn": "2026-11-13",
-      "firstReportedAt": "2026-11-13",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "tagesschau",
-          "title": "Bundestag beschließt Reform: Mehr Befugnisse für die Nachrichtendienste",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/nachrichtendienst-reform-beschlossen-100.html",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "Die Zeit",
-          "title": "Geheimdienstreform: Bundestag beschließt weitreichende Geheimdienstreform",
-          "url": "https://www.zeit.de/politik/deutschland/2026-11/bundestag-beschliesst-weitreichende-geheimdienstreform",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "tagesschau",
-          "title": "Reform der Nachrichtendienste: \"Jahrhundertwerk\" oder \"Monster\"?",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-reform-nachrichtendienste-100.html",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "deu-2026-11-12-quantum-systems-cyberattack",
-      "title": "Drone Maker Quantum Systems Discloses Cyberattack",
-      "summary": "The Bavarian drone manufacturer Quantum Systems, which supplies Ukraine, said on 12 November that it had been the target of a cyberattack in late October. The company said firms at the forefront of supporting Ukraine are being targeted precisely because their work matters to customers' security. A media report said the Bundeswehr had already responded. The company has not attributed the attack.",
-      "location": {
-        "city": null,
-        "region": "Bavaria",
-        "country": "Germany"
-      },
-      "geo": {
-        "latitude": 48.78,
-        "longitude": 11.48,
-        "precision": "region"
-      },
-      "category": "infrastructure-cyber",
-      "subcategory": "cyberattack",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "tagesschau",
-          "title": "Bayerischer Drohnenhersteller Quantum Systems meldet Cyberangriff",
-          "url": "https://www.tagesschau.de/inland/quantum-systems-cyberangriff-100.html",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "The Kyiv Independent",
-          "title": "Cyberattack hits German drone manufacturer supplying Ukraine in late October, company confirms",
-          "url": "https://kyivindependent.com/cyberattack-hits-german-drone-manufacturer-supplying-ukraine-in-late-october-company-confirms/",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "deu-2026-11-11-cabinet-approves-gas-reserve",
-      "title": "German Cabinet Approves Strategic Gas Reserve For Crises",
-      "summary": "The German cabinet on 11 November approved plans for a new strategic gas reserve to prepare for sabotage or attacks on energy infrastructure. The reserve is to hold 24 terawatt-hours of additional physical gas, enough to secure supply for 30 days if deliveries fail completely, and is to be built up by Trading Hub Europe from 2027. It could be released only after the Federal Network Agency declares an emergency over a threatened gas shortage, and the government estimates the levy will cost households about four to seven euros a year.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "economy",
-      "subcategory": "energy-security",
-      "occurredOn": "2026-11-11",
-      "firstReportedAt": "2026-11-11",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Federal Government of Germany (Bundesregierung)",
-          "title": "Neue Gasreserve zur Krisenvorsorge",
-          "url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-gasreserve-krisenvorsorge-2460538",
-          "type": "official",
-          "publishedAt": "2026-11-11"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "deu-2026-11-09-aigner-presidential-candidate",
-      "title": "Ilse Aigner Nominated As Union Candidate For Federal President",
-      "summary": "The CDU's federal executive on 9 November backed Chancellor Friedrich Merz's proposal to nominate Ilse Aigner, the CSU president of the Bavarian state parliament, as the Union's candidate for federal president. The SPD leadership said it supports her. If elected by the Federal Convention, she would be Germany's first female head of state. On 10 November she presented herself to the Bundestag groups, but not to the AfD or the Left.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-09",
-      "firstReportedAt": "2026-11-09",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "tagesschau",
-          "title": "Aigner stellt sich Fraktionen vor - nicht bei AfD und Linken",
-          "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-vorstellung-bundestagsfraktionen-100.html",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "SRF",
-          "title": "Ilse Aigner soll erste Bundespräsidentin werden",
-          "url": "https://www.srf.ch/news/international/bundespraesidentenwahl-ilse-aigner-soll-erste-bundespraesidentin-werden-die-reaktionen",
-          "type": "national",
-          "publishedAt": "2026-11-09"
-        },
-        {
-          "publisher": "Der Tagesspiegel (dpa)",
-          "title": "Kandidatin für das Bundespräsidentenamt: AfD-Fraktion kritisiert Aigner nach Besuchsabsage",
-          "url": "https://tagesspiegel.de/politik/dpa-kandidatin-fur-das-bundesprasidentenamt-aigner-lehnt-vorstellung-bei-der-afd-fraktion-offenbar-ab-16259352.html",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "CDU",
-          "title": "Ilse Aigner: Bundespräsidentin mit Würde und Herz",
-          "url": "https://www.cdu.de/aktuelles/cdu-deutschlands/ilse-aigner-kandidatin-fuer-das-amt-der-bundespraesidentin-und-cdu-bundeskanzler-friedrich-merz/",
-          "type": "official",
-          "publishedAt": "2026-11-09"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
       "id": "deu-2026-11-04-hubert-aiwanger-dies",
       "title": "Bavarian Deputy Premier And Free Voters Leader Hubert Aiwanger Dies At 55",
       "summary": "Hubert Aiwanger, Bavaria's deputy minister-president and economy minister and the national leader of the Free Voters, was found dead in a Berlin hotel room on the evening of 4 November at the age of 55. Police and prosecutors opened an investigation into the cause of death, and investigators later said there was no indication of third-party involvement. Premier Markus Söder called his death an absolute tragedy, and a state memorial ceremony was held in Munich on 14 November.",
@@ -443,168 +779,6 @@
       "occurredUntil": "2026-11-14",
       "publishedAt": "2026-11-21T19:54:00Z",
       "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "deu-2026-11-03-kollektiv-zwickau-raids",
-      "title": "Arrests In Raids On Alleged Communist Group In Saxony",
-      "summary": "Saxony's state criminal police searched homes in Zwickau, Dresden, Leipzig, Saalfeld, Bremen and Hamburg on 3 November in a Dresden prosecutors' investigation into \"Kollektiv Zwickau\", which prosecutors allege formed in Zwickau in 2022 as a communist group to act against far-right structures. Twelve suspects aged 18 to 36 were under investigation, among other things on suspicion of forming a criminal organisation; four were arrested on warrants and a fifth was detained after allegedly attacking an officer. After eight more homes were searched on 11 November, the inquiry covers 20 suspects.",
-      "location": {
-        "city": "Zwickau",
-        "region": "Saxony",
-        "country": "Germany"
-      },
-      "geo": {
-        "latitude": 50.718,
-        "longitude": 12.496,
-        "precision": "city"
-      },
-      "category": "security-operation",
-      "subcategory": "raid",
-      "occurredOn": "2026-11-03",
-      "occurredUntil": "2026-11-11",
-      "firstReportedAt": "2026-11-03",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "motive": {
-          "status": "attributed",
-          "attributedTo": "Dresden prosecutors and Saxony's state criminal police (LKA)"
-        },
-        "ideology": {
-          "label": "far-left",
-          "status": "attributed",
-          "attributedTo": "Dresden prosecutors and Saxony LKA, which allege the group formed as a communist group to act against far-right structures"
-        },
-        "terrorism": {
-          "status": "none"
-        },
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Sächsisches Landeskriminalamt (Medienservice Sachsen)",
-          "title": "Verdacht der Bildung einer kriminellen Vereinigung in Zwickau",
-          "url": "https://www.medienservice.sachsen.de/medien/news/1100911",
-          "type": "official",
-          "publishedAt": "2026-11-03"
-        },
-        {
-          "publisher": "nd",
-          "title": "Neue Razzien bei »Kollektiv Zwickau«",
-          "url": "https://www.nd-aktuell.de/artikel/1203828.neue-razzien-bei-kollektiv-zwickau-repression-gegen-kommunisten-ausgeweitet.html",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "Die Zeit",
-          "title": "Weitere Razzien bei mutmaßlichen Mitgliedern von Kollektiv Zwickau",
-          "url": "https://www.zeit.de/politik/deutschland/2026-11/kollektiv-zwickau-linksextremismus-sachsen-staatsanwaltschaft",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "deu-2026-11-01-ig-metall-warning-strikes",
-      "title": "Hundreds Of Thousands Join Metal Industry Warning Strikes",
-      "summary": "Workers in Germany's metal and electrical industries began warning strikes on 1 November, after the peace obligation in the IG Metall pay talks expired. The union said more than 413,000 employees had joined strikes and rallies by 6 November. IG Metall is seeking a 5 percent pay rise, while employers have offered 1.3 percent from July 2028.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "protest",
-      "occurredOn": "2026-11-01",
-      "firstReportedAt": "2026-11-01",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "title": "German unions launch wave of strikes over cost-of-living pressures",
-          "url": "https://www.aljazeera.com/news/2026/11/2/german-unions-launch-wave-of-strikes-over-cost-of-living-pressures",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        },
-        {
-          "publisher": "IG Metall",
-          "title": "Warnstreik-Welle: 413.000 Beschäftigte fordern von Arbeitgebern Bewegung und Verbindlichkeit",
-          "url": "https://www.igmetall.de/presse/pressemitteilungen/2026/warnstreik-welle-ueber-400000-beschaeftigte-fordern-von-arbeitgebern-bewegung-und-verbindlichkeit",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        }
-      ],
-      "status": "active",
-      "subcategory": "strike",
-      "occurredUntil": "2026-11-06"
-    },
-    {
-      "id": "deu-2026-10-31-gen-z-protests-turn-violent",
-      "title": "Youth-Led Protests Turn To Rioting And Looting In German Cities",
-      "summary": "Youth-led \"Gen Z regelt\" demonstrations for education, health and affordable living took place in cities across Germany on 31 October. The marches were largely peaceful during the day, but rioting broke out after dark in cities including Frankfurt, Cologne, Hamburg and Berlin. In Frankfurt, shops were looted and a gun shop was attacked; police said they seized two weapons there. Organisers distanced themselves from the violence.",
-      "location": {
-        "city": "Frankfurt",
-        "region": "Hesse",
-        "country": "Germany"
-      },
-      "geo": {
-        "latitude": 50.11,
-        "longitude": 8.682,
-        "precision": "city"
-      },
-      "category": "civil-unrest",
-      "occurredOn": "2026-10-31",
-      "firstReportedAt": "2026-10-31",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Euronews",
-          "title": "Germany 'Gen Z' protests turn violent as shops looted",
-          "url": "https://www.euronews.com/2026/11/01/germany-gen-z-protests-turn-violent-as-shops-looted",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Reuters via Insurance Journal",
-          "title": "German Protests Turn Violent as Activists Clash With Police",
-          "url": "https://www.insurancejournal.com/news/international/2026/11/02/891102.htm",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        }
-      ],
-      "status": "active",
-      "subcategory": "riot"
     }
   ]
 }

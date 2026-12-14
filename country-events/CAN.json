@@ -1,10 +1,391 @@
 {
   "schemaVersion": 1,
   "countryID": "CAN",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-14T14:40:00Z",
   "windowDays": 30,
   "events": [
+    {
+      "id": "can-2026-12-12-canada-india-trade-deal-modi-visit",
+      "title": "Canada And India Conclude Trade Negotiations During Modi's Visit To Ottawa",
+      "summary": "Canada and India announced on 12 December that they had concluded negotiations on a comprehensive trade agreement during Prime Minister Narendra Modi's official visit to Ottawa, his first bilateral trip to Canada since 2015. Prime Minister Mark Carney said the deal would reduce or eliminate tariffs on more than 95 per cent of trade. The two governments also signed agreements on security, the defence sector and skills. The visit came two years after the two countries expelled each other's diplomats, and Sikh activists protested against Modi during his trip.",
+      "location": {
+        "city": "Ottawa",
+        "region": "Ontario",
+        "country": "Canada"
+      },
+      "geo": {
+        "latitude": 45.421,
+        "longitude": -75.697,
+        "precision": "city"
+      },
+      "category": "economy",
+      "subcategory": "trade-agreement",
+      "occurredOn": "2026-12-12",
+      "firstReportedAt": "2026-12-12",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "CTV News",
+          "title": "Canada, India conclude trade talks, ink defence deal as Narendra Modi visits Ottawa",
+          "url": "https://www.ctvnews.ca/politics/article/canada-india-conclude-trade-talks-ink-defence-deal-as-narendra-modi-visits-ottawa/",
+          "type": "national",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "CP24 (The Canadian Press)",
+          "title": "Canada, India ink security, skills agreements during Narendra Modi's visit to Ottawa",
+          "url": "https://www.cp24.com/local/toronto/2026/12/12/canada-india-ink-security-skills-agreements-during-narendra-modis-visit-to-ottawa/",
+          "type": "national",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "ITV News",
+          "title": "India's Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
+          "url": "https://www.itv.com/news/2026-12-11/indias-modi-arrives-in-canada-with-a-trade-deal-in-sight",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "can-2026-12-10-intelligence-strategy-foreign-spy-service",
+      "title": "Carney Launches Canada's First Intelligence Strategy And Plans A Foreign Spy Service",
+      "summary": "Prime Minister Mark Carney launched Canada's first national Intelligence Strategy on 10 December and announced plans for a foreign human intelligence service, initially housed within the Canadian Security Intelligence Service. The government plans legislation in the new year to expand CSIS's mandate so that it can collect intelligence abroad on the geopolitical and economic interests of foreign states. Carney said Canada is the only G7 country without such a service and that its officers would not carry firearms or act offensively. The strategy cites rising foreign interference, espionage and sabotage.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Canada"
+      },
+      "geo": null,
+      "category": "politics",
+      "subcategory": "national-security",
+      "occurredOn": "2026-12-10",
+      "firstReportedAt": "2026-12-10",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Prime Minister of Canada",
+          "title": "Prime Minister Carney launches Canada's Intelligence Strategy to cement Canada's strategic autonomy",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy",
+          "type": "official",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "CP24 (The Canadian Press)",
+          "title": "Carney reveals plan for foreign spy service",
+          "url": "https://www.cp24.com/news/canada/2026/12/10/carney-reveals-plan-for-foreign-spy-service/",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "CTV News",
+          "title": "No 'licence to kill' for Canadians spying under new foreign intel service, Carney confirms",
+          "url": "https://www.ctvnews.ca/politics/article/no-licence-to-kill-for-canadians-spying-under-new-foreign-intel-service-carney-confirms/",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Why is Canada launching its first foreign spy agency?",
+          "url": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "can-2026-12-09-robar-guilty-plea-classified-info",
+      "title": "Military Counter-intelligence Officer Demoted And Fined Over Sharing Information With A Foreign Entity",
+      "summary": "Master Warrant Officer Matthew Robar, a member of Canadian Forces Intelligence Command, pleaded guilty at a court martial in Ottawa on 9 December to three National Defence Act charges in a case involving sharing sensitive military information with a foreign entity. Military prosecutors had earlier dropped official secrets charges. On 11 December a military judge accepted a joint submission and demoted him to warrant officer, fined him $20,000 and issued a severe reprimand. The military has not named the foreign party; CBC and The Globe and Mail have reported it was Ukraine.",
+      "location": {
+        "city": "Ottawa",
+        "region": "Ontario",
+        "country": "Canada"
+      },
+      "geo": {
+        "latitude": 45.421,
+        "longitude": -75.697,
+        "precision": "city"
+      },
+      "category": "other",
+      "subcategory": "espionage",
+      "occurredOn": "2026-12-09",
+      "occurredUntil": "2026-12-11",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "CBC News",
+          "title": "Canadian military intelligence operative given unprecedented fine, demoted",
+          "url": "https://www.cbc.ca/news/politics/intelligence-ukraine-justice-military-9.7457400",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Global News",
+          "title": "Canadian Armed Forces member pleads guilty in classified info case",
+          "url": "https://globalnews.ca/news/12185730/canadian-armed-forces-member-guilty-plea-classified-info-case/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "CTV News",
+          "title": "Counter-intelligence officer sentenced to demotion, $20,000 fine over intel leak",
+          "url": "https://www.ctvnews.ca/ottawa/article/counter-intelligence-officer-sentenced-to-demotion-20000-fine-over-intel-leak/",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "The Globe and Mail",
+          "title": "Military prosecutors send CAF member's case to trial, dropping official secrets charges",
+          "url": "https://www.theglobeandmail.com/politics/article-caf-member-case-trial-dropping-official-secrets-charges/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "can-2026-12-08-first-nations-protest-bill-c39",
+      "title": "First Nations Protesters March On Parliament Hill Against Major Projects Bill",
+      "summary": "Hundreds of First Nations youth, chiefs and community members rallied on Parliament Hill in Ottawa on 8 December to call on Prime Minister Mark Carney to abandon Bill C-39, the Building Canada Strong Act, as the Assembly of First Nations met in the capital. Al Jazeera reported that more than a thousand people marched to the Senate and House of Commons. Protesters say the bill, which lets the government designate regions of national interest and fast-track major projects, weakens environmental and consultation protections; the government says it does not change the duty to consult. Smaller protests took place in other cities.",
+      "location": {
+        "city": "Ottawa",
+        "region": "Ontario",
+        "country": "Canada"
+      },
+      "geo": {
+        "latitude": 45.421,
+        "longitude": -75.697,
+        "precision": "city"
+      },
+      "category": "protest",
+      "subcategory": "mass-protest",
+      "occurredOn": "2026-12-08",
+      "firstReportedAt": "2026-12-07",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "The Globe and Mail",
+          "title": "First Nations protesters rally against major projects bill",
+          "url": "https://www.theglobeandmail.com/canada/video-first-nations-protesters-rally-against-major-projects-bill/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Protests hit Canada over bill to speed major projects",
+          "url": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "CP24 (The Canadian Press)",
+          "title": "Chiefs set to gather in Ottawa as youth lead protest against major projects bill",
+          "url": "https://www.cp24.com/news/canada/2026/12/08/chiefs-set-to-gather-in-ottawa-as-youth-lead-protest-against-major-projects-bill/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "The Globe and Mail",
+          "title": "AFN chiefs gather in Ottawa as First Nations youth protest major projects bill",
+          "url": "https://www.theglobeandmail.com/canada/article-afn-chiefs-meeting-youth-protest-bill-c-39/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "can-2026-12-07-ircc-access-card-breach",
+      "title": "Immigration Department Confirms Cyberattack Exposed Data Of About 18,000 People",
+      "summary": "Immigration, Refugees and Citizenship Canada confirmed on 7 December that a cyber incident had compromised the personal information of about 18,000 people. Those affected are holders of IRCC access cards, the department's employee identification and building-access passes, and the department said affected cardholders had been notified. IRCC has not said who carried out the attack or how its systems were breached.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Canada"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "data-breach",
+      "occurredOn": "2026-12-07",
+      "firstReportedAt": "2026-12-07",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 2,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "The Globe and Mail",
+          "title": "Immigration department confirms hack compromised personal data of about 18,000 people",
+          "url": "https://www.theglobeandmail.com/canada/article-immigration-department-hack-cyberattack/",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "CP24 (The Canadian Press)",
+          "title": "Immigration department says personal data of about 18,000 people hit by cyberattack",
+          "url": "https://cp24.com/news/canada/2026/12/07/immigration-department-says-personal-data-of-about-18000-people-hit-by-cyberattack",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "can-2026-12-07-hydro-quebec-researcher-acquitted",
+      "title": "Former Hydro-Québec Researcher Acquitted In Canada's First Economic Espionage Case",
+      "summary": "A Quebec court judge in Longueuil acquitted former Hydro-Québec researcher Yuesheng Wang on 7 December of economic espionage for the benefit of China. Judge Jean-Philippe Marcoux ruled that the evidence did not prove Wang obtained or transmitted trade secrets, and also acquitted him of unauthorised use of a computer, breach of trust and preparatory acts on behalf of a foreign entity. Wang, charged by the RCMP in 2022, was the first person charged with economic espionage under the Security of Information Act. Federal prosecutors said they would study the decision before deciding whether to appeal.",
+      "location": {
+        "city": "Longueuil",
+        "region": "Quebec",
+        "country": "Canada"
+      },
+      "geo": {
+        "latitude": 45.531,
+        "longitude": -73.518,
+        "precision": "city"
+      },
+      "category": "other",
+      "subcategory": "espionage",
+      "occurredOn": "2026-12-07",
+      "firstReportedAt": "2026-12-07",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "CBC News",
+          "title": "Former Hydro-Québec employee acquitted of spying for the benefit of China",
+          "url": "https://www.cbc.ca/news/canada/montreal/hydro-quebec-yuesheng-wang-acquitted-of-spying-china-9.7451020",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "Global News",
+          "title": "Former Hydro-Québec worker acquitted of spying for the benefit of China",
+          "url": "https://globalnews.ca/news/12181986/former-hydro-quebec-worker-acquitted-of-spying-for-the-benefit-of-china/",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "The Globe and Mail",
+          "title": "Former Hydro-Québec employee Yuesheng Wang acquitted of espionage charges",
+          "url": "https://www.theglobeandmail.com/canada/article-yuesheng-wang-acquitted-of-economic-espionage-charges-china/",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "CTV News",
+          "title": "Former Hydro-Québec worker acquitted of spying for the benefit of China",
+          "url": "https://www.ctvnews.ca/montreal/article/former-hydro-quebec-worker-acquitted-of-spying-for-the-benefit-of-china/",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "can-2026-12-07-federal-byelections",
+      "title": "Liberals Gain Two Seats But Lose A Montreal Riding To The NDP In Federal By-elections",
+      "summary": "Six federal by-elections were held in Ontario, Quebec and Saskatchewan on 7 December. The Liberals took Brantford–Brant South from the Conservatives, who had held it since 2008, and Saint-Hyacinthe–Bagot–Acton from the Bloc Québécois, and kept a Toronto seat. The NDP won Laurier–Sainte-Marie from the Liberals and held Rosemont–La Petite-Patrie, while the Conservatives held a seat in Saskatchewan. The results increased the Liberals' majority; Prime Minister Mark Carney said there were lessons to learn, and Conservative leader Pierre Poilievre took responsibility for the Brantford loss.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Canada"
+      },
+      "geo": null,
+      "category": "politics",
+      "subcategory": "election",
+      "occurredOn": "2026-12-07",
+      "firstReportedAt": "2026-12-07",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "CTV News",
+          "title": "NDP score surprise wins, Conservative vote share drops and Liberals land mixed results in federal byelections",
+          "url": "https://www.ctvnews.ca/politics/article/ndp-score-surprise-wins-conservative-vote-share-drops-and-liberals-land-mixed-results-in-federal-byelections/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "The Globe and Mail",
+          "title": "Carney says Liberals will reflect on Monday's by-election results",
+          "url": "https://www.theglobeandmail.com/canada/video-carney-says-liberals-will-reflect-on-mondays-by-election-results/",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "CP24 (The Canadian Press)",
+          "title": "NDP says merci to voters in Quebec after two federal byelection wins",
+          "url": "https://www.cp24.com/news/canada/2026/12/09/ndp-says-merci-to-voters-in-quebec-after-two-federal-byelection-wins/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Narcity",
+          "title": "Liberals defeat Conservatives in Brantford—Brant South byelection",
+          "url": "https://narcity.com/liberals-win-tory-stronghold-in-ontario",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
     {
       "id": "can-2026-11-20-doerkson-sworn-in-bc-premier",
       "title": "Lorne Doerkson Sworn In As British Columbia Premier",
@@ -104,407 +485,6 @@
       "status": "active",
       "publishedAt": "2026-11-23T15:47:00Z",
       "updatedAt": "2026-11-23T15:47:00Z"
-    },
-    {
-      "id": "can-2026-11-12-stellantis-notice-of-default",
-      "title": "Ottawa Serves Stellantis Notice Of Default Over Brampton Plant Sale",
-      "summary": "The federal government served Stellantis a formal notice of default on its funding agreement on 12 November after the automaker agreed to sell its idled Brampton, Ontario, assembly plant to armoured-vehicle maker Roshel. Industry Minister Mélanie Joly said the company had 30 days to respond or Ottawa would sue, and that it could owe hundreds of millions of dollars. Prime Minister Mark Carney called the sale a betrayal of the plant's workers. Stellantis Canada said it would return $24 million in federal subsidies.",
-      "location": {
-        "city": "Brampton",
-        "region": "Ontario",
-        "country": "Canada"
-      },
-      "geo": null,
-      "category": "economy",
-      "subcategory": "industry",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "BNN Bloomberg (The Canadian Press)",
-          "title": "Ottawa serves Stellantis notice of default on funding agreement after Roshel deal",
-          "url": "https://www.bnnbloomberg.ca/business/politics/2026/11/12/ottawa-serves-stellantis-notice-of-default-on-funding-agreement-after-roshel-deal/",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "CBC News",
-          "title": "Stellantis, Brampton and the federal government's funding deals",
-          "url": "https://www.cbc.ca/news/canada/windsor/stellantis-brampton-carney-federal-government-funding-deals-9.7417238",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "can-2026-11-11-saint-georges-remembrance-plane-crash",
-      "title": "Pilot Killed As Plane From Remembrance Day Ceremony Crashes In Quebec",
-      "summary": "The pilot of a small plane that had taken part in a Remembrance Day ceremony was killed when it crashed near Saint-Georges, in Quebec's Beauce region south of Quebec City, at around 11 a.m. on 11 November, Quebec provincial police said. Police identified the pilot as a man in his 60s who lived in the region; the crash happened as he was approaching the airport to land. The Canadian Armed Forces said Transportation Safety Board investigators had been deployed to the scene.",
-      "location": {
-        "city": "Saint-Georges",
-        "region": "Quebec",
-        "country": "Canada"
-      },
-      "geo": {
-        "latitude": 46.117,
-        "longitude": -70.667,
-        "precision": "city"
-      },
-      "category": "disaster",
-      "subcategory": "aviation-accident",
-      "occurredOn": "2026-11-11",
-      "firstReportedAt": "2026-11-11",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 1,
-      "sources": [
-        {
-          "publisher": "CBC News",
-          "title": "Pilot killed in aircraft crash linked to Remembrance Day ceremony in Quebec's Beauce region",
-          "url": "https://www.cbc.ca/news/canada/montreal/aircraft-crash-beuce-saint-georges-qc-9.7418143",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "Global News",
-          "title": "Pilot dead after Remembrance Day aircraft crashes in Quebec",
-          "url": "https://globalnews.ca/news/12146490/quebec-remembrance-day-plane-crash/",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "CTV News",
-          "title": "Pilot dies after plane involved in Remembrance Day ceremony crashes near Quebec City",
-          "url": "https://www.ctvnews.ca/montreal/article/plane-involved-in-remembrance-day-ceremony-crashes-near-quebec-city-premier/",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "can-2026-11-10-iran-sanctions-reimposed",
-      "title": "Canada Reimposes Sanctions On 11 Iranian Entities",
-      "summary": "Foreign Affairs Minister Anita Anand announced on 10 November that Canada was reimposing sanctions on 11 Iranian entities under the Special Economic Measures (Iran) Regulations for contributing to Iran's proliferation-sensitive nuclear activities and ballistic missile programme or to the financing of its malign activities. Canada had delisted the entities in 2016 in recognition of Iran's progress under the 2015 nuclear agreement. The announcement coincided with the G7 foreign ministers' meeting in Paris.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Canada"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "sanctions",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 2,
-      "sources": [
-        {
-          "publisher": "CTV News",
-          "title": "Canada reimposes sanctions on 11 Iranian entities: Anand",
-          "url": "https://www.ctvnews.ca/world/mideast-conflict/article/canada-reimposes-sanctions-on-11-iranian-entities-for-contributing-to-nuclear-activities/",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "The Globe and Mail",
-          "title": "Ottawa to reimpose sanctions on Iran after lifting them a decade prior",
-          "url": "https://www.theglobeandmail.com/canada/article-ottawa-to-reimpose-sanctions-on-iran-after-lifting-them-a-decade-prior/",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "Global Affairs Canada",
-          "title": "Minister Anand announces reimposition of sanctions against Iranian entities",
-          "url": "https://www.canada.ca/en/global-affairs/news/2026/11/minister-anand-announces-reimposition-of-sanctions-against-iranian-entities.html",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "can-2026-11-06-bc-fall-storms",
-      "title": "Storms Cut Power To Hundreds Of Thousands Across British Columbia",
-      "summary": "A series of fall storms battered British Columbia from 6 November, bringing damaging winds, heavy rain, flooding and widespread power cuts. BC Hydro said nearly 415,000 customers had lost power since the first storm. Evacuation orders were issued in the Pemberton Valley on 11 November, and on 12 November the District of Squamish told residents downstream of the Cheakamus Dam to shelter in place as more than 300 millimetres of rain fell on parts of the South Coast in 48 hours. Three people died after a boat overturned in the flooded Squamish River on 12 November.",
-      "location": {
-        "city": null,
-        "region": "British Columbia",
-        "country": "Canada"
-      },
-      "geo": {
-        "latitude": 54.0,
-        "longitude": -125.0,
-        "precision": "region"
-      },
-      "category": "disaster",
-      "subcategory": "storm",
-      "occurredOn": "2026-11-06",
-      "occurredUntil": "2026-11-13",
-      "firstReportedAt": "2026-11-06",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "CBC News via Yahoo News Canada",
-          "title": "Parts of B.C. could be without power for days as storm continues to batter province",
-          "url": "https://ca.news.yahoo.com/parts-b-c-could-without-142419222.html",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "The Globe and Mail",
-          "title": "B.C. battered by storms as unusually warm weather grips other parts of Canada",
-          "url": "https://www.theglobeandmail.com/canada/article-bc-battered-by-storms-as-unusually-warm-weather-grips-other-parts-of/",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "CTV News",
-          "title": "Third storm brings more heavy rain to B.C. coast after destructive weekend",
-          "url": "https://ctvnews.ca/climate-and-environment/article/third-storm-brings-more-heavy-rain-to-bc-coast-after-destructive-weekend",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "Global News",
-          "title": "Impacts from B.C. drenching mount as water levels rise",
-          "url": "https://globalnews.ca/news/12147625/bc-rainfall-impacts/",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "District of Squamish",
-          "title": "Flood Warning issued for Howe Sound and Sea to Sky",
-          "url": "https://squamish.ca/government-and-administration/district-information/news/flood-warning-issued-for-howe-sound-and-sea-to-sky/",
-          "type": "official",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "The Weather Network",
-          "title": "Flooding rains prompt evacuations, shelter alerts in B.C.",
-          "url": "https://www.theweathernetwork.com/en/news/weather/severe/flooding-rains-prompt-evacuations-shelter-in-place-alerts-in-british-columbia",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "The Globe and Mail",
-          "title": "Three dead after flood-related boating incident in Squamish, B.C.",
-          "url": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-weather-floods-squamish-deaths/",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        }
-      ],
-      "status": "updated",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z",
-      "correction": {
-        "note": "Added the 11 November Pemberton Valley evacuation orders, the 12 November Squamish shelter-in-place advisory and the three deaths in the Squamish River boating incident, and extended the event to 13 November.",
-        "correctedAt": "2026-11-21T19:54:00Z"
-      }
-    },
-    {
-      "id": "can-2026-11-05-federal-budget",
-      "title": "Carney Government Tables Budget With $142 Billion In New Measures",
-      "summary": "Finance Minister François-Philippe Champagne tabled the 2026 federal budget on 5 November, with $142.1 billion in new tax incentives, spending and other measures over five years. The government projected a deficit of $62.3 billion for the current fiscal year and deficits above $50 billion in each of the next four years. The government presented it as a plan to boost the economy and affordability.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Canada"
-      },
-      "geo": null,
-      "category": "economy",
-      "occurredOn": "2026-11-05",
-      "firstReportedAt": "2026-11-05",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Canadian Press via CP24",
-          "title": "Carney government unveils $142B plan to boost economy, affordability in Budget 2026",
-          "url": "https://www.cp24.com/news/canada/2026/11/05/carney-government-adds-142b-in-new-spending-to-spur-economic-growth-address-affordability/",
-          "type": "national",
-          "publishedAt": "2026-11-05"
-        },
-        {
-          "publisher": "Anadolu Agency",
-          "title": "Canada's new budget targets affordability, sovereignty",
-          "url": "https://aa.com.tr/en/economy/canada-s-new-budget-targets-affordability-sovereignty/4113562",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        }
-      ],
-      "status": "active",
-      "subcategory": "budget"
-    },
-    {
-      "id": "can-2026-10-29-ottawa-stake-in-cohere",
-      "title": "Ottawa Takes Stake Of Up To $1.6 Billion In AI Firm Cohere",
-      "summary": "Prime Minister Mark Carney announced on 29 October that Ottawa would make an equity investment of up to $1.6 billion in Toronto-based artificial intelligence company Cohere. In return, Cohere committed to keep its headquarters in Canada and invest at least $1.7 billion in Canadian computing infrastructure by 2030. Carney made the announcement in Montreal as he hosted European Union leaders.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Canada"
-      },
-      "geo": null,
-      "category": "economy",
-      "occurredOn": "2026-10-29",
-      "firstReportedAt": "2026-10-29",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Canadian Press via CP24",
-          "title": "Ottawa investing up to $1.6B in Canadian AI company Cohere",
-          "url": "https://cp24.com/news/canada/2026/10/29/ottawa-investing-up-to-16b-in-canadian-ai-company-cohere",
-          "type": "national",
-          "publishedAt": "2026-10-29"
-        },
-        {
-          "publisher": "Global News",
-          "title": "Ottawa AI investment in Cohere",
-          "url": "https://globalnews.ca/news/12126174/ottawa-ai-investment-cohere/",
-          "type": "national",
-          "publishedAt": "2026-10-29"
-        },
-        {
-          "publisher": "CTV News",
-          "title": "Canadian taxpayers now own a part of Cohere AI: What that means for digital sovereignty",
-          "url": "https://www.ctvnews.ca/business/article/canadian-taxpayers-now-own-a-part-of-cohere-ai-what-that-means-for-digital-sovereignty/",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        }
-      ],
-      "status": "active",
-      "subcategory": "investment"
-    },
-    {
-      "id": "can-2026-10-28-bank-of-canada-rate-hike",
-      "title": "Bank Of Canada Raises Interest Rate To 2.5 Percent",
-      "summary": "The Bank of Canada raised its target for the overnight rate by 25 basis points to 2.5 percent on 28 October. The bank said global economic activity had remained resilient despite higher energy prices. Its next scheduled rate announcement is on 9 December.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Canada"
-      },
-      "geo": null,
-      "category": "economy",
-      "occurredOn": "2026-10-28",
-      "firstReportedAt": "2026-10-28",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Bank of Canada",
-          "title": "Bank of Canada raises the policy rate by 25 basis points to 2½%",
-          "url": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
-          "type": "official",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "publisher": "The Canadian Press via Advisor.ca",
-          "title": "Bank of Canada delivers 1st hike in three years",
-          "url": "https://www.advisor.ca/economy/policy/bank-of-canada-delivers-1st-hike-in-three-years/",
-          "type": "national",
-          "publishedAt": "2026-10-28"
-        }
-      ],
-      "status": "active",
-      "subcategory": "interest-rates"
-    },
-    {
-      "id": "can-2026-10-24-bc-conservatives-win-snap-election",
-      "title": "B.C. Conservatives Win Majority, Ending NDP Government",
-      "summary": "The Conservative Party of British Columbia won a majority in the province's snap election on 24 October, ending nine years of New Democratic Party government. Premier David Eby, who called the vote two years early, conceded and resigned as NDP leader. Preliminary results gave the Conservatives 64 of 93 seats.",
-      "location": {
-        "city": null,
-        "region": "British Columbia",
-        "country": "Canada"
-      },
-      "geo": {
-        "latitude": 54.0,
-        "longitude": -125.0,
-        "precision": "region"
-      },
-      "category": "politics",
-      "occurredOn": "2026-10-24",
-      "firstReportedAt": "2026-10-24",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Hub",
-          "title": "B.C. Conservatives win majority as Eby's snap election gamble ends NDP rule",
-          "url": "https://thehub.ca/2026/10/26/b-c-conservatives-win-majority-as-ebys-snap-election-gamble-ends-ndp-rule/",
-          "type": "national",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "publisher": "Reuters",
-          "title": "Conservative Party wins first election in nearly a century in British Columbia",
-          "url": "https://www.reuters.com/legal/litigation/conservative-party-wins-first-election-nearly-century-british-columbia-2026-10-25/",
-          "type": "national",
-          "publishedAt": "2026-10-25"
-        }
-      ],
-      "status": "active",
-      "subcategory": "election"
     }
   ]
 }

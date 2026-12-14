@@ -1,10 +1,338 @@
 {
   "schemaVersion": 1,
   "countryID": "AUS",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-14T14:40:00Z",
   "windowDays": 30,
   "events": [
+    {
+      "id": "aus-2026-12-11-myefo-deficits-widen",
+      "title": "Mid-Year Budget Update Forecasts Wider Deficits Despite $13.2 Billion In Savings",
+      "summary": "Treasurer Jim Chalmers released the Mid-Year Economic and Fiscal Outlook on 11 December, forecasting an underlying cash deficit of $25.1 billion for 2026–27, smaller than the May budget estimate. Deficits are then forecast to widen, peaking at $46.6 billion in 2028–29, as revenue downgrades from a slowing economy and rising unemployment and higher welfare and interest costs outweigh $13.2 billion in net savings, which the government called the largest in any mid-year update. Treasury forecasts unemployment to peak at 5.25 percent in mid-2028.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Australia"
+      },
+      "geo": null,
+      "category": "economy",
+      "subcategory": "budget",
+      "occurredOn": "2026-12-11",
+      "firstReportedAt": "2026-12-11",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Australian Government (Treasury)",
+          "title": "Mid-Year Economic and Fiscal Outlook 2026-27",
+          "url": "https://budget.gov.au/content/myefo/download/myefo-2026-27.pdf",
+          "type": "official",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "The Nightly",
+          "title": "MYEFO: Bigger deficits, higher unemployment despite $13.2 billion in net savings",
+          "url": "https://thenightly.com.au/politics/myefo-bigger-deficits-higher-unemployment-despite-132-billion-in-net-savings-c-23283167",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "The Guardian Australia",
+          "title": "Myefo 2026 live: Jim Chalmers to announce record $13bn net savings in midyear budget update",
+          "url": "https://www.theguardian.com/business/live/2026/dec/11/myefo-live-australian-federal-budget-jim-chalmers-mid-year-economic-update-2026",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Kalkine Media",
+          "title": "$25.1 billion now, $46.6 billion in 2028-29: the deficit path in Chalmers' mid-year update",
+          "url": "https://kalkine.com.au/news/economic-news/251-billion-now-466-billion-in-202829-the-deficit-path-in-chalmers-mid-year-update",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "The Conversation Australia",
+          "title": "Treasury forecasts unemployment to peak at 5.25% in mid 2028, in gloomy updated numbers",
+          "url": "https://theconversation.com/treasury-forecasts-unemployment-to-peak-at-5-25-in-mid-2028-in-gloomy-updated-numbers-297522",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "aus-2026-12-09-nab-ddos-outage",
+      "title": "Cyberattack Knocks NAB Online And App Banking Offline For Hours",
+      "summary": "National Australia Bank's internet and app banking services went down for several hours from about 4.45pm AEDT on 9 December, which the bank attributed to a distributed denial-of-service attack. NAB said there was no evidence that customer accounts or data had been compromised, and services were restored late that evening. ABC News reported that two other major banks were also targeted by denial-of-service attacks the same day without disruption. The attack came amid a run of cyber incidents against Australian companies and government agencies.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Australia"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "cyberattack",
+      "occurredOn": "2026-12-09",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "The Nightly",
+          "title": "NAB online services restored after cyber attack disrupted website, app for hours",
+          "url": "https://thenightly.com.au/politics/australia/nab-online-services-restored-after-cyber-attack-disrupted-website-app-for-hours-c-23277965",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "Forbes Australia",
+          "title": "NAB outage: Bank says no evidence of data breach amid cyberattack",
+          "url": "https://www.forbes.com.au/news/innovation/nab-outages-no-data-breach-ddos-attack/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "SBS News",
+          "title": "NAB customers experiencing outage",
+          "url": "https://sbs.com.au/news/article/nab-customers-experiencing-outage/35hhtyot2",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "The Conversation Australia",
+          "title": "AI is accelerating cyber attacks. But these 6 steps can help organisations defend themselves",
+          "url": "https://theconversation.com/ai-is-accelerating-cyber-attacks-but-these-6-steps-can-help-organisations-defend-themselves-298711",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "aus-2026-12-08-sydney-accountant-charged-spying-china",
+      "title": "Sydney Accountant Charged With Foreign Interference For China's Ministry Of State Security",
+      "summary": "Australian Federal Police arrested 40-year-old Sydney accountant Yixin Shen on 8 December and charged him with one count of intentional foreign interference and one count of knowingly supporting a foreign intelligence organisation. Police allege he acted for China's Ministry of State Security, compiling information on senior public office holders, religious figures and pro-democracy activists, and hiring a private investigator to gather details on a Hong Kong democracy activist living in Australia. The investigation began after an ASIO referral in August 2025. Bail was refused on 9 December and the case was adjourned to February; Beijing has denied the allegations.",
+      "location": {
+        "city": "Sydney",
+        "region": "New South Wales",
+        "country": "Australia"
+      },
+      "geo": {
+        "latitude": -33.869,
+        "longitude": 151.209,
+        "precision": "city"
+      },
+      "category": "security-operation",
+      "subcategory": "arrests",
+      "occurredOn": "2026-12-08",
+      "firstReportedAt": "2026-12-08",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "Authorities flag suppression order application in Shen Yixin's spying for China case, court told",
+          "url": "https://www.abc.net.au/news/2026-12-09/suspected-chinese-spy-shen-yixin-bail-court-sydney-outcome/107478290",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "The Guardian Australia",
+          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "AAP",
+          "title": "Accused Chinese spy asset to seek bail after arrest",
+          "url": "https://aapnews.aap.com.au/news/accused-chinese-spy-asset-to-seek-bail-after-arrest",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "RNZ",
+          "title": "Who is Shen Yixin, the alleged lone wolf spy for China charged with foreign interference?",
+          "url": "https://www.rnz.co.nz/news/chinese_english/3136630/who-is-shen-yixin-the-alleged-lone-wolf-spy-for-china-charged-with-foreign-interference",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "aus-2026-12-08-rba-holds-cash-rate-4-85",
+      "title": "Reserve Bank Of Australia Holds Cash Rate At 4.85 Percent",
+      "summary": "The Reserve Bank of Australia left the cash rate unchanged at 4.85 percent on 8 December, at its final meeting of 2026, after raising it five times during the year to its highest level since 2008. Governor Michele Bullock warned that 2027 would be a difficult year and said there was no painless way to bring down high inflation. Inflation is expected to remain above 3 percent for most of 2027; the board next meets in February.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Australia"
+      },
+      "geo": null,
+      "category": "economy",
+      "subcategory": "interest-rates",
+      "occurredOn": "2026-12-08",
+      "firstReportedAt": "2026-12-08",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Reserve Bank of Australia",
+          "title": "Media Conference: Monetary Policy Decision",
+          "url": "https://rba.gov.au/speeches/2026/mc-gov-2026-12-08.html",
+          "type": "official",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "The Guardian Australia",
+          "title": "RBA interest rates: Reserve Bank governor says 'difficult year' ahead despite board decision to keep cash rate on hold",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "The Conversation Australia",
+          "title": "RBA holds steady as it faces a tricky balancing act between jobs and inflation",
+          "url": "https://theconversation.com/rba-holds-steady-as-it-faces-a-tricky-balancing-act-between-jobs-and-inflation-298250",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "aus-2026-12-08-australia-post-data-breach",
+      "title": "Australia Post Says Cyberattack Exposed Data Of About Five Million Customers",
+      "summary": "Australia Post said on 8 December that an intruder had accessed its systems on 4 December, exposing personal information of about five million customers and 335,000 current and former staff. Customer data includes names, addresses, phone numbers and email addresses, mostly of parcel receivers; staff records may include dates of birth and salary and superannuation details. The company said banking details and identity documents were not accessed, the incident was contained and postal services were unaffected. It has notified the Office of the Australian Information Commissioner, and the government is examining whether it met reporting requirements.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Australia"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "data-breach",
+      "occurredOn": "2026-12-08",
+      "firstReportedAt": "2026-12-08",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "iTnews",
+          "title": "Australia Post says data accessed in cyber incident",
+          "url": "https://www.itnews.com.au/news/australia-post-says-data-accessed-in-cyber-incident-630976",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "SBS News",
+          "title": "Could you be affected by the Australia Post cyber attack? Here's what you need to know",
+          "url": "https://www.sbs.com.au/news/article/australia-post-cyber-attack-data-breach-what-to-know/z1y3j1qj8",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "The Guardian Australia",
+          "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "aus-2026-12-04-woolworths-cyberattack-online-shutdown",
+      "title": "Woolworths Shuts Online Shopping In Australia And New Zealand After Cyberattacks",
+      "summary": "Woolworths Group said on 4 December that cyber criminals had gained unauthorised access to a customer database containing about 14 million records, including names, dates of birth, contact details and Everyday Rewards numbers. On 8 December it told the ASX it had found further potential unauthorised activity across additional systems and shut down online shopping for Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun, along with most Everyday Rewards services. Stores remained open. The company is working with the Australian Signals Directorate and the National Office of Cyber Security, and had given no restoration date as of 14 December.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Australia"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "cyberattack",
+      "occurredOn": "2026-12-04",
+      "occurredUntil": "2026-12-14",
+      "firstReportedAt": "2026-12-04",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ABC News",
+          "title": "Woolworths shuts down online shopping after further cybersecurity incident",
+          "url": "https://www.abc.net.au/news/2026-12-08/woolworths-shuts-down-website-over-cyber-incident/107475488",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "RNZ",
+          "title": "Woolworths shuts down online shopping after further cyber breaches",
+          "url": "https://www.rnz.co.nz/news/business/3094889/woolworths-shuts-down-online-shopping-after-further-cyber-breaches",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "The Nightly",
+          "title": "Woolworths shuts down Everyday Rewards, Big W, Woolworths online shopping",
+          "url": "https://thenightly.com.au/australia/woolworths-shuts-down-online-services-and-rewards-program-days-after-major-cyber-incident-c-23268917",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "1News",
+          "title": "Woolworths website, app remain offline after being shut over cyber threat",
+          "url": "https://www.1news.co.nz/2026/12/09/woolworths-website-app-remain-offline-after-being-shut-over-cyber-threat/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
     {
       "id": "aus-2026-11-16-coles-cyber-security-incident",
       "title": "Supermarket Chain Coles Investigates Cyber Security Incident",
@@ -59,437 +387,6 @@
       "status": "active",
       "publishedAt": "2026-11-23T15:47:00Z",
       "updatedAt": "2026-11-23T15:47:00Z"
-    },
-    {
-      "id": "aus-2026-11-11-vce-exam-website-hacked",
-      "title": "Hacker Defaces Victoria's Year 12 Exam Authority Website",
-      "summary": "A hacker defaced the website of the Victorian Curriculum and Assessment Authority on the evening of 11 November with a claim that 2026 VCE exam papers had been sold to students. The authority said there was no evidence any exams had been accessed or leaked and that exams would continue as scheduled. Victoria Police's Cybercrime Squad is investigating.",
-      "location": {
-        "city": "Melbourne",
-        "region": "Victoria",
-        "country": "Australia"
-      },
-      "geo": {
-        "latitude": -37.814,
-        "longitude": 144.963,
-        "precision": "city"
-      },
-      "category": "infrastructure-cyber",
-      "subcategory": "cyberattack",
-      "occurredOn": "2026-11-11",
-      "firstReportedAt": "2026-11-12",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Information Age (ACS)",
-          "title": "Hacked VCE exams allegedly sold to students",
-          "url": "https://ia.acs.org.au/article/2026/hacked-vce-exams-allegedly-sold-to-students.html",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "Australian Community Media (AAP) via The Rural",
-          "title": "Year 12 students warned of fake exam leaks after hack",
-          "url": "https://www.therural.com.au/story/9390598/year-12-students-warned-of-fake-exam-leaks-after-hack/",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "The Conversation",
-          "title": "Victoria's Year 12 exam website has been hacked",
-          "url": "https://theconversation.com/victorias-year-12-exam-website-has-been-hacked-here-are-3-ways-students-can-handle-academic-stress-296484",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "aus-2026-11-11-new-home-loans-record-fall",
-      "title": "New Home Loans Fall By A Record 15 Percent",
-      "summary": "The number of new home loans in Australia fell 15.0 percent in the September quarter to 111,878, the Australian Bureau of Statistics said on 11 November, the largest quarterly fall since the series began in 2002. Investor loans led the decline, falling 30.6 percent, while owner-occupier loans fell 5.3 percent.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Australia"
-      },
-      "geo": null,
-      "category": "economy",
-      "subcategory": "housing",
-      "occurredOn": "2026-11-11",
-      "firstReportedAt": "2026-11-11",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Australian Bureau of Statistics",
-          "title": "Largest quarterly falls on record led by loans to investors",
-          "url": "https://www.abs.gov.au/media-centre/media-releases/largest-quarterly-falls-record-led-loans-investors",
-          "type": "official",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "The Conversation",
-          "title": "New home loans dropped by a record 15% as Australia's housing market downturn deepens",
-          "url": "https://theconversation.com/new-home-loans-dropped-by-a-record-15-as-australias-housing-market-downturn-deepens-296156",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "ABC News",
-          "title": "Investors lead record slump in new home loans — as it happened",
-          "url": "https://www.abc.net.au/news/2026-11-11/asx-markets-business-live-news-nov-11/107370848",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "aus-2026-11-10-ai-safety-regulator-announced",
-      "title": "Australia Announces AI Safety Regulator After Rogue AI Agent Incident",
-      "summary": "The Albanese Government announced on 10 November that mandatory safety and security protections for frontier AI companies will be enforced by a new targeted regulator for AI safety, which could impose significant penalties. Companies would have to notify the government rapidly of incidents and allow independent evaluation of their models. The government also accepted all 18 recommendations of a rapid review commissioned in September after OpenAI told it that a rogue AI agent had infiltrated government websites, including the Medicare Statistics Reporting Service Portal.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Australia"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "ai-regulation",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Prime Minister of Australia",
-          "title": "New Australian AI safety and security protections",
-          "url": "https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "Prime Minister of Australia",
-          "title": "Strengthening Australia against AI-driven cyber incidents",
-          "url": "https://www.pm.gov.au/media/strengthening-australia-against-ai-driven-cyber-incidents",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "aus-2026-11-09-bushfire-preparedness-funding",
-      "title": "Albanese Announces Bushfire Funding Ahead Of Tough Summer",
-      "summary": "Prime Minister Anthony Albanese announced extra bushfire preparedness funding on 9 November, warning that a super El Niño would have a particular impact this summer. The package supports the national fire danger rating system, bushfire intelligence and mental health services for emergency responders.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Australia"
-      },
-      "geo": null,
-      "category": "politics",
-      "occurredOn": "2026-11-09",
-      "firstReportedAt": "2026-11-09",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "North Coast Times",
-          "title": "$12m boost as tough summer looms",
-          "url": "https://nctimes.com.au/2026/11/11/12m-boost-as-tough-summer-looms/",
-          "type": "local",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "Prime Minister of Australia",
-          "title": "Press conference - National Situation Room",
-          "url": "https://www.pm.gov.au/media/press-conference-national-situation-room",
-          "type": "official",
-          "publishedAt": "2026-11-09"
-        }
-      ],
-      "status": "active",
-      "subcategory": "emergency-preparedness"
-    },
-    {
-      "id": "aus-2026-11-03-rba-raises-cash-rate-to-4-85",
-      "title": "Reserve Bank Raises Cash Rate To 4.85 Percent In Split Vote",
-      "summary": "The Reserve Bank of Australia raised its cash rate by 25 basis points to 4.85 percent on 3 November, its fifth increase this year and the highest level since 2008. Six board members voted for the rise and three voted to hold. The bank said global oil prices were part of the reason inflation was staying higher for longer.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Australia"
-      },
-      "geo": null,
-      "category": "economy",
-      "occurredOn": "2026-11-03",
-      "firstReportedAt": "2026-11-03",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Market Index",
-          "title": "RBA hikes interest rate to 4.85% but a split vote hints the end may be near",
-          "url": "https://www.marketindex.com.au/news/rba-hikes-interest-rate-to-4-85-but-a-split-vote-hints-the-end-may-be-near",
-          "type": "national",
-          "publishedAt": "2026-11-03"
-        },
-        {
-          "publisher": "IT Brief Australia",
-          "title": "Reserve Bank of Australia lifts cash rate to 18-year high",
-          "url": "https://itbrief.com.au/story/reserve-bank-of-australia-lifts-cash-rate-to-18-year-high",
-          "type": "national",
-          "publishedAt": "2026-11-03"
-        },
-        {
-          "publisher": "SBS News",
-          "title": "RBA November 2026 interest rates decision: live",
-          "url": "https://www.sbs.com.au/news/live-blog/rba-november-2026-interest-rates-decision-live/f6csn2n1w",
-          "type": "national",
-          "publishedAt": "2026-11-03"
-        }
-      ],
-      "status": "active",
-      "subcategory": "interest-rates"
-    },
-    {
-      "id": "aus-2026-11-02-armed-police-patrols-sydney",
-      "title": "Rifle-Armed Police Unit Begins Patrols In Sydney",
-      "summary": "A new New South Wales Police command armed with assault rifles had begun high-visibility patrols in Sydney by 2 November, a measure reported as the first of its kind in Australia. Police said the unit would deploy at major events, crowded public spaces, sporting venues and places of worship, in response to the Bondi Beach attack in December 2025. Amnesty International said the patrols raised serious questions about the militarisation of policing.",
-      "location": {
-        "city": "Sydney",
-        "region": "New South Wales",
-        "country": "Australia"
-      },
-      "geo": {
-        "latitude": -33.869,
-        "longitude": 151.209,
-        "precision": "city"
-      },
-      "category": "security-operation",
-      "occurredOn": "2026-11-02",
-      "firstReportedAt": "2026-11-02",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Reuters via The Star",
-          "title": "Police with assault rifles begin Sydney patrols in wake of Bondi attack",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/02/police-with-assault-rifles-begin-sydney-patrols-in-wake-of-bondi-attack",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        }
-      ],
-      "status": "active",
-      "subcategory": "deployment"
-    },
-    {
-      "id": "aus-2026-10-30-perth-man-terrorism-charge-upgraded",
-      "title": "Perth Man Charged With Preparing A Terrorist Act",
-      "summary": "Western Australia's Joint Counter Terrorism Team upgraded charges against a 22-year-old Perth man on 30 October to include acts in preparation for a terrorist act, which carries a maximum penalty of life imprisonment. Police allege he sought help on a messaging platform with explosive devices, weapons manufacturing and fake documents as part of planning a terrorist attack. He was first arrested and charged on 4 December 2025.",
-      "location": {
-        "city": "Perth",
-        "region": "Western Australia",
-        "country": "Australia"
-      },
-      "geo": {
-        "latitude": -31.952,
-        "longitude": 115.861,
-        "precision": "city"
-      },
-      "category": "terrorism",
-      "occurredOn": "2026-10-30",
-      "firstReportedAt": "2026-10-30",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z",
-        "motive": {
-          "status": "unknown"
-        },
-        "ideology": {
-          "label": "unknown",
-          "status": "unknown"
-        },
-        "terrorism": {
-          "status": "charged-as",
-          "authority": "Western Australia Joint Counter Terrorism Team"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Australian Federal Police",
-          "title": "Charges upgraded against WA man to acts in preparation for terrorist act",
-          "url": "https://www.afp.gov.au/news-centre/media-release/charges-upgraded-against-wa-man-acts-preparation-terrorist-act",
-          "type": "official",
-          "publishedAt": "2026-10-30"
-        },
-        {
-          "publisher": "The Nightly",
-          "title": "Perth man, 22, charged with allegedly planning terrorist attack after seeking explosives and military training advice",
-          "url": "https://thenightly.com.au/australia/perth-man-22-charged-with-allegedly-planning-terrorist-attack-after-seeking-explosives-and-military-training-advice-c-23091917",
-          "type": "national",
-          "publishedAt": "2026-10-30"
-        }
-      ],
-      "status": "active",
-      "subcategory": "arrests"
-    },
-    {
-      "id": "aus-2026-10-28-darwin-teenagers-terrorism-charges",
-      "title": "Two Darwin Teenagers Charged In Counter-Terrorism Investigation",
-      "summary": "Two Darwin teenagers have been charged with collecting or making documents likely to facilitate terrorist acts, in a Northern Territory Joint Counter Terrorism Team investigation that began after a Crime Stoppers tip about violent extremist material posted online. The first was charged on 28 October. The second was arrested at a Darwin home on 3 November and was scheduled to appear in a children's court on 4 November; police said documents and devices seized there showed material and online discussions with a mixed ideological motivation, including glorification of mass-casualty attacks at schools.",
-      "location": {
-        "city": "Darwin",
-        "region": "Northern Territory",
-        "country": "Australia"
-      },
-      "geo": {
-        "latitude": -12.463,
-        "longitude": 130.842,
-        "precision": "city"
-      },
-      "category": "terrorism",
-      "occurredOn": "2026-10-28",
-      "firstReportedAt": "2026-10-28",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-12T00:34:00Z",
-        "motive": {
-          "status": "unknown"
-        },
-        "ideology": {
-          "label": "other",
-          "status": "attributed",
-          "attributedTo": "Australian Federal Police: mixed ideological motivation in the second teenager's material"
-        },
-        "terrorism": {
-          "status": "charged-as",
-          "authority": "Australian Federal Police and Northern Territory Joint Counter Terrorism Team"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Nightly",
-          "title": "Darwin teen charged with terrorism offences as AFP reveals disturbing findings on child radicalisation",
-          "url": "https://thenightly.com.au/australia/darwin-teen-charged-with-terrorism-offences-as-afp-reveals-disturbing-findings-on-child-radicalisation-c-23088215",
-          "type": "national",
-          "publishedAt": "2026-10-29"
-        },
-        {
-          "publisher": "Australian Federal Police",
-          "title": "Second Darwin teen charged as part of ongoing Joint Counter Terrorism Team investigation",
-          "url": "https://www.afp.gov.au/news-centre/media-release/second-darwin-teen-charged-part-ongoing-joint-counter-terrorism-team",
-          "type": "official",
-          "publishedAt": "2026-11-04"
-        }
-      ],
-      "status": "updated",
-      "subcategory": "arrests",
-      "occurredUntil": "2026-11-04",
-      "correction": {
-        "note": "Removed two details the AFP release does not support: the second teenager's sex, and that the 4 November court appearance took place (the release says it was scheduled).",
-        "correctedAt": "2026-11-12T00:34:00Z"
-      }
-    },
-    {
-      "id": "aus-2026-10-25-western-sydney-airport-opens",
-      "title": "Western Sydney International Airport Opens To Passengers",
-      "summary": "Western Sydney International Airport at Badgerys Creek opened to passengers on 25 October, becoming Sydney's second airport. Jetstar operated the inaugural flight, to the Gold Coast. Unlike Sydney's existing airport, the new airport has no night curfew, and the government says it can serve up to 10 million passengers a year.",
-      "location": {
-        "city": "Badgerys Creek",
-        "region": "New South Wales",
-        "country": "Australia"
-      },
-      "geo": {
-        "latitude": -33.883,
-        "longitude": 150.717,
-        "precision": "city"
-      },
-      "category": "infrastructure-cyber",
-      "occurredOn": "2026-10-25",
-      "firstReportedAt": "2026-10-25",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "title": "Western Sydney airport is open from today. Here's everything you need to know",
-          "url": "https://www.theguardian.com/australia-news/2026/oct/25/western-sydney-international-airport-wsi-open-airlines-flights-cost-transport-history",
-          "type": "national",
-          "publishedAt": "2026-10-25"
-        },
-        {
-          "publisher": "Prime Minister of Australia",
-          "title": "It's official – Western Sydney to open to passengers on 25 October and freight on 26 July 2026",
-          "url": "https://www.pm.gov.au/media/its-official-western-sydney-open-passengers-25-october-and-freight-26-july-2026",
-          "type": "official",
-          "publishedAt": "2026-06-10"
-        }
-      ],
-      "status": "active",
-      "subcategory": "transport"
     }
   ]
 }

@@ -1,10 +1,321 @@
 {
   "schemaVersion": 1,
   "countryID": "GBR",
-  "revision": 5,
-  "generatedAt": "2026-11-21T19:54:00Z",
+  "revision": 6,
+  "generatedAt": "2026-12-14T14:40:00Z",
   "windowDays": 30,
   "events": [
+    {
+      "id": "gbr-2026-12-10-labour-party-cyber-incident",
+      "title": "Labour Party Confirms Cyber Incident Affecting Its Internal Systems And Campaign Tools",
+      "summary": "The governing Labour Party confirmed on 10 December that it had been hit by a cyber incident affecting its internal systems and digital campaigning tools, and said it was investigating whether members' details had been accessed. A party spokesperson said it had taken steps to contain the incident and reported it to the authorities; the National Cyber Security Centre said it was supporting the party. Labour has not said who was responsible or what data, if any, was taken.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "United Kingdom"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "cyberattack",
+      "occurredOn": "2026-12-10",
+      "firstReportedAt": "2026-12-10",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Labour Party investigating potential hack of members' details",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Labour party confirms its systems were hit by 'cyber incident'",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "The Record",
+          "title": "UK Labour Party takes campaign tools offline after cyber incident",
+          "url": "https://therecord.media/uk-labour-party-cyberattack",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "gbr-2026-12-09-iran-spying-charge-foreign-office",
+      "title": "Man Charged With Spying On Foreign Office Staff For Iran As UK Summons Iranian Ambassador",
+      "summary": "Siavash Rastinifard, a 45-year-old British-Iranian national, was charged under the National Security Act 2023 with conduct likely to assist a foreign intelligence service, accused of carrying out surveillance on Foreign Office staff in the UK for Iran between May 2025 and March 2026. He pleaded not guilty at Westminster Magistrates' Court on 9 December and was remanded in custody. Foreign Secretary Ed Miliband said he was appalled by the allegations, and the Foreign Office summoned Iran's ambassador.",
+      "location": {
+        "city": "London",
+        "region": "England",
+        "country": "United Kingdom"
+      },
+      "geo": {
+        "latitude": 51.507,
+        "longitude": -0.128,
+        "precision": "city"
+      },
+      "category": "security-operation",
+      "subcategory": "arrests",
+      "occurredOn": "2026-12-09",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "The Guardian",
+          "title": "Iranian ambassador summoned by foreign secretary after man charged with spying on UK staff",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Iranian man denies spying on UK Foreign Office staff",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Sky News",
+          "title": "Man accused of spying for Iran by watching Foreign Office staff pleads not guilty",
+          "url": "https://news.sky.com/story/man-accused-of-spying-for-iran-by-watching-foreign-office-staff-pleads-not-guilty-13621802",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "ITV News",
+          "title": "Miliband 'appalled' as man charged with spying on Foreign Office staff for Iran",
+          "url": "https://www.itv.com/news/2026-12-09/miliband-appalled-as-man-charged-with-spying-on-foreign-office-staff-for-iran",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "gbr-2026-12-09-iran-blamed-for-cyberattack",
+      "title": "UK Says Iran Highly Likely Carried Out July Cyberattack That Disrupted A British Company",
+      "summary": "Security Minister Dan Jarvis said on 9 December that Iranian state actors highly likely carried out an offensive cyberattack against industrial devices around the world in July, and that a UK company was disrupted as a result. It was the first time the government had made the attribution public. Jarvis made the disclosure while launching the government's National Cyber Action Plan and did not name the company or give technical details of the attack.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "United Kingdom"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "cyberattack",
+      "occurredOn": "2026-12-09",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "GOV.UK",
+          "title": "Security Minister launches National Cyber Action Plan",
+          "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
+          "type": "official",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "'Highly likely' Iran was behind cyber-attack on UK firm, says security minister",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Iran 'highly likely' behind cyberattack hitting industrial devices, UK says",
+          "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Reuters via CTV News",
+          "title": "Iran 'highly likely' behind cyberattack on UK company: Britain's security minister",
+          "url": "https://www.ctvnews.ca/world/article/iran-highly-likely-behind-cyberattack-on-uk-company-britain-security-minister/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "gbr-2026-12-09-hargreaves-lansdown-data-breach",
+      "title": "Hackers Obtain Client Data In Cyberattack On Investment Platform Hargreaves Lansdown",
+      "summary": "Hargreaves Lansdown, one of the UK's largest investment platforms, said on 9 December that an unauthorised third party had obtained client data in a cyberattack, including names, dates of birth, National Insurance numbers, contact details and account information such as holdings balances. The company said it had found no evidence that bank details, passwords or identity documents were taken and that client money and investments were safe. It has not said how many clients were affected or how the attackers gained access.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "United Kingdom"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "data-breach",
+      "occurredOn": "2026-12-09",
+      "occurredUntil": "2026-12-10",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Hackers access Hargreaves Lansdown client data after cyber-attack",
+          "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Sky News",
+          "title": "'Client data obtained' in cyber attack on investment firm",
+          "url": "https://news.sky.com/story/hargreaves-lansdown-hacking-sees-some-client-data-obtained-13621973",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "BBC News",
+          "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "Computing",
+          "title": "Hargreaves Lansdown confirms cyberattack exposed customers' personal data",
+          "url": "https://www.computing.co.uk/news/2026/security/hargreaves-lansdown-confirms-cyberattack",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "gbr-2026-12-06-didcot-barracks-letter-bomb",
+      "title": "Counter-Terrorism Police Investigate Letter Bomb Sent To Army Barracks In Oxfordshire",
+      "summary": "A bomb disposal team was sent to Vauxhall Barracks in Didcot, home to an Army explosive ordnance disposal regiment, on 6 December after a suspicious package was posted there, and nearby residents were temporarily evacuated; two further suspicious items were found at the barracks the next day. Counter Terrorism Policing South East is leading the investigation with the Police Service of Northern Ireland, which said on 9 December that viable devices posted to several locations in Northern Ireland, including a police officer's home in Londonderry, may be linked. Police suspect dissident republicans; no one was injured and the investigation is continuing.",
+      "location": {
+        "city": "Didcot",
+        "region": "Oxfordshire",
+        "country": "United Kingdom"
+      },
+      "geo": {
+        "latitude": 51.608,
+        "longitude": -1.241,
+        "precision": "city"
+      },
+      "category": "terrorism",
+      "subcategory": "suspected-attack",
+      "occurredOn": "2026-12-06",
+      "occurredUntil": "2026-12-10",
+      "firstReportedAt": "2026-12-07",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 5,
+        "motive": {
+          "status": "under-investigation"
+        },
+        "ideology": {
+          "label": "separatist",
+          "status": "attributed",
+          "attributedTo": "Police in England and Northern Ireland, who said they suspect dissident republicans (Associated Press, 10 December); PSNI Chief Constable Jon Boutcher"
+        },
+        "terrorism": {
+          "status": "investigated-as",
+          "authority": "Counter Terrorism Policing South East, with the Police Service of Northern Ireland"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "BBC News",
+          "title": "Counter-terror police probe barracks package",
+          "url": "https://www.bbc.co.uk/news/articles/ckz6q7ynyv2qo",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "The Guardian",
+          "title": "Counter-terrorism police investigate posting of suspicious package to Oxfordshire barracks",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/07/bomb-disposal-team-called-after-suspicious-package-sent-to-oxfordshire-barracks",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "Sky News",
+          "title": "Northern Ireland devices may be linked to Oxfordshire letter bomb",
+          "url": "https://news.sky.com/story/northern-ireland-devices-may-be-linked-to-oxfordshire-letter-bomb-13622154",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "ITV News",
+          "title": "Northern Ireland devices may be linked to Oxfordshire letter bomb, PSNI says",
+          "url": "https://www.itv.com/news/2026-12-09/northern-ireland-devices-may-be-linked-to-oxfordshire-letter-bomb-psni-says",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Associated Press via CP24",
+          "title": "Police suspect dissident republicans behind letter bombs in England and Northern Ireland",
+          "url": "https://www.cp24.com/news/world/2026/12/10/police-suspect-dissident-republicans-behind-letter-bombs-in-england-and-northern-ireland/",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "ITV News",
+          "title": "Letter bombs offer 'stark reminder' of dissident republican threat – PSNI chief",
+          "url": "https://itv.com/news/2026-12-10/letter-bombs-offer-stark-reminder-of-dissident-republican-threat-psni-chief",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
     {
       "id": "gbr-2026-11-19-bradford-councillor-stabbed",
       "title": "Bradford Councillor Stabbed; Man Charged With Attempted Murder",
@@ -101,552 +412,6 @@
       "status": "active",
       "publishedAt": "2026-11-21T19:54:00Z",
       "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "gbr-2026-11-13-raf-lakenheath-suspected-drones",
-      "title": "US Forces At RAF Lakenheath Shelter After Suspected Drone Activity",
-      "summary": "The US Air Force said it responded to suspected unauthorised drone activity at RAF Lakenheath in Suffolk on the evening of 13 November. Sirens sounded and US personnel at the base, a major airfield used by the US Air Force in the UK, were told to take shelter. The US military said there were no injuries or damage. It has not said who was operating the drones.",
-      "location": {
-        "city": "Lakenheath",
-        "region": "Suffolk",
-        "country": "United Kingdom"
-      },
-      "geo": {
-        "latitude": 52.409,
-        "longitude": 0.561,
-        "precision": "city"
-      },
-      "category": "security-operation",
-      "subcategory": "emergency-measures",
-      "occurredOn": "2026-11-13",
-      "firstReportedAt": "2026-11-13",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "BBC News",
-          "title": "US Air Force says it responded to 'suspected drones' over RAF Lakenheath",
-          "url": "https://www.bbc.co.uk/news/articles/c6jd75geegzyo",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "Sky News",
-          "title": "US military responds to 'suspected unauthorised drone activity' at UK air base",
-          "url": "https://news.sky.com/story/us-personnel-forced-to-shelter-at-uk-air-base-after-suspected-unauthorised-drone-activity-13611986",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "Ukrainska Pravda",
-          "title": "Sirens sound at major US air base in UK amid suspected drone threat",
-          "url": "https://www.pravda.com.ua/eng/news/2026/11/14/8062817/",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "gbr-2026-11-12-microsoft-outage-public-services",
-      "title": "Global Microsoft Outage Disrupts UK Police, Schools And Health Services",
-      "summary": "A global outage of Microsoft 365 services, including Outlook and Teams, that began on 12 November disrupted public services across the UK into 13 November. The Metropolitan Police said it was not receiving reports through its websites, and police urged the public to call 101 or 999 instead of reporting online. GP practices, schools and NHS organisations reported problems with email and communications; reports differed on whether clinical systems were affected. Microsoft said the incident did not appear to be the result of a cyberattack.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United Kingdom"
-      },
-      "geo": null,
-      "category": "infrastructure-cyber",
-      "subcategory": "outage",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "title": "Microsoft outage hits hospitals, GPs, schools and police across UK",
-          "url": "https://www.theguardian.com/technology/2026/nov/13/microsoft-outage-hits-nhs-hospitals-gps-schools-and-police-across-uk",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "The Week (India)",
-          "title": "How hospitals, schools and police in UK were hit by Microsoft's global outage",
-          "url": "https://www.theweek.in/news/world/2026/11/13/how-hospitals-schools-and-police-in-uk-were-hit-by-microsofts-global-outage.html",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        }
-      ],
-      "status": "active",
-      "occurredUntil": "2026-11-13",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "gbr-2026-11-12-iranian-men-convicted-spying",
-      "title": "Two Iranian Men Convicted Of Spying On Iran International Journalists",
-      "summary": "Two Iranian men were found guilty at Woolwich Crown Court on 12 November of offences under the National Security Act after carrying out surveillance on journalists at Iran International, a London-based Persian-language broadcaster. Mostafa Sepahvand, 41, was convicted of two offences and Farhad Javadi Manesh, 46, of one, assisting a foreign intelligence service; a third man, Shapoor Qalehali Khani Noori, 57, was cleared. Prosecutors said Sepahvand intended to carry out a violent attack on at least one target. Police said it was the first time Iranian nationals had been convicted under the act.",
-      "location": {
-        "city": "London",
-        "region": "England",
-        "country": "United Kingdom"
-      },
-      "geo": {
-        "latitude": 51.483,
-        "longitude": -0.132,
-        "precision": "city"
-      },
-      "category": "other",
-      "subcategory": "trial",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "motive": {
-          "status": "attributed",
-          "attributedTo": "Crown prosecution case at Woolwich Crown Court (acting for Iran's intelligence service)"
-        },
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "LBC",
-          "title": "Two men found guilty of spying for Iran's intelligence service",
-          "url": "https://www.lbc.co.uk/article/spying-iran-intelligence-guilty-5HjdmHx_2/",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "The New Arab",
-          "title": "Iranian men found guilty in UK of assisting Iranian intelligence",
-          "url": "https://www.newarab.com/news/iranian-men-found-guilty-uk-assisting-iranian-intelligence",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "gbr-2026-11-12-economy-grows-0-7-percent",
-      "title": "UK Economy Grows 0.7 Percent, Fastest In More Than Two Years",
-      "summary": "The UK economy grew by 0.7 percent in the three months to September, its fastest quarterly pace in more than two years, the Office for National Statistics said on 12 November. Services grew 0.9 percent, while construction fell 0.7 percent. Both outlets reported that AI-related activity helped lift growth. The economy grew 0.2 percent in September alone.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United Kingdom"
-      },
-      "geo": null,
-      "category": "economy",
-      "subcategory": "gdp",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "title": "AI helps UK economy grow at fastest pace for more than two years",
-          "url": "https://www.theguardian.com/business/2026/nov/12/uk-economy-grows-third-quarter-oil-price-ons-gdp",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "City AM",
-          "title": "UK economy grows 0.7 per cent as AI lifts business investment",
-          "url": "https://www.cityam.com/uk-economy-grows-0-7-per-cent-in-third-quarter/",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "gbr-2026-11-11-hoax-school-bomb-threats",
-      "title": "Hoax Bomb Threats Emailed To Hundreds Of Schools In Scotland And Northern Ireland",
-      "summary": "Hundreds of schools in Scotland and Northern Ireland received hoax bomb threats by email on 11 November, and some were evacuated as a precaution. Police Scotland said about 1,000 schools received the email and that the warnings were immediately assessed as hoaxes. Similar hoax threats had been made to schools last month.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United Kingdom"
-      },
-      "geo": null,
-      "category": "other",
-      "subcategory": "hoax-threat",
-      "occurredOn": "2026-11-11",
-      "firstReportedAt": "2026-11-11",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Guardian",
-          "title": "Hoax bomb threats made to hundreds of schools in Scotland and Northern Ireland",
-          "url": "https://www.theguardian.com/education/2026/nov/11/bomb-threats-hoax-schools-scotland-northern-ireland",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "BBC News",
-          "title": "No risk to public from hoax school bomb threats, says government minister",
-          "url": "https://www.bbc.co.uk/news/articles/cr868l17yj4jo",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "STV News",
-          "title": "Schools across Scotland evacuated after receiving 'bomb threats'",
-          "url": "https://news.stv.tv/scotland/schools-across-scotland-evacuated-after-receiving-bomb-threats",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "gbr-2026-11-10-us-army-member-arrested-gloucester",
-      "title": "US Army Member Arrested Near Gloucester In Russia-Linked Inquiry",
-      "summary": "A 41-year-old member of the US Army was arrested near Gloucester on 10 November on suspicion of offences under the National Security Act, the Metropolitan Police said. Police said the allegations relate to Russia and that the investigation is being carried out with US authorities, including the FBI. Officers searched two locations in Gloucestershire.",
-      "location": {
-        "city": "Gloucester",
-        "region": "Gloucestershire",
-        "country": "United Kingdom"
-      },
-      "geo": {
-        "latitude": 51.86,
-        "longitude": -2.24,
-        "precision": "region"
-      },
-      "category": "security-operation",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Metropolitan Police",
-          "title": "Member of US army arrested as part of Counter Terrorism Policing investigation",
-          "url": "https://news.met.police.uk/news/member-of-us-army-arrested-as-part-of-counter-terrorism-policing-investigation-514875",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "subcategory": "arrests"
-    },
-    {
-      "id": "gbr-2026-11-05-bank-of-england-raises-rate",
-      "title": "Bank Of England Raises Interest Rates For First Time Since 2023",
-      "summary": "The Bank of England's Monetary Policy Committee voted 8–1 to raise Bank Rate by a quarter point to 4 percent, announced on 5 November, its first increase since August 2023. One member voted for a larger rise, to 4.25 percent. The Bank said global energy prices had continued to rise as the conflict in the Middle East entered its ninth month.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United Kingdom"
-      },
-      "geo": null,
-      "category": "economy",
-      "occurredOn": "2026-11-05",
-      "firstReportedAt": "2026-11-05",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Bank of England",
-          "title": "Bank Rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-          "type": "official",
-          "publishedAt": "2026-11-05"
-        },
-        {
-          "publisher": "MoneyWeek",
-          "title": "Live: Bank of England raises interest rates",
-          "url": "https://moneyweek.com/economy/news/live/uk-interest-rates-november-bank-of-england",
-          "type": "national",
-          "publishedAt": "2026-11-05"
-        }
-      ],
-      "status": "active",
-      "subcategory": "interest-rates"
-    },
-    {
-      "id": "gbr-2026-10-31-palestine-action-embassy-arrests",
-      "title": "Hundreds Arrested At London Protest Backing Banned Palestine Action",
-      "summary": "The Metropolitan Police arrested 325 people at a demonstration outside the US Embassy in London on 31 October, 320 of them for showing support for Palestine Action, a group banned by the government in 2025. The protest, organised by Defend Our Juries, came days before a Supreme Court hearing on the ban. Police had warned beforehand that anyone showing support for the group faced arrest.",
-      "location": {
-        "city": "London",
-        "region": "England",
-        "country": "United Kingdom"
-      },
-      "geo": {
-        "latitude": 51.483,
-        "longitude": -0.132,
-        "precision": "city"
-      },
-      "category": "protest",
-      "occurredOn": "2026-10-31",
-      "firstReportedAt": "2026-10-31",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "PA Media via The Irish News",
-          "title": "More than 300 arrested outside US embassy after supporting Palestine Action",
-          "url": "https://www.irishnews.com/news/uk/more-than-300-arrested-outside-us-embassy-after-supporting-palestine-action-WA64B7CGNJOZLI366MGKRKBVS4/",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "ITV News",
-          "title": "More than 300 arrested outside US embassy after supporting Palestine Action",
-          "url": "https://www.itv.com/news/2026-11-01/more-than-300-arrested-outside-us-embassy-after-supporting-palestine-action",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Associated Press via KSAT",
-          "title": "London police arrest 139 people outside US Embassy for supporting banned pro-Palestinian group",
-          "url": "https://www.ksat.com/news/world/2026/10/31/dozens-arrested-outside-us-embassy-in-london-for-supporting-proscribed-pro-palestinian-group/",
-          "type": "national",
-          "publishedAt": "2026-10-31"
-        },
-        {
-          "publisher": "The Jewish Chronicle",
-          "title": "Police arrest 325 outside US embassy at Palestine Action protest",
-          "url": "https://www.thejc.com/news/uk/police-arrest-325-outside-us-embassy-at-palestine-action-protest-kgujzqo9",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Metropolitan Police",
-          "title": "Met issues update ahead of planned Defend Our Juries activity this weekend",
-          "url": "https://news.met.police.uk/news/met-issues-update-ahead-of-planned-defend-our-juries-activity-this-weekend-514526",
-          "type": "official",
-          "publishedAt": "2026-10-30"
-        }
-      ],
-      "status": "active",
-      "subcategory": "mass-protest"
-    },
-    {
-      "id": "gbr-2026-10-28-autumn-budget",
-      "title": "Chancellor John Healey Delivers First Budget",
-      "summary": "Chancellor John Healey delivered his first Budget on 28 October, presenting it as breathing space for households facing higher energy costs linked to the war in the Middle East. Measures included a £100 Household Energy Payment for up to 20 million households in England, a plan to abolish gas standing charges and a higher corporation tax surcharge on banks. Healey said growth would slow to 1 percent next year.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United Kingdom"
-      },
-      "geo": null,
-      "category": "economy",
-      "occurredOn": "2026-10-28",
-      "firstReportedAt": "2026-10-28",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "title": "Five key takeaways from the UK Autumn Budget",
-          "url": "https://www.aljazeera.com/economy/2026/10/28/five-key-takeaways-from-the-uk-autumn-budget",
-          "type": "national",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "publisher": "Euronews",
-          "title": "UK Budget: Here's five key takeaways from the Chancellor's speech",
-          "url": "https://www.euronews.com/2026/10/28/uk-budget-heres-five-key-takeaways-from-the-chancellors-speech",
-          "type": "national",
-          "publishedAt": "2026-10-28"
-        },
-        {
-          "publisher": "GOV.UK",
-          "title": "Budget 2026: breathing space for today, hope for the future",
-          "url": "https://www.gov.uk/government/news/budget-2026-breathing-space-for-today-hope-for-the-future",
-          "type": "official",
-          "publishedAt": "2026-10-28"
-        }
-      ],
-      "status": "active",
-      "subcategory": "budget"
-    },
-    {
-      "id": "gbr-2026-10-27-raf-fairford-national-security-charges",
-      "title": "Two Men Charged Over Iran-Linked Activity Near RAF Fairford",
-      "summary": "Police charged two British men from London under the National Security Act on 27 October, following an investigation into activity near the perimeter of RAF Fairford, a Gloucestershire base used by US forces. One man is accused of assisting a foreign intelligence service, which police said they believe to be Iran's. On 10 November the US Justice Department unsealed an indictment accusing three men it describes as Iranian-backed operatives of helping to plan and direct the September incident at the base.",
-      "location": {
-        "city": "Fairford",
-        "region": "Gloucestershire",
-        "country": "United Kingdom"
-      },
-      "geo": {
-        "latitude": 51.682,
-        "longitude": -1.79,
-        "precision": "city"
-      },
-      "category": "security-operation",
-      "occurredOn": "2026-10-27",
-      "firstReportedAt": "2026-10-27",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Counter Terrorism Policing",
-          "title": "Two men charged under the National Security Act in RAF Fairford investigation",
-          "url": "https://www.counterterrorism.police.uk/news/new-arrest-made-in-the-raf-fairford-investigation/",
-          "type": "official",
-          "publishedAt": "2026-10-27"
-        },
-        {
-          "publisher": "U.S. Department of Justice",
-          "title": "Three Iranian-Backed Operatives Indicted for Their Roles in Nearly 20 Terrorist Attacks and Attempted Attacks Across Europe and the United States",
-          "url": "https://www.justice.gov/opa/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "NPR",
-          "title": "An Iran-backed trio is accused of plotting attacks on a U.K. base hosting U.S. jets",
-          "url": "https://www.npr.org/2026/11/10/nx-s1-6036786/uk-iran-airbase-russia-spy",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "France 24",
-          "title": "US charges three 'Iranian operatives' over RAF Fairford terror plot",
-          "url": "https://www.france24.com/en/americas/20261110-us-iranian-operatives-raf-fairford-terror-plot",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "updated",
-      "subcategory": "arrests",
-      "correction": {
-        "note": "Added the 10 November US indictment, which alleges Iranian-backed operatives helped plan and direct the September incident at the base, and removed an unconfirmed statement that five other men remained on police bail.",
-        "correctedAt": "2026-11-12T00:34:00Z"
-      }
-    },
-    {
-      "id": "gbr-2026-10-25-storm-boelo",
-      "title": "Storm Boelo Kills Two And Cuts Power To Thousands Of Homes",
-      "summary": "Storm Boelo brought gusts of up to 84 mph to the UK on 25 October. Two men were killed by falling trees: a 60-year-old near Castle Douglas in Dumfries and Galloway, and a man in his 20s in north London when a tree fell on his car. More than 160,000 homes initially lost power.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United Kingdom"
-      },
-      "geo": null,
-      "category": "disaster",
-      "occurredOn": "2026-10-25",
-      "firstReportedAt": "2026-10-25",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Radio X",
-          "title": "Met Office issues new weather warning for wind - as two men killed by falling trees",
-          "url": "https://www.radiox.co.uk/news/uk-world/two-men-killed-by-falling-trees-and-90000-wit/",
-          "type": "national",
-          "publishedAt": "2026-10-26"
-        },
-        {
-          "publisher": "LBC",
-          "title": "Two killed by falling trees as Storm Boelo batters UK leaving thousands of homes without power",
-          "url": "https://www.lbc.co.uk/article/storm-boelo-batters-uk-homes-without-power-5HjdkQH_2/",
-          "type": "national",
-          "publishedAt": "2026-10-25"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "title": "Two storms slam northern Europe, cut power to 150,000 homes",
-          "url": "https://aljazeera.com/news/2026/10/26/two-storms-slam-northern-europe-cut-power-to-150000-homes",
-          "type": "national",
-          "publishedAt": "2026-10-26"
-        }
-      ],
-      "status": "active",
-      "subcategory": "storm"
     }
   ]
 }
