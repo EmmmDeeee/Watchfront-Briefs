@@ -1,10 +1,419 @@
 {
   "schemaVersion": 1,
   "countryID": "USA",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 7,
+  "generatedAt": "2026-12-14T14:40:00Z",
   "windowDays": 30,
   "events": [
+    {
+      "id": "usa-2026-12-11-milwaukee-mosque-shooting",
+      "title": "Gunman Kills One And Wounds Another In Attack On Milwaukee Mosque",
+      "summary": "A 19-year-old gunman opened fire outside the Islamic Dawah Center in Milwaukee, Wisconsin, on 11 December, killing a 21-year-old man and wounding another person before he was shot by an armed person at the scene and died. Police Chief Jeffrey Norman called it a targeted attack on the Muslim community. Police said they recovered multiple firearms, including rifles, and ballistic armour bearing a swastika. The FBI is assisting the Milwaukee Police Department in the investigation.",
+      "location": {
+        "city": "Milwaukee",
+        "region": "Wisconsin",
+        "country": "United States"
+      },
+      "geo": {
+        "latitude": 43.039,
+        "longitude": -87.906,
+        "precision": "city"
+      },
+      "category": "other",
+      "subcategory": "targeted-shooting",
+      "occurredOn": "2026-12-11",
+      "firstReportedAt": "2026-12-11",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "motive": {
+          "status": "attributed",
+          "attributedTo": "Milwaukee Police Chief Jeffrey Norman, who called it a targeted attack on the Muslim community"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Associated Press via CTV News",
+          "title": "19-year-old man kills 1 and injures another in a targeted attack at a Milwaukee mosque, police say",
+          "url": "https://ctvnews.ca/world/article/19-year-old-man-kills-1-and-injures-another-in-a-targeted-attack-at-a-milwaukee-mosque-police-say",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Milwaukee mosque attack: What we know about the victims, suspect",
+          "url": "https://aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman",
+          "type": "national",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "FOX6 News Milwaukee",
+          "title": "Milwaukee Islamic center shooting: Police investigate 'targeted attack'",
+          "url": "https://fox6now.com/news/milwaukee-islamic-center-shooting-police-investigate-targeted-attack",
+          "type": "local",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Wisconsin Examiner",
+          "title": "2 dead after Milwaukee mosque attacked by gunman in tactical gear",
+          "url": "https://wisconsinexaminer.com/2026/12/11/two-dead-after-milwaukee-mosque-attacked-by-gunman-in-tactical-gear/",
+          "type": "local",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "usa-2026-12-11-congress-averts-shutdown",
+      "title": "Congress Passes Stopgap Funding Bill Hours Before Deadline, Averting Government Shutdown",
+      "summary": "The Senate voted 82-14 on 11 December, hours before a midnight deadline, to pass a stopgap bill funding most federal agencies at current levels until 19 March, after the House approved it by 344 votes to 74. President Donald Trump signed it on 12 December. The bill gives full-year funding to veterans' affairs, military construction and the legislative branch, but leaves out restrictions on offensive military operations against Iran that Democrats had sought. Days earlier, CBS News reported that Defense Secretary Pete Hegseth had prepared an order to halt US military support for Ukraine and withdraw some forces from Europe if the government shut down.",
+      "location": {
+        "city": "Washington",
+        "region": "District of Columbia",
+        "country": "United States"
+      },
+      "geo": null,
+      "category": "politics",
+      "subcategory": "budget",
+      "occurredOn": "2026-12-11",
+      "occurredUntil": "2026-12-12",
+      "firstReportedAt": "2026-12-11",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Roll Call",
+          "title": "Funding extension clears Senate, avoiding risk of shutdown",
+          "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Al Jazeera",
+          "title": "Trump signs spending bill, averting last-minute government shutdown",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+          "type": "national",
+          "publishedAt": "2026-12-12"
+        },
+        {
+          "publisher": "NPR via WLRN",
+          "title": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+          "url": "https://www.wlrn.org/national-politics/2026-12-11/senate-passes-stopgap-bill-to-extend-government-funding-averting-a-shutdown",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Hegseth set to halt U.S. military support for Ukraine, pull some troops from Europe if government shuts down",
+          "url": "https://cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "usa-2026-12-10-rushdie-attacker-federal-sentence",
+      "title": "Salman Rushdie's Attacker Sentenced To 30 Years On Federal Terrorism Charges",
+      "summary": "Hadi Matar, 29, of Fairview, New Jersey, was sentenced in federal court on 10 December to 30 years in prison, the Justice Department said, after a jury convicted him of attempting to provide material support to Hizballah, engaging in an act of terrorism transcending national boundaries and providing material support to terrorists. The charges stem from his 12 August 2022 stabbing of the author Salman Rushdie on stage at the Chautauqua Institution in New York. Prosecutors said he attacked Rushdie to impress and support Hizballah. The Associated Press reported that the sentence adds 10 years to the 25-year state sentence he is already serving.",
+      "location": {
+        "city": "Chautauqua",
+        "region": "New York",
+        "country": "United States"
+      },
+      "geo": {
+        "latitude": 42.21,
+        "longitude": -79.467,
+        "precision": "city"
+      },
+      "category": "terrorism",
+      "subcategory": "attack",
+      "occurredOn": "2026-12-10",
+      "firstReportedAt": "2026-12-10",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 2,
+        "motive": {
+          "status": "attributed",
+          "attributedTo": "US Justice Department, which said he attacked Rushdie \"to both impress and support Hizballah\""
+        },
+        "ideology": {
+          "label": "islamist",
+          "status": "attributed",
+          "attributedTo": "US Justice Department (convicted of attempting to provide material support to Hizballah)"
+        },
+        "terrorism": {
+          "status": "charged-as",
+          "authority": "US Justice Department National Security Division; US Attorney's Office for the Western District of New York"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "U.S. Department of Justice",
+          "title": "New Jersey Man Convicted of Terrorism Offenses Related to His Attempted Murder of Salman Rushdie Sentenced to 30 Years in Prison",
+          "url": "https://www.justice.gov/opa/pr/new-jersey-man-convicted-terrorism-offenses-related-his-attempted-murder-salman-rushdie",
+          "type": "official",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Salman Rushdie attacker Hadi Matar sentenced to federal prison",
+          "url": "https://cbsnews.com/news/salman-rushdie-attacker-hadi-matar-federal-prison-sentence",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "Associated Press via The Irish News",
+          "title": "Salman Rushdie's attacker gets 10 more years for onstage stabbing",
+          "url": "https://www.irishnews.com/news/world/salman-rushdies-attacker-gets-10-more-years-for-onstage-stabbing-CVEEMFUCOBJR5CJLUKH2LEZT3M",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "usa-2026-12-10-fbi-shinyhunters-breach-100000",
+      "title": "FBI Told Congress September Hack Exposed Personal Data Of At Least 100,000 People",
+      "summary": "Representative Jamie Raskin, the senior Democrat on the House Judiciary Committee, said on 10 December that the FBI had informed Congress that personal information of at least 100,000 people was compromised in a September cyberattack claimed by the ShinyHunters extortion group, including data on officials across all three branches of government. Raskin accused the bureau of extreme negligence and said tens of thousands of affected people had not yet been notified; the FBI said it had not hidden anything. The breach is separate from the apparent intrusion into the National Crime Information Center that the FBI has been investigating since November.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "United States"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "data-breach",
+      "occurredOn": "2026-12-10",
+      "firstReportedAt": "2026-12-10",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "The New York Times",
+          "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+          "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "BleepingComputer",
+          "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+          "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "FOX 5 DC",
+          "title": "ShinyHunters hacking group stole info from over 100,000 people in FBI breach",
+          "url": "https://www.fox5dc.com/news/shinyhunters-hacking-stole-info-fbi-breach",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "usa-2026-12-09-fed-raises-rates",
+      "title": "Federal Reserve Raises Interest Rates For Second Time This Year Despite White House Pressure",
+      "summary": "The Federal Reserve raised its benchmark interest rate by a quarter of a percentage point to a range of 4 to 4.25 percent on 9 December, its second increase this year, in a unanimous vote. Fed Chair Kevin Warsh said inflation remained too high, and policymakers' projections pointed to further increases in 2027. The decision came despite repeated calls from President Donald Trump for lower rates; Trump said afterwards that he was disappointed.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "United States"
+      },
+      "geo": null,
+      "category": "economy",
+      "subcategory": "interest-rates",
+      "occurredOn": "2026-12-09",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "CBS News",
+          "title": "Fed raises interest rates by a quarter point to cool inflation",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "NPR via OPB",
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "url": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "PBS News",
+          "title": "Why the Fed raised interest rates despite White House pressure",
+          "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "PBS News",
+          "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid",
+          "url": "https://www.pbs.org/newshour/politics/watch-trump-weighs-in-on-fed-rate-hike-epstein-files-bill-aocs-senate-bid",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "usa-2026-12-06-siloam-springs-tornado",
+      "title": "Tornado Injures More Than 30 And Damages Hundreds Of Buildings In Siloam Springs, Arkansas",
+      "summary": "A tornado struck Siloam Springs in north-west Arkansas shortly after midnight on 6 December, destroying or damaging more than 200 buildings, according to the Associated Press. More than 30 people were injured and dozens were displaced; no deaths were reported. The National Weather Service gave the tornado a preliminary EF3 rating. The same storm system produced tornadoes in Alabama, Louisiana, Texas and Mississippi and left more than 25,000 homes and businesses across four states without power.",
+      "location": {
+        "city": "Siloam Springs",
+        "region": "Arkansas",
+        "country": "United States"
+      },
+      "geo": {
+        "latitude": 36.188,
+        "longitude": -94.54,
+        "precision": "city"
+      },
+      "category": "disaster",
+      "subcategory": "tornado",
+      "occurredOn": "2026-12-06",
+      "firstReportedAt": "2026-12-06",
+      "significance": "major-regional",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "PBS News (Associated Press)",
+          "title": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
+          "url": "https://www.pbs.org/newshour/nation/tornado-injures-at-least-25-in-arkansas-as-dangerous-storm-system-pushes-across-south",
+          "type": "national",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "publisher": "The New York Times",
+          "title": "It Was a Quiet Night in an Arkansas Town. Then Came the Tornado.",
+          "url": "https://www.nytimes.com/2026/12/07/us/siloam-springs-tornado-arkansas.html",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Multiple tornadoes as storm system pushes across South",
+          "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
+          "type": "national",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "publisher": "KATV",
+          "title": "EF3 tornado tore through Siloam Springs early Sunday, injuring 36 and damaging homes",
+          "url": "https://katv.com/news/ef3-tornado-tore-through-siloam-springs-early-sunday-injuring-36-and-damaging-homes",
+          "type": "local",
+          "publishedAt": "2026-12-07"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "usa-2026-12-04-state-unemployment-cyberattacks",
+      "title": "Cyberattacks Hit Unemployment Systems In At Least 17 US States, Forcing Portals Offline",
+      "summary": "Cyberattacks that began on 4 December hit unemployment insurance systems in at least 17 states, and at least seven states took their online portals offline, the Associated Press reported on 9 December, citing a government official who said artificial intelligence tools were used. Officials reported spikes in claims linked to deceased people and unusual changes to claimants' email and bank details. The Labor Department confirmed an open criminal investigation, and on 11 December Maryland Governor Wes Moore declared a state of emergency over the attack on the state's system. No one has been publicly identified as responsible.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "United States"
+      },
+      "geo": null,
+      "category": "infrastructure-cyber",
+      "subcategory": "cyberattack",
+      "occurredOn": "2026-12-04",
+      "occurredUntil": "2026-12-11",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "ABC News (Associated Press)",
+          "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline, AP source says",
+          "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "CBS News",
+          "title": "Suspected AI cyberattacks hit state unemployment websites",
+          "url": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "Associated Press via KTAR",
+          "title": "US Labor Department says it's investigating AI attacks that hit state unemployment systems",
+          "url": "https://ktar.com/national-news/us-labor-department-says-its-investigating-ai-attacks-that-hit-state-unemployment-systems",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "Nextgov",
+          "title": "State unemployment websites hit by AI-driven cyberattacks",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/state-unemployment-websites-hit-ai-driven-cyberattacks/417703/",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "FOX 5 DC",
+          "title": "Maryland declares state of emergency over cyberattacks targeting unemployment portals",
+          "url": "https://www.fox5dc.com/news/maryland-declares-state-of-emergency-over-cyberattacks-unemployment-portal",
+          "type": "local",
+          "publishedAt": "2026-12-11"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
     {
       "id": "usa-2026-11-20-gupta-sentenced-assassination-plot",
       "title": "Indian National Sentenced To Over 19 Years For Plot To Kill US Citizen In New York",
@@ -158,162 +567,6 @@
       "updatedAt": "2026-11-23T15:47:00Z"
     },
     {
-      "id": "usa-2026-11-13-peoria-ethanol-plant-bomb",
-      "title": "Bomb Found At Ethanol Plant In Peoria Forces Evacuations",
-      "summary": "A bomb was discovered on the afternoon of 13 November at the BioUrja Renewables ethanol plant along the Illinois River in Peoria, Illinois. Residents within a one-mile radius were advised to evacuate. Officials said the device had been rendered safe but described it as a credible threat, and the FBI is investigating. Officials have not said who placed the device or why.",
-      "location": {
-        "city": "Peoria",
-        "region": "Illinois",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 40.694,
-        "longitude": -89.589,
-        "precision": "city"
-      },
-      "category": "security-operation",
-      "subcategory": "emergency-measures",
-      "occurredOn": "2026-11-13",
-      "firstReportedAt": "2026-11-13",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "title": "Bomb found near ethanol plant in central Illinois forces evacuations",
-          "url": "https://www.npr.org/2026/11/14/g-s1-153781/bomb-ethanol-plant-peoria-illinois-evacuations",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        },
-        {
-          "publisher": "The New York Times",
-          "title": "Bomb Found at Ethanol Plant in Peoria, Ill., Mayor Says",
-          "url": "https://www.nytimes.com/2026/11/14/us/bomb-ethanol-plant-peoria-illinois.html",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "usa-2026-11-13-new-orleans-tanker-strikes-cruise-ship",
-      "title": "Tanker Crashes Into Docked Cruise Ship In New Orleans, Injuring More Than 30",
-      "summary": "The tanker Atlantic Asphalt struck the river cruise ship American Heritage while it was docked at the Port of New Orleans on the Mississippi River on 13 November, sending passengers, crew and two police officers into the river. More than 30 people were injured and no one was killed; Louisiana Governor Jeff Landry said all of the nearly 200 people aboard the riverboat were rescued. National Transportation Safety Board officials said a preliminary finding indicates the tanker's steering failed. The port has sued the tanker's owners for at least $1 million in damage.",
-      "location": {
-        "city": "New Orleans",
-        "region": "Louisiana",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 29.951,
-        "longitude": -90.071,
-        "precision": "city"
-      },
-      "category": "disaster",
-      "subcategory": "industrial-accident",
-      "occurredOn": "2026-11-13",
-      "firstReportedAt": "2026-11-13",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "title": "Over 30 injured, no fatalities after tanker strikes cruise ship in New Orleans",
-          "url": "https://www.npr.org/2026/11/14/nx-s1-6040430/over-30-injured-no-fatalities-after-tanker-strikes-cruise-ship-in-new-orleans",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        },
-        {
-          "publisher": "The New York Times",
-          "title": "All Accounted for After Tanker Crashes Into Docked New Orleans Riverboat",
-          "url": "https://www.nytimes.com/2026/11/13/us/new-orleans-cruise-ship-crash.html",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "Associated Press via ABC News",
-          "title": "Officials say a tanker's steering failed before it crashed into a cruise ship in New Orleans",
-          "url": "https://abcnews.com/US/wireStory/officials-tankers-steering-failed-crashed-cruise-ship-new-138164651",
-          "type": "national",
-          "publishedAt": "2026-11-15"
-        },
-        {
-          "publisher": "NPR",
-          "title": "New Orleans port sues owners of tanker involved in Mississippi crash",
-          "url": "https://www.npr.org/2026/11/15/nx-s1-6041677/new-orleans-port-sues-miracle-mississippi-cruise-ship",
-          "type": "national",
-          "publishedAt": "2026-11-15"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "usa-2026-11-13-kreiss-tomkins-wins-alaska-governor",
-      "title": "Democrat Jonathan Kreiss-Tomkins Wins Alaska Governor's Race",
-      "summary": "Democrat Jonathan Kreiss-Tomkins, a former state legislator, won the race for governor of Alaska, replacing a Republican administration. At 37, he will be the youngest governor in the state's history. He campaigned on bipartisanship.",
-      "location": {
-        "city": null,
-        "region": "Alaska",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 64.0,
-        "longitude": -150.0,
-        "precision": "region"
-      },
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-13",
-      "firstReportedAt": "2026-11-13",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "title": "Democrat Jonathan Kreiss-Tomkins wins race for Alaska governor, replaces a Republican",
-          "url": "https://www.npr.org/2026/11/14/g-s1-151719/midterms-alaska-governor-kreiss-tomkins",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        },
-        {
-          "publisher": "The New York Times",
-          "title": "A Democrat Wins the Alaska Governor's Race for the First Time Since 1998",
-          "url": "https://www.nytimes.com/2026/11/14/us/elections/alaska-governor-winner-kreiss-tomkins-jkt.html",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        },
-        {
-          "publisher": "The New York Times",
-          "title": "Alaska Senate Race Between Dan Sullivan and Mary Peltola Still Counting Votes",
-          "url": "https://www.nytimes.com/2026/11/14/us/alaska-senate-race-ranked-choice-tabulation.html",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
       "id": "usa-2026-11-13-faa-nationwide-ground-stop",
       "title": "FAA Halts All US Flight Departures In Rare Nationwide Ground Stop",
       "summary": "The Federal Aviation Administration stopped flights at US airports nationwide on the afternoon of 13 November after a failure in the telecommunications network that links the air traffic control system. The stop lasted several hours and was the first nationwide grounding since January 2023. Homeland Security Secretary Markwayne Mullin attributed it to a telecommunications outage and said there was no indication of a nefarious act. Cancellations ran into the weekend, and Transportation Secretary Sean Duffy said the system must move off its old telecom network; the administration has asked Congress for $50 billion for air traffic control.",
@@ -391,388 +644,6 @@
       "updatedAt": "2026-11-21T19:54:00Z"
     },
     {
-      "id": "usa-2026-11-12-tacony-palmyra-bridge-ship-strike",
-      "title": "Cargo Ship Strikes Delaware River Bridge Between Philadelphia And New Jersey",
-      "summary": "The Singapore-flagged cargo ship Strategic Alliance struck the Tacony-Palmyra Bridge over the Delaware River at about 1:15 p.m. on 12 November while the bridge was raised for river traffic, the US Coast Guard said. The damage left the drawbridge unable to close for several hours, causing major traffic backups on the Philadelphia side. No injuries were reported. The bridge reopened that evening with one lane closed, and the cause is under investigation.",
-      "location": {
-        "city": "Philadelphia",
-        "region": "Pennsylvania",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 40.012,
-        "longitude": -75.043,
-        "precision": "locality"
-      },
-      "category": "infrastructure-cyber",
-      "subcategory": "transport",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Washington Times (AP)",
-          "title": "Cargo ship strikes bridge between New Jersey and Philadelphia, causing traffic backup",
-          "url": "https://www.washingtontimes.com/news/2026/nov/12/cargo-ship-strikes-bridge-new-jersey-philadelphia-causing-traffic/",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "Marine Insight",
-          "title": "Cargo Ship Strikes US Bridge Leaving It Unable To Close And Disrupting Philadelphia Traffic",
-          "url": "https://www.marineinsight.com/cargo-ship-strikes-us-bridge/",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "Splash247",
-          "title": "Singapore-flagged cargo ship strikes US bridge",
-          "url": "https://splash247.com/singapore-flagged-cargo-ship-strikes-us-bridge/",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "usa-2026-11-12-holscher-wins-kansas-governor",
-      "title": "Democrat Cindy Holscher Wins Kansas Governor's Race",
-      "summary": "Democratic state senator Cindy Holscher won the Kansas governor's race, defeating Republican Ty Masterson, the president of the state Senate, according to an Associated Press race call on 12 November. Masterson, who had President Donald Trump's endorsement, conceded and said he had called Holscher to congratulate her. The result keeps the governor's office in Democratic hands when the term-limited Laura Kelly leaves office, in a state that usually votes Republican.",
-      "location": {
-        "city": null,
-        "region": "Kansas",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 38.5,
-        "longitude": -98.4,
-        "precision": "region"
-      },
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-12",
-      "firstReportedAt": "2026-11-12",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "title": "Cindy Holscher wins in Kansas, holding governor's office for Democrats",
-          "url": "https://www.npr.org/2026/11/12/g-s1-151187/holscher-kansas-masterson-governor-midterms",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "publisher": "Axios Kansas City",
-          "title": "Democrat Cindy Holscher wins Kansas governor's race",
-          "url": "https://www.axios.com/local/kansas-city/2026/11/13/democrat-cindy-holscher-wins-kansas-governor-race",
-          "type": "national",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "publisher": "Fox News",
-          "title": "Democrat Cindy Holscher wins Kansas governor's race, extending party's hold on governor's mansion",
-          "url": "https://www.foxnews.com/politics/democrat-cindy-holscher-wins-kansas-governors-race-extending-partys-hold-governors-mansion",
-          "type": "national",
-          "publishedAt": "2026-11-12"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "usa-2026-11-11-colom-wins-mississippi-senate",
-      "title": "Democrat Scott Colom Wins Mississippi Senate Race",
-      "summary": "Democrat Scott Colom won Mississippi's US Senate race, defeating Republican Senator Cindy Hyde-Smith after a prolonged count following the 3 November election. Hyde-Smith conceded in a video on 11 November, shortly after the Associated Press called the race: \"I respect the decision of Mississippi voters,\" she said. Mississippi had not elected a Democrat to the Senate in more than 40 years, and Colom will be its first Black senator since Reconstruction.",
-      "location": {
-        "city": null,
-        "region": "Mississippi",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 32.7,
-        "longitude": -89.7,
-        "precision": "region"
-      },
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-11",
-      "firstReportedAt": "2026-11-11",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "title": "Democrat Scott Colom wins Mississippi Senate race",
-          "url": "https://www.npr.org/2026/11/11/g-s1-151688/mississippi-senate-race-scott-colom",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "PBS News",
-          "title": "Scott Colom wins Senate election in Mississippi",
-          "url": "https://www.pbs.org/newshour/politics/scott-colom-wins-senate-election-in-mississippi",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "Mississippi Free Press",
-          "title": "Cindy Hyde-Smith Concedes U.S. Senate Election to Scott Colom",
-          "url": "https://www.mississippifreepress.org/cindy-hyde-smith-concedes-u-s-senate-election-to-scott-colom/",
-          "type": "local",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "WAPT",
-          "title": "Hyde-Smith concedes Mississippi Senate race to Scott Colom",
-          "url": "https://www.wapt.com/article/mississippi-senate-race-hyde-smith-concedes/74405237",
-          "type": "local",
-          "publishedAt": "2026-11-11"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "usa-2026-11-10-october-inflation-report",
-      "title": "US Consumer Prices Rise More Than Expected In October",
-      "summary": "US consumer prices rose a seasonally adjusted 0.4 percent in October, more than expected, the Bureau of Labor Statistics reported on 10 November. Core prices, which exclude food and energy, rose 0.3 percent, also more than expected. The bureau did not estimate a yearly inflation rate because last year's government shutdown prevented it from collecting data.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United States"
-      },
-      "geo": null,
-      "category": "economy",
-      "subcategory": "inflation",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "CNBC",
-          "title": "CPI inflation report: October 2026",
-          "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "U.S. Bureau of Labor Statistics",
-          "title": "Consumer Price Index News Release - 2026 M10 Results",
-          "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "usa-2026-11-10-iran-backed-operatives-indicted",
-      "title": "US Charges Three Alleged Iran-Backed Operatives Over Attacks In Europe And US",
-      "summary": "Federal prosecutors in New York unsealed an eight-count superseding indictment on 10 November charging three men with terrorism-related offences over nearly 20 attacks and attempted attacks in Europe and the United States, which the Justice Department says were carried out in support of Iran's Islamic Revolutionary Guard Corps and the Iraqi militia Kata'ib Hizballah. The charges include a September 2026 plot at RAF Fairford in England, where US forces were stationed, and an attempt to bomb a synagogue in New York. One of the men, Mohammad Baqer Saad Dawood al-Saadi, has been in US custody since May; the others are Mohsen Mohajeri and Mohammad Ali al-Hassani.",
-      "location": {
-        "city": "New York",
-        "region": "New York",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 40.713,
-        "longitude": -74.006,
-        "precision": "city"
-      },
-      "category": "terrorism",
-      "subcategory": "arrests",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "motive": {
-          "status": "attributed",
-          "attributedTo": "US Justice Department, which alleges the men acted in support of Iran's IRGC and Kata'ib Hizballah"
-        },
-        "ideology": {
-          "label": "other",
-          "status": "attributed",
-          "attributedTo": "US Justice Department (alleged Iranian state and Kata'ib Hizballah direction)"
-        },
-        "terrorism": {
-          "status": "charged-as",
-          "authority": "US Justice Department; US Attorney's Office for the Southern District of New York"
-        },
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "title": "US charges 3 men over alleged Iranian-backed plot at UK Fairford airbase",
-          "url": "https://www.aljazeera.com/news/2026/11/11/us-charges-3-iranian-backed-men-over-alleged-plot-at-uk-fairford-air-base",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "NPR",
-          "title": "An Iran-backed trio is accused of plotting attacks on a U.K. base hosting U.S. jets",
-          "url": "https://www.npr.org/2026/11/10/nx-s1-6036786/uk-iran-airbase-russia-spy",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "France 24",
-          "title": "US charges three 'Iranian operatives' over RAF Fairford terror plot",
-          "url": "https://www.france24.com/en/americas/20261110-us-iranian-operatives-raf-fairford-terror-plot",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "U.S. Department of Justice",
-          "title": "Three Iranian-Backed Operatives Indicted for Their Roles in Nearly 20 Terrorist Attacks and Attempted Attacks Across Europe and the United States",
-          "url": "https://www.justice.gov/opa/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "usa-2026-11-10-idaho-isis-church-plot-sentence",
-      "title": "Idaho Man Sentenced To 18 Years Over ISIS-Inspired Church Attack Plot",
-      "summary": "Alexander Scott Mercurio, 21, of Coeur d'Alene, Idaho, was sentenced in federal court on 10 November to 18 years in prison for attempting to provide material support to the Islamic State group, the Justice Department said. Prosecutors said he had planned to take his father's firearms for a mass-casualty attack on Idaho churches \"in the name of ISIS\", and also planned to use explosives, knives and a machete. The FBI arrested him on 6 April 2024, one day before the planned attack.",
-      "location": {
-        "city": "Coeur d'Alene",
-        "region": "Idaho",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 47.678,
-        "longitude": -116.78,
-        "precision": "city"
-      },
-      "category": "terrorism",
-      "subcategory": "foiled-plot",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "motive": {
-          "status": "attributed",
-          "attributedTo": "US Justice Department, which said he planned the attack in the name of ISIS"
-        },
-        "ideology": {
-          "label": "islamist",
-          "status": "attributed",
-          "attributedTo": "US Justice Department (pledged allegiance to ISIS)"
-        },
-        "terrorism": {
-          "status": "charged-as",
-          "authority": "US Justice Department National Security Division; US Attorney's Office for the District of Idaho"
-        },
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Associated Press via WSLS",
-          "title": "An Idaho man gets 18 years in prison for an Islamic State support plot",
-          "url": "https://www.wsls.com/news/national/2026/11/11/an-idaho-man-gets-18-years-in-prison-for-an-islamic-state-support-plot/",
-          "type": "national",
-          "publishedAt": "2026-11-11"
-        },
-        {
-          "publisher": "U.S. Department of Justice",
-          "title": "Idaho Man Sentenced to 18 Years in Prison for Attempting to Provide Material Support to ISIS in Plot to Attack Churches",
-          "url": "https://www.justice.gov/opa/pr/idaho-man-sentenced-18-years-prison-attempting-provide-material-support-isis-plot-attack",
-          "type": "official",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "usa-2026-11-10-house-blocks-hegseth-impeachment",
-      "title": "House Shelves Effort To Impeach Defense Secretary Hegseth",
-      "summary": "The House of Representatives voted 211 to 204 on 10 November to refer articles of impeachment against Defense Secretary Pete Hegseth to the Judiciary Committee, effectively ending the effort. Republican Representative Thomas Massie, who filed the resolution with eight articles of impeachment largely over the war with Iran, was the only Republican to vote with Democrats against the referral.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United States"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "impeachment",
-      "occurredOn": "2026-11-10",
-      "firstReportedAt": "2026-11-10",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "NPR",
-          "title": "House votes to effectively end the impeachment effort against Pete Hegseth",
-          "url": "https://www.npr.org/2026/11/10/nx-s1-6036813/house-votes-to-effectively-end-the-impeachment-effort-against-pete-hegseth",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "CBS News",
-          "title": "House blocks Massie's effort to impeach Hegseth, voting to kill resolution",
-          "url": "https://www.cbsnews.com/news/massie-hegseth-impeachment/",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "Stars and Stripes",
-          "title": "Republican-led House blocks effort to impeach Hegseth",
-          "url": "https://www.stripes.com/theaters/us/2026-11-10/house-vote-hegseth-impeachment-massie-23427346.html",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
       "id": "usa-2026-11-08-nvidia-board-investigates-huang",
       "title": "Nvidia Chief Executive Jensen Huang Resigns After Foreign Intelligence Inquiry",
       "summary": "Jensen Huang resigned as Nvidia's chief executive on 12 November, four days after the board opened an independent investigation into reports that he had been the target of a foreign intelligence effort. Nvidia named chief financial officer Colette Kress interim chief executive and Harvey Jones chair. Reports linked the inquiry to Huang's relationship with a Singapore-based executive whom a memo circulated among US policymakers described as recruited by China's Ministry of State Security; China denied targeting him. On 16 November President Trump said he backed a campaign to reinstate Huang.",
@@ -848,272 +719,6 @@
       "occurredUntil": "2026-11-16",
       "publishedAt": "2026-11-21T19:54:00Z",
       "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "usa-2026-11-06-record-measles-cases",
-      "title": "US Measles Cases Reach Highest Level Since 1991",
-      "summary": "The Centers for Disease Control and Prevention reported 5,182 confirmed measles cases in the United States so far in 2026, the highest annual total since 1991 and more than double the 2,289 cases recorded in 2025. Four people have died of measles this year.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United States"
-      },
-      "geo": null,
-      "category": "other",
-      "occurredOn": "2026-11-06",
-      "firstReportedAt": "2026-11-06",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Euronews",
-          "title": "US measles cases exceed 5,000 in 2026, reaching their highest level in 35 years",
-          "url": "https://www.euronews.com/2026/11/06/us-measles-cases-exceed-5000-in-2026-reaching-their-highest-level-in-35-years",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "title": "CDC reports more than 5,000 measles cases, highest number in 35 years",
-          "url": "https://www.aljazeera.com/news/2026/11/7/cdc-reports-more-than-5000-measles-cases-highest-number-in-35-years",
-          "type": "national",
-          "publishedAt": "2026-11-07"
-        }
-      ],
-      "status": "active",
-      "subcategory": "public-health"
-    },
-    {
-      "id": "usa-2026-11-05-tennessee-georgia-flood",
-      "title": "Catastrophic Flood Hits Tennessee-Georgia State Line",
-      "summary": "Storms caused catastrophic flooding along the Tennessee–Georgia state line on 5 November, described as a 1-in-1,000-year flood event. Swift-water teams rescued dozens of people in the twin towns of McCaysville, Georgia, and Copperhill, Tennessee, and a 56-year-old woman died in floodwaters in Murray County, Georgia. Governor Brian Kemp declared a state of emergency for four counties.",
-      "location": {
-        "city": "McCaysville",
-        "region": "Georgia",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 34.982,
-        "longitude": -84.371,
-        "precision": "city"
-      },
-      "category": "disaster",
-      "occurredOn": "2026-11-05",
-      "firstReportedAt": "2026-11-05",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Associated Press via NY1",
-          "title": "Storms that caused 1-in-1,000-year flood event in Tennessee and Georgia move up Atlantic coast",
-          "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/06/storms-that-caused-1-in-1000-year-flood-event-in-tennessee-and-georgia-move-up-atlantic-coast",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        },
-        {
-          "publisher": "NewsChannel 9",
-          "title": "GEMA confirms 1 death after catastrophic flooding in Polk, Fannin and Murray County",
-          "url": "https://newschannel9.com/news/local/georgia-emergency-officials-confirm-one-death-after-catastrophic-flooding-in-murray-county",
-          "type": "local",
-          "publishedAt": "2026-11-06"
-        }
-      ],
-      "status": "active",
-      "subcategory": "flood"
-    },
-    {
-      "id": "usa-2026-11-03-illinois-county-separation-referendums",
-      "title": "Twelve Illinois Counties Back Non-Binding Separation Referendums",
-      "summary": "Voters in 12 more Illinois counties approved non-binding referendums on 3 November supporting separation from the state, citing the political influence of Chicago and Cook County, FOX 32 Chicago reported. Voters in 45 counties have now approved such measures since 2020. The votes are advisory; creating a new state would require approval from the Illinois General Assembly and Congress.",
-      "location": {
-        "city": null,
-        "region": "Illinois",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 39.5,
-        "longitude": -89.5,
-        "precision": "region"
-      },
-      "category": "politics",
-      "occurredOn": "2026-11-03",
-      "firstReportedAt": "2026-11-04",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "FOX 32 Chicago",
-          "title": "Illinois secession movement grows as 12 more counties back split",
-          "url": "https://www.fox32chicago.com/news/illinois-secession-movement-grows-12-more-counties-back-split",
-          "type": "local",
-          "publishedAt": "2026-11-04"
-        },
-        {
-          "publisher": "NBC Chicago",
-          "title": "More Illinois counties vote to explore new state, separating from Cook County",
-          "url": "https://www.nbcchicago.com/elections/more-illinois-counties-vote-to-explore-new-state-separating-from-cook-county/4012422/",
-          "type": "local",
-          "publishedAt": "2026-11-04"
-        }
-      ],
-      "status": "active",
-      "subcategory": "referendum"
-    },
-    {
-      "id": "usa-2026-11-03-democrats-win-control-of-congress",
-      "title": "Democrats Win Control Of Both Houses Of Congress",
-      "summary": "Democrats won majorities in both the House of Representatives and the Senate in the 3 November midterm elections, Ballotpedia reported. Al Jazeera reported that the party had won control of the Senate. Some individual races were still uncalled while ballots were counted.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "United States"
-      },
-      "geo": null,
-      "category": "politics",
-      "occurredOn": "2026-11-03",
-      "firstReportedAt": "2026-11-04",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Ballotpedia",
-          "title": "Democrats win U.S. House and Senate majorities",
-          "url": "https://news.ballotpedia.org/2026/11/04/democrats-win-u-s-house-and-senate-majorities/",
-          "type": "national",
-          "publishedAt": "2026-11-04"
-        },
-        {
-          "publisher": "Al Jazeera",
-          "title": "Democratic Party wins US Senate in 2026 midterm elections",
-          "url": "https://aljazeera.com/news/2026/11/4/democratic-party-flips-us-senate-in-2026-midterm-elections",
-          "type": "national",
-          "publishedAt": "2026-11-04"
-        }
-      ],
-      "status": "active",
-      "subcategory": "election"
-    },
-    {
-      "id": "usa-2026-11-01-greenacres-learjet-crash",
-      "title": "Nine Killed As Business Jet Crashes In Florida",
-      "summary": "A Learjet 60 flying from Austin, Texas, to North Eleuthera in the Bahamas crashed near South Military Trail in Palm Beach County, Florida, near Greenacres, on 1 November, killing all nine people on board. The NTSB said the crew had reported light clear ice and moderate turbulence shortly before the crash.",
-      "location": {
-        "city": "Greenacres",
-        "region": "Florida",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 26.627,
-        "longitude": -80.125,
-        "precision": "city"
-      },
-      "category": "disaster",
-      "occurredOn": "2026-11-01",
-      "firstReportedAt": "2026-11-01",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "FLYING Magazine",
-          "title": "9 killed in Learjet crash in Florida",
-          "url": "https://www.flyingmag.com/9-killed-in-learjet-crash-in-florida/",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        },
-        {
-          "publisher": "Sinclair via WJLA",
-          "title": "NTSB: Learjet crew reported ice, turbulence before deadly Florida crash",
-          "url": "https://wjla.com/news/nation-world/national-transportation-safety-board-share-new-details-palm-beach-county-learjet-60-emergency-operation-center-crash-greenacres-south-military-trail-co-pilot-identified-nathalia-filgueiras-florida-news",
-          "type": "national",
-          "publishedAt": "2026-11-02"
-        }
-      ],
-      "status": "active",
-      "subcategory": "aviation-accident"
-    },
-    {
-      "id": "usa-2026-10-24-famu-homecoming-shooting",
-      "title": "Eleven Shot Near Florida A&M Stadium After Homecoming Game",
-      "summary": "Eleven people, including six juveniles, were shot near Bragg Memorial Stadium at Florida A&M University in Tallahassee on the night of 24 October, hours after the school's homecoming football game. Twelve people were injured in all, and police said the shooting followed a physical altercation among people who knew one another. A 15-year-old will be charged as an adult.",
-      "location": {
-        "city": "Tallahassee",
-        "region": "Florida",
-        "country": "United States"
-      },
-      "geo": {
-        "latitude": 30.425,
-        "longitude": -84.287,
-        "precision": "city"
-      },
-      "category": "other",
-      "occurredOn": "2026-10-24",
-      "firstReportedAt": "2026-10-24",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "attributed",
-          "attributedTo": "Tallahassee police, who said it stemmed from an altercation among a small group"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "CNN",
-          "title": "15-year-old will be charged as an adult after 11 people were shot near Florida A&M University stadium",
-          "url": "https://edition.cnn.com/2026/10/25/us/11-shot-florida-tallahassee-shooting-hnk",
-          "type": "national",
-          "publishedAt": "2026-10-25"
-        },
-        {
-          "publisher": "Gray News via FOX5 Las Vegas",
-          "title": "Police in Florida are seeking information and videos after a shooting injured 12 at football game",
-          "url": "https://www.fox5vegas.com/2026/10/25/least-12-injured-including-6-children-shooting-near-florida-am-stadium/",
-          "type": "national",
-          "publishedAt": "2026-10-25"
-        }
-      ],
-      "status": "active",
-      "subcategory": "mass-shooting"
     }
   ]
 }
