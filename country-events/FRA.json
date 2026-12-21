@@ -1,10 +1,296 @@
 {
   "schemaVersion": 1,
   "countryID": "FRA",
-  "revision": 6,
-  "generatedAt": "2026-11-23T15:47:00Z",
+  "revision": 8,
+  "generatedAt": "2026-12-21T14:35:00Z",
   "windowDays": 30,
   "events": [
+    {
+      "id": "fra-2026-12-19-cost-of-living-protests-mass-arrests",
+      "title": "Cost-Of-Living Protests Draw About 73,000 In France Under Heavy Security; 662 Arrested",
+      "summary": "Protests against the cost of living took place in about 70 French cities on 19 December, the last Saturday before Christmas, with the Interior Ministry counting about 73,000 demonstrators nationwide, including 5,500 in Paris. Interior Minister Laurent Nuñez had deployed about 70,000 police and gendarmes and banned demonstrations in many city centres to prevent a repeat of the looting and violence of 17 October. Marches broke up into scattered, unauthorised processions and tensions were reported in several cities, but Le Monde said the day passed without major incident. France 24 reported that the ministry announced 662 arrests.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "France"
+      },
+      "geo": null,
+      "category": "protest",
+      "subcategory": "mass-protest",
+      "occurredOn": "2026-12-19",
+      "firstReportedAt": "2026-12-19",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "motive": {
+          "status": "not-applicable"
+        },
+        "ideology": {
+          "label": "not-applicable",
+          "status": "not-applicable"
+        },
+        "terrorism": {
+          "status": "none"
+        },
+        "reviewedAt": "2026-12-21T14:35:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "France 24",
+          "title": "Mobilisation du 19 décembre : 73 000 manifestants, des tensions dans plusieurs villes de France",
+          "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+          "type": "national",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "publisher": "ICI",
+          "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
+          "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012",
+          "type": "national",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "publisher": "Le Monde",
+          "title": "Mobilisations du 19 décembre : en France, un samedi de manifestations empêchées et éclatées en cortèges spontanés et volatils",
+          "url": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+          "type": "national",
+          "publishedAt": "2026-12-20"
+        },
+        {
+          "publisher": "Paris Match Belgique (AFP)",
+          "title": "Manifestations en France samedi: 70.000 policiers et gendarmes mobilisés",
+          "url": "https://www.parismatch.be/actualites/monde/2026/12/18/manifestations-en-france-samedi-70000-policiers-et-gendarmes-mobilises-O64MQ4RPMRFCFN67O6BRDBRKQU/",
+          "type": "national",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "publisher": "RFI",
+          "title": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
+          "url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
+          "type": "national",
+          "publishedAt": "2026-12-17"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-21T14:35:00Z",
+      "updatedAt": "2026-12-21T14:35:00Z"
+    },
+    {
+      "id": "fra-2026-12-18-2027-budget-adopted",
+      "title": "France Adopts 2027 Budget After Lecornu Government Survives Final No-Confidence Votes",
+      "summary": "France's 2027 state budget and social security budget were definitively adopted on 18 December after the National Assembly rejected the last four left-wing no-confidence motions, which the National Rally declined to support. Prime Minister Sébastien Lecornu's minority government survived 14 censure motions during the budget process and used Article 49.3 seven times to pass the texts without a vote. Reuters said it survived thanks to costly concessions to the National Rally. The government aims to cut the public deficit to 5 percent of GDP in 2027.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "France"
+      },
+      "geo": null,
+      "category": "politics",
+      "subcategory": "budget",
+      "occurredOn": "2026-12-18",
+      "firstReportedAt": "2026-12-18",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 4,
+        "reviewedAt": "2026-12-21T14:35:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "LCP",
+          "title": "Budgets de l'État et de la Sécu : les deux textes définitivement adoptés après le rejet des motions de censure",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+          "type": "national",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "publisher": "The Star (Reuters)",
+          "title": "French government passes budget after surviving all no-confidence votes",
+          "url": "https://www.thestar.com.my/news/world/2026/12/19/french-government-passes-budget-after-surviving-all-no-confidence-votes",
+          "type": "national",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "publisher": "RFI",
+          "title": "France: le budget 2027 définitivement adopté au terme d'un long marathon",
+          "url": "https://www.rfi.fr/fr/france/20261218-france-le-budget-2027-d%C3%A9finitivement-adopt%C3%A9-au-terme-d-un-long-marathon",
+          "type": "national",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "publisher": "Moneyvox",
+          "title": "Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie",
+          "url": "https://www.moneyvox.fr/votre-argent/actualites/111728/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie",
+          "type": "national",
+          "publishedAt": "2026-12-18"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-21T14:35:00Z",
+      "updatedAt": "2026-12-21T14:35:00Z"
+    },
+    {
+      "id": "fra-2026-12-09-lyceen-movement-expulsions",
+      "title": "More Than 1,000 Pupils Expelled As French High-School Protest Movement Continues",
+      "summary": "Education Minister Édouard Geffray told the Senate on 9 December that more than 1,000 pupils had been permanently expelled from their schools since the high-school protest movement began on 21 September, citing violence and damage, up from just over 400 at the end of November. About 3,000 disciplinary proceedings have been opened. Pupils have blockaded schools over teacher shortages, overcrowded classes and study conditions, and the government has announced new measures for school and university students that have not satisfied all student organisations.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "France"
+      },
+      "geo": null,
+      "category": "protest",
+      "subcategory": "blockade",
+      "occurredOn": "2026-12-09",
+      "firstReportedAt": "2026-12-09",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 2,
+        "motive": {
+          "status": "not-applicable"
+        },
+        "ideology": {
+          "label": "not-applicable",
+          "status": "not-applicable"
+        },
+        "terrorism": {
+          "status": "none"
+        },
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "Paris Match Belgique (AFP)",
+          "title": "Mouvement lycéen en France: plus de 1.000 élèves exclus définitivement",
+          "url": "https://www.parismatch.be/actualites/monde/2026/12/09/mouvement-lyceen-en-france-plus-de-1000-eleves-exclus-definitivement-AIKEZGPXVBE4HOO5D6PMGBI7DA/",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "publisher": "Le Courrier de l'Atlas",
+          "title": "Chiffre de la semaine : Plus de 1 000 élèves exclus définitivement",
+          "url": "https://www.lecourrierdelatlas.com/mobilisation-lyceenne-1000-exclusions-definitives/",
+          "type": "national",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "publisher": "La Gazette France",
+          "title": "Mouvement lycéen : plus de 1 000 élèves exclus définitivement",
+          "url": "https://www.lagazettefrance.fr/article/mouvement-lyceen-plus-de-1-000-eleves-exclus-definitivement",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
+    {
+      "id": "fra-2026-12-08-lecornu-49-3-social-security-budget",
+      "title": "Lecornu Survives No-Confidence Votes After Forcing Social Security Budget Through",
+      "summary": "Prime Minister Sébastien Lecornu invoked Article 49.3 of the Constitution on 8 December to push the first part of the 2027 social security budget bill through the National Assembly without a vote, after weeks of deadlock in a parliament without a majority. Left-wing groups filed two no-confidence motions, which were rejected on 11 December with 125 and 172 votes, short of the majority needed, after the National Rally said it would not back them. Lecornu immediately invoked Article 49.3 again on the next part of the bill, prompting new motions.",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "France"
+      },
+      "geo": null,
+      "category": "politics",
+      "subcategory": "budget",
+      "occurredOn": "2026-12-08",
+      "occurredUntil": "2026-12-11",
+      "firstReportedAt": "2026-12-08",
+      "significance": "national",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 3,
+        "reviewedAt": "2026-12-21T14:35:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "LCP",
+          "title": "Budget de la Sécu: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3",
+          "url": "https://lcp.fr/actualites/budget-de-la-secu-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee-sebastien",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "Public Sénat",
+          "title": "Sébastien Lecornu survit aux premières motions de censure déposées sur le budget 2027 de la Sécurité sociale",
+          "url": "https://www.publicsenat.fr/actualites/politique/sebastien-lecornu-survit-aux-premieres-motions-de-censure-deposees-sur-le-budget-2027-de-la-securite-sociale",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "TimesLIVE (Reuters)",
+          "title": "French PM Lecornu survives no-confidence votes over budget as standoff drags on",
+          "url": "https://www.timeslive.co.za/news/world/2026-12-11-french-pm-lecornu-survives-no-confidence-votes-over-budget-as-standoff-drags-on/",
+          "type": "national",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "publisher": "The Star",
+          "title": "France rams social security bill through parliament as Le Pen's party signals backing",
+          "url": "https://www.thestar.com.my/news/world/2026/12/09/france-rams-social-security-bill-through-parliament-as-rn-signals-backing",
+          "type": "national",
+          "publishedAt": "2026-12-09"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-21T14:35:00Z"
+    },
+    {
+      "id": "fra-2026-12-07-clinique-bizet-cyberattack",
+      "title": "Ransomware Attack On Paris Clinic Forces Cancellation Of About 150 Operations",
+      "summary": "The Clinique Bizet in Paris's 16th arrondissement was hit by a ransomware attack overnight from 6 to 7 December that disabled the software used by medical staff and its telephone system. The clinic, part of the Hexagone Santé Paris group, postponed nearly 150 operations and transferred patients who could not wait to other hospitals, while consultations continued. The Paris prosecutor's cybercrime unit opened an investigation, according to Le Parisien; no group had claimed the attack.",
+      "location": {
+        "city": "Paris",
+        "region": "Île-de-France",
+        "country": "France"
+      },
+      "geo": {
+        "latitude": 48.857,
+        "longitude": 2.352,
+        "precision": "city"
+      },
+      "category": "infrastructure-cyber",
+      "subcategory": "cyberattack",
+      "occurredOn": "2026-12-07",
+      "firstReportedAt": "2026-12-07",
+      "significance": "major-regional",
+      "verification": {
+        "eventConfirmed": true,
+        "independentSources": 2,
+        "reviewedAt": "2026-12-14T14:40:00Z"
+      },
+      "primarySource": 0,
+      "sources": [
+        {
+          "publisher": "The Record",
+          "title": "Cyberattack forces Paris clinic to cancel operations",
+          "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "publisher": "LeBigData",
+          "title": "Une cyberattaque paralyse une clinique parisienne : près de 150 opérations annulées",
+          "url": "https://www.lebigdata.fr/une-cyberattaque-paralyse-une-clinique-parisienne-pres-de-150-operations-annulees",
+          "type": "national",
+          "publishedAt": "2026-12-08"
+        }
+      ],
+      "status": "active",
+      "publishedAt": "2026-12-14T14:40:00Z",
+      "updatedAt": "2026-12-14T14:40:00Z"
+    },
     {
       "id": "fra-2026-11-21-sixth-weekend-protests",
       "title": "Sixth Weekend Of Cost-Of-Living Protests Draws Smaller Crowds",
@@ -62,608 +348,6 @@
       "status": "active",
       "publishedAt": "2026-11-23T15:47:00Z",
       "updatedAt": "2026-11-23T15:47:00Z"
-    },
-    {
-      "id": "fra-2026-11-20-villepin-presidential-candidacy",
-      "title": "Dominique de Villepin Declares A 2027 Presidential Bid",
-      "summary": "Former prime minister Dominique de Villepin announced his candidacy for the 2027 presidential election at a press conference in Paris on 20 November. He presented himself as an alternative to Macronism, La France insoumise and the Rassemblement national, and denounced what he called a situation of decay in the country.",
-      "location": {
-        "city": "Paris",
-        "region": "Île-de-France",
-        "country": "France"
-      },
-      "geo": {
-        "latitude": 48.857,
-        "longitude": 2.352,
-        "precision": "city"
-      },
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-20",
-      "firstReportedAt": "2026-11-20",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Le Monde",
-          "title": "Dominique de Villepin annonce sa candidature à l'élection présidentielle de 2027",
-          "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/11/20/dominique-de-villepin-annonce-sa-candidature-a-l-election-presidentielle-de-2027_6813622_6205049.html",
-          "type": "national",
-          "publishedAt": "2026-11-20"
-        },
-        {
-          "publisher": "RFI",
-          "title": "Présidentielle 2027 en France: Dominique de Villepin annonce officiellement sa candidature",
-          "url": "https://www.rfi.fr/fr/france/20261120-pr%C3%A9sidentielle-2027-en-france-dominique-de-villepin-annonce-officiellement-sa-candidature",
-          "type": "national",
-          "publishedAt": "2026-11-20"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "fra-2026-11-17-public-sector-strike",
-      "title": "Public-Sector Unions Hold A Nationwide Strike Day Over Pay",
-      "summary": "All public-sector unions called France's 5.8 million public employees to strike and demonstrate on 17 November for immediate pay rises, during the debate on the 2027 budget. Marches took place in Paris and other cities. Fewer than 3 percent of central-government employees went on strike, according to Le Monde. On 20 November the unions called a further strike day for 1 December, joined by private-sector unions.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "protest",
-      "subcategory": "strike",
-      "occurredOn": "2026-11-17",
-      "firstReportedAt": "2026-11-17",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "RFI",
-          "title": "Nouvelle journée de manifestations et de grève partout en France",
-          "url": "https://www.rfi.fr/fr/france/20261117-nouvelle-journ%C3%A9e-de-mobilisation-et-de-gr%C3%A8ve-partout-en-france",
-          "type": "national",
-          "publishedAt": "2026-11-17"
-        },
-        {
-          "publisher": "Le Monde",
-          "title": "Une intersyndicale de la fonction publique appelle à une nouvelle journée de grève le 1ᵉʳ décembre",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/20/une-intersyndicale-de-la-fonction-publique-appelle-a-une-nouvelle-journee-de-greve-le-1-decembre_6813641_823448.html",
-          "type": "national",
-          "publishedAt": "2026-11-20"
-        },
-        {
-          "publisher": "Ouest-France",
-          "title": "Colère sociale : un nouvel appel à la grève lancé par les syndicats du public et du privé pour le 1er décembre",
-          "url": "https://www.ouest-france.fr/economie/greve/un-nouvel-appel-a-la-greve-dans-la-fonction-publique-le-1er-decembre-les-syndicats-demandent-une-hausse-des-salaires-12e92e7c-e4db-11f1-afa7-9a0bb82a33d1",
-          "type": "national",
-          "publishedAt": "2026-11-20"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "fra-2026-11-14-fifth-weekend-protests",
-      "title": "Cost-Of-Living Protests Enter A Fifth Weekend With Smaller Crowds",
-      "summary": "Demonstrations took place across France on 14 November for the fifth Saturday of the movement against the rising cost of living, which began with secondary-school students. Marches on child protection, opposition to what protesters call a police \"licence to kill\", wages and school resources converged on a single march in Paris. Turnout and tensions were somewhat lower than on previous weekends; RFI reported 219 arrests and 10 police officers slightly injured nationwide by the evening, and 45 arrests in Paris.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "protest",
-      "subcategory": "mass-protest",
-      "occurredOn": "2026-11-14",
-      "firstReportedAt": "2026-11-14",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        },
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "RFI",
-          "title": "Mouvement social en France: un «acte V» marqué par une affluence un peu moindre",
-          "url": "https://www.rfi.fr/fr/france/20261115-mouvement-social-en-france-un-acte-v-marqu%C3%A9-par-une-affluence-un-peu-moindre",
-          "type": "national",
-          "publishedAt": "2026-11-15"
-        },
-        {
-          "publisher": "RFI",
-          "title": "Mobilisation en France: un «acte V» du mouvement social ce samedi avec des revendications variées",
-          "url": "https://www.rfi.fr/fr/france/20261114-mobilisation-en-france-un-acte-v-du-mouvement-social-ce-samedi-avec-des-revendications-vari%C3%A9es",
-          "type": "national",
-          "publishedAt": "2026-11-14"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "fra-2026-11-09-riner-zemmour-presidential-bids",
-      "title": "Teddy Riner And Éric Zemmour Enter 2027 Presidential Race",
-      "summary": "Teddy Riner, a five-time Olympic judo champion, announced on 9 November that he will stand in the 2027 presidential election. On 10 November Éric Zemmour, president of the far-right Reconquête party, formally declared his candidacy on TF1; he had said in September that he would run. They join Marine Le Pen, who launched her campaign in October.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "election",
-      "occurredOn": "2026-11-09",
-      "occurredUntil": "2026-11-10",
-      "firstReportedAt": "2026-11-09",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "franceinfo",
-          "title": "\"La résignation n'est pas une option\" : Teddy Riner annonce sa candidature à l'élection présidentielle 2027",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/la-resignation-n-est-pas-une-option-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-2027_8274359.html",
-          "type": "national",
-          "publishedAt": "2026-11-09"
-        },
-        {
-          "publisher": "RTS",
-          "title": "Présidentielle 2027 : Teddy Riner annonce sa candidature",
-          "url": "https://www.rts.ch/info/monde/2026/article/presidentielle-2027-teddy-riner-annonce-sa-candidature-29410550.html",
-          "type": "national",
-          "publishedAt": "2026-11-09"
-        },
-        {
-          "publisher": "RFI",
-          "title": "France: sans surprise, Éric Zemmour annonce sa candidature à l'élection présidentielle",
-          "url": "https://www.rfi.fr/fr/france/20261110-france-sans-surprise-%C3%A9ric-zemmour-annonce-sa-candidature-%C3%A0-l-%C3%A9lection-pr%C3%A9sidentielle",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "ICI",
-          "title": "Présidentielle 2027 : Éric Zemmour, président du parti Reconquête, officialise sa candidature",
-          "url": "https://www.ici.fr/infos/politique/presidentielle-2027-eric-zemmour-officialise-sa-candidature-pour-conserver-une-france-francaise-2617133",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
-    },
-    {
-      "id": "fra-2026-11-09-france-blames-iran-supermarket-cyberattacks",
-      "title": "France Blames Iran's Revolutionary Guards For Supermarket Cyberattacks",
-      "summary": "French authorities blamed Iran's Revolutionary Guards on 9 November for the 12 October cyberattack that sent refrigerator temperatures soaring at about 700 of France's 10,000 supermarkets, and Paris prosecutor Laure Beccuau said she had opened an investigation into Shahid Kaveh, a cyber unit of the Guards. Foreign Minister Jean-Noël Barrot said Iran's ambassador would be summoned and that France would seek European-level sanctions. Iran's foreign ministry called the accusations \"baseless and one-sided\".",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "infrastructure-cyber",
-      "subcategory": "cyberattack",
-      "occurredOn": "2026-11-09",
-      "occurredUntil": "2026-11-10",
-      "firstReportedAt": "2026-11-09",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "disputed": true,
-        "reviewedAt": "2026-11-12T00:34:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "France 24",
-          "title": "France vows sanctions for supermarket hacks as Iran rejects 'baseless accusations'",
-          "url": "https://www.france24.com/en/france/20261110-france-vows-tough-response-to-freezer-cyberattack-blamed-on-iran",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "RFI",
-          "title": "Cyberattaques attribuées à l'Iran: Téhéran nie, Paris à l'offensive",
-          "url": "https://www.rfi.fr/fr/france/20261110-cyberattaques-attribu%C3%A9es-%C3%A0-l-iran-t%C3%A9h%C3%A9ran-nie-paris-%C3%A0-l-offensive",
-          "type": "national",
-          "publishedAt": "2026-11-10"
-        },
-        {
-          "publisher": "Associated Press via WFTV",
-          "title": "France blames Iran for cyberattacks on store fridges",
-          "url": "https://www.wftv.com/news/world/france-blames-iran/GRMXH4NFIY3OLB4PJI2W6X7IRM/",
-          "type": "national",
-          "publishedAt": "2026-11-09"
-        },
-        {
-          "publisher": "The National Desk via WJLA",
-          "title": "France blames Iran-linked hackers for supermarket fridge attack, vows sanctions",
-          "url": "https://wjla.com/news/nation-world/france-foreign-minister-jean-noel-barrot-groupd-of-seven-blames-iran-linked-hackers-for-supermarket-fridge-attack-vows-sanctions-islamic-revolutionary-guard-corps-shahid-kaveh-ip-addresses",
-          "type": "national",
-          "publishedAt": "2026-11-09"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-12T00:34:00Z",
-      "updatedAt": "2026-11-12T00:34:00Z"
-    },
-    {
-      "id": "fra-2026-11-07-fourth-weekend-protests",
-      "title": "Police Block Banned Rally As Protests Enter Fourth Weekend",
-      "summary": "About 146,000 people protested across France on 7 November, including 46,000 in Paris, according to the Interior Ministry, while unions put the figure at 250,000. Police blocked a banned Yellow Vest rally in Paris, and about 70,000 security personnel were deployed nationwide. It was the fourth consecutive weekend of cost-of-living protests.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "protest",
-      "occurredOn": "2026-11-07",
-      "firstReportedAt": "2026-11-07",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Al Jazeera",
-          "title": "More than 140,000 rally as new protests against rising costs sweep France",
-          "url": "https://www.aljazeera.com/news/2026/11/7/more-than-140000-rally-as-new-protests-against-rising-costs-sweep-france",
-          "type": "national",
-          "publishedAt": "2026-11-07"
-        },
-        {
-          "publisher": "CNBC",
-          "title": "In pictures: France protests draw 146,000 as clashes erupt for fourth straight weekend",
-          "url": "https://www.cnbc.com/2026/11/08/france-protests-clashes-arrests.html",
-          "type": "national",
-          "publishedAt": "2026-11-08"
-        },
-        {
-          "publisher": "Ministère de l'Intérieur",
-          "title": "Journée de mobilisation du 7 novembre : fermeté contre les manifestations non-déclarées",
-          "url": "https://www.interieur.gouv.fr/actualites/actualites-du-ministere/journee-de-mobilisation-du-7-novembre-fermete-contre-manifestations-non-declarees",
-          "type": "official",
-          "publishedAt": "2026-11-07"
-        }
-      ],
-      "status": "active",
-      "subcategory": "mass-protest"
-    },
-    {
-      "id": "fra-2026-11-06-lent-bus-crash",
-      "title": "Bus Crash In Ain Kills Two, Including A Child",
-      "summary": "A regional bus carrying schoolchildren and other passengers left the road near Lent, in the Ain department, on 6 November, struck trees and landed in a ditch, killing a 7-year-old girl and an 18-year-old. Sixteen people were injured, three of them seriously. Preliminary tests found no trace of alcohol or drugs in the driver's blood.",
-      "location": {
-        "city": "Lent",
-        "region": "Auvergne-Rhône-Alpes",
-        "country": "France"
-      },
-      "geo": {
-        "latitude": 46.12,
-        "longitude": 5.198,
-        "precision": "city"
-      },
-      "category": "disaster",
-      "occurredOn": "2026-11-06",
-      "firstReportedAt": "2026-11-06",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Associated Press via KSAT",
-          "title": "Bus carrying schoolchildren crashes in eastern France killing 2 and injuring 16",
-          "url": "https://www.ksat.com/news/2026/11/06/bus-carrying-schoolchildren-crashes-in-eastern-france-killing-2-and-injuring-16/",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        },
-        {
-          "publisher": "Sud Radio",
-          "title": "Grave accident de car près de Bourg-en-Bresse : deux morts, 16 blessés",
-          "url": "https://www.sudradio.fr/societe/grave-accident-de-car-pres-de-bourg-en-bresse-deux-morts-16-blesses",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        }
-      ],
-      "status": "active",
-      "subcategory": "road-accident"
-    },
-    {
-      "id": "fra-2026-11-05-nationwide-cost-of-living-marches",
-      "title": "Hundreds Of Thousands Join National Day Of Strikes And Marches",
-      "summary": "A national day of strikes and demonstrations over wages and the cost of living took place across France on 5 November, organised by the main trade unions and joined by students and Yellow Vest protesters. The Interior Ministry estimated about 575,000 participants at roughly 200 demonstrations, including about 65,000 in Paris. At least 448 people were detained, the ministry said, though most marches were peaceful.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "protest",
-      "occurredOn": "2026-11-05",
-      "firstReportedAt": "2026-11-05",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "CNN",
-          "title": "France strikes: largest day of protests in years as economy fuels unrest",
-          "url": "https://www.cnn.com/2026/11/05/world/live-news/france-strikes-protests-action-schools-intl",
-          "type": "national",
-          "publishedAt": "2026-11-05"
-        },
-        {
-          "publisher": "Ministère de l'Intérieur",
-          "title": "Bilan de la mobilisation lycéenne et de la journée nationale d'action du 5 novembre 2026",
-          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-mobilisation-lyceenne-et-de-journee-nationale-daction-du-5-novembre-2026",
-          "type": "official",
-          "publishedAt": "2026-11-05"
-        }
-      ],
-      "status": "active",
-      "subcategory": "mass-protest"
-    },
-    {
-      "id": "fra-2026-11-04-credit-mutuel-arkea-cyberattack",
-      "title": "Cyberattack On Crédit Mutuel Arkéa Diverts More Than €100 Million",
-      "summary": "French bank Crédit Mutuel Arkéa confirmed on 4 November that a cyberattack had allowed fraudulent transactions. Reports put the amount diverted at more than 100 million euros, with one estimate as high as 118 million, and said the funds were converted into cryptocurrency. The bank said its customers would not suffer any financial loss, and an investigation has been opened.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "infrastructure-cyber",
-      "occurredOn": "2026-11-04",
-      "firstReportedAt": "2026-11-04",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "AFP via La DH",
-          "title": "Crédit Mutuel Arkéa : les questions en suspens après la cyberattaque",
-          "url": "https://www.dhnet.be/dernieres-depeches/2026/11/05/credit-mutuel-arkea-les-questions-en-suspens-apres-la-cyberattaque-67MPJWJ2UZBBHIKE46XTENGMGQ/",
-          "type": "national",
-          "publishedAt": "2026-11-05"
-        },
-        {
-          "publisher": "Le Monde Informatique",
-          "title": "Crédit Mutuel Arkéa victime d'un piratage de 118 M€",
-          "url": "https://www.lemondeinformatique.fr/actualites/lire-credit-mutuel-arkea-victime-d-un-piratage-de-118-meteuro-100910.html",
-          "type": "national",
-          "publishedAt": "2026-11-04"
-        },
-        {
-          "publisher": "La Presse",
-          "title": "Cyberattaque contre le Crédit Mutuel Arkéa en France : plus de 100 millions d'euros détournés, une enquête a été ouverte",
-          "url": "https://www.lapresse.tn/2026/11/06/cyberattaque-contre-le-credit-mutuel-arkea-en-france-plus-de-100-millions-deuros-detournes-une-enquete-a-ete-ouverte/",
-          "type": "national",
-          "publishedAt": "2026-11-06"
-        }
-      ],
-      "status": "active",
-      "subcategory": "cyberattack"
-    },
-    {
-      "id": "fra-2026-10-31-third-weekend-protests",
-      "title": "Third Weekend Of Cost-Of-Living Protests Draws Smaller Crowds",
-      "summary": "About 320,000 people took part in a third Saturday of cost-of-living protests across France on 31 October, including 70,000 in Paris, according to the Interior Ministry, a smaller turnout than on the previous two weekends. The ministry reported 565 arrests by the evening, and 779 by the next day.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "protest",
-      "occurredOn": "2026-10-31",
-      "firstReportedAt": "2026-10-31",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T17:05:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Paris Match Belgique",
-          "title": "Manifestations en France : 565 interpellations au niveau national",
-          "url": "https://www.parismatch.be/actualites/monde/2026/11/01/manifestations-en-france-565-interpellations-au-niveau-national-SKZ7WZC245DYJE2CNC4TAFBOVQ/",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Demócrata",
-          "title": "France: 779 arrested in the 'Third Act' of protests",
-          "url": "https://www.democrata.es/en/international/less-than-800-arrests-in-france-after-the-third-act-of-saturday-protests/",
-          "type": "national",
-          "publishedAt": "2026-11-01"
-        },
-        {
-          "publisher": "Ministère de l'Intérieur",
-          "title": "Bilan de la journée de mobilisation du 31 octobre 2026 et de la soirée d'Halloween",
-          "url": "https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-de-journee-de-mobilisation-du-31-octobre-2026-et-de-soiree-dhalloween",
-          "type": "official",
-          "publishedAt": "2026-11-01"
-        }
-      ],
-      "status": "active",
-      "subcategory": "mass-protest"
-    },
-    {
-      "id": "fra-2026-10-25-le-pen-campaign-launch",
-      "title": "Marine Le Pen Launches 2027 Presidential Campaign",
-      "summary": "National Rally leader Marine Le Pen launched her campaign for the 2027 presidential election at a rally in Orléans on 25 October. She is campaigning while appealing a conviction for embezzling European Parliament funds. On the economy she pledged spending restraint and lower business taxes.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "politics",
-      "occurredOn": "2026-10-25",
-      "firstReportedAt": "2026-10-25",
-      "publishedAt": "2026-11-11T17:05:00Z",
-      "updatedAt": "2026-11-11T17:05:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 1,
-        "reviewedAt": "2026-11-11T17:05:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Reuters via The Star",
-          "title": "France's Le Pen launches presidential bid as protests rattle the nation",
-          "url": "https://www.thestar.com.my/news/world/2026/10/26/france039s-le-pen-launches-presidential-bid-as-protests-rattle-the-nation",
-          "type": "national",
-          "publishedAt": "2026-10-26"
-        }
-      ],
-      "status": "active",
-      "subcategory": "election"
-    },
-    {
-      "id": "fra-2026-10-24-second-national-protest-day",
-      "title": "More Than 1,300 Arrested As Second Wave Of Protests Sweeps France",
-      "summary": "About 410,000 people joined a second nationwide day of cost-of-living demonstrations on 24 October, according to the Interior Ministry, while the CGT union put the figure at around 800,000. Police used tear gas to disperse crowds in several places, including Lyon. Interior Minister Laurent Nuñez said the next day that 1,314 people had been arrested.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "civil-unrest",
-      "occurredOn": "2026-10-24",
-      "firstReportedAt": "2026-10-24",
-      "publishedAt": "2026-11-11T03:04:00Z",
-      "updatedAt": "2026-11-11T03:04:00Z",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-11-11T03:04:00Z",
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        }
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "CBS News",
-          "title": "More than 1,000 arrested in France as protesters and police clash in several cities",
-          "url": "https://www.cbsnews.com/news/paris-france-new-protests-riots-museums-shops/",
-          "type": "national",
-          "publishedAt": "2026-10-24"
-        },
-        {
-          "publisher": "France 24",
-          "title": "Interior ministry says 410,000 protesters across France as organisers claim 'nearly 800,000'",
-          "url": "https://www.france24.com/en/france/20261024-live-hundreds-of-protests-expected-in-france-amid-high-tensions-and-heavy-police-presence",
-          "type": "national",
-          "publishedAt": "2026-10-24"
-        }
-      ],
-      "status": "active",
-      "subcategory": "violent-demonstration"
     }
   ]
 }
