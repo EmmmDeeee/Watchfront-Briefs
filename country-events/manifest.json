@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 8,
-  "generatedAt": "2026-12-21T14:35:00Z",
+  "revision": 9,
+  "generatedAt": "2026-12-26T06:30:00Z",
   "windowDays": 30,
   "countries": [
     {
@@ -23,26 +23,26 @@
     {
       "countryID": "DEU",
       "path": "DEU.json",
-      "sha256": "448af59a78c2fd2db4bb17801c671e8c3187935b727d76f780b0e6090054f9f7",
-      "revision": 8,
-      "updatedAt": "2026-12-21T14:35:00Z",
-      "eventCount": 11
+      "sha256": "ffa45f330a74499daf2a55ab94ff2834718115bb7b7a1d3c5faba7b7702a3c48",
+      "revision": 9,
+      "updatedAt": "2026-12-26T06:30:00Z",
+      "eventCount": 9
     },
     {
       "countryID": "FRA",
       "path": "FRA.json",
-      "sha256": "41b858ee78def1cb9c943d8b1e4f1de3a3aa0d995fe77b3cfcdd5b753fb9da4d",
-      "revision": 8,
-      "updatedAt": "2026-12-21T14:35:00Z",
-      "eventCount": 6
+      "sha256": "9a76c257cedeedeb368a6af72bfd5441f34c5360caa8e761a381dea07e0a6bc1",
+      "revision": 9,
+      "updatedAt": "2026-12-26T06:30:00Z",
+      "eventCount": 5
     },
     {
       "countryID": "GBR",
       "path": "GBR.json",
-      "sha256": "f4c1cede34bdace438db42c017752bc298c898f79e059057652f49f17f6f6f34",
-      "revision": 7,
-      "updatedAt": "2026-12-21T14:35:00Z",
-      "eventCount": 10
+      "sha256": "7734c45dd9d2d90352f05d8a2004670c63632ab43f10ca8b62c579e7d41a5c28",
+      "revision": 8,
+      "updatedAt": "2026-12-26T06:30:00Z",
+      "eventCount": 9
     },
     {
       "countryID": "NZL",
@@ -55,10 +55,10 @@
     {
       "countryID": "UKR",
       "path": "UKR.json",
-      "sha256": "9094bbda04c99ac709063b75b4a1b1142757e2a2562d8fd65f2b4dee3c4cf150",
-      "revision": 8,
-      "updatedAt": "2026-12-21T14:35:00Z",
-      "eventCount": 26
+      "sha256": "2b915cb806c25736d8cc455d6786af38361e5b968be22884ede830ea0e8302a0",
+      "revision": 9,
+      "updatedAt": "2026-12-26T06:30:00Z",
+      "eventCount": 23
     },
     {
       "countryID": "USA",

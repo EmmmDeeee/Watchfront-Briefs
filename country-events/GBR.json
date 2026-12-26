@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "GBR",
-  "revision": 7,
-  "generatedAt": "2026-12-21T14:35:00Z",
+  "revision": 8,
+  "generatedAt": "2026-12-26T06:30:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -574,62 +574,6 @@
         "note": "Added the PSNI's 19 December statement that the New IRA had claimed responsibility and that the three Didcot devices are part of a series of ten postal devices since 27 October.",
         "correctedAt": "2026-12-21T14:35:00Z"
       }
-    },
-    {
-      "id": "gbr-2026-11-19-bradford-councillor-stabbed",
-      "title": "Bradford Councillor Stabbed; Man Charged With Attempted Murder",
-      "summary": "Bradford councillor Ibrar Ali was stabbed on 19 November. Arfan Ali was charged with attempted murder and appeared before magistrates on 21 November. Police have not stated a motive.",
-      "location": {
-        "city": "Bradford",
-        "region": "England",
-        "country": "United Kingdom"
-      },
-      "geo": {
-        "latitude": 53.795,
-        "longitude": -1.759,
-        "precision": "city"
-      },
-      "category": "political-violence",
-      "subcategory": "attack-on-official",
-      "occurredOn": "2026-11-19",
-      "firstReportedAt": "2026-11-21",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "motive": {
-          "status": "unknown"
-        },
-        "ideology": {
-          "label": "unknown",
-          "status": "unknown"
-        },
-        "terrorism": {
-          "status": "none"
-        },
-        "reviewedAt": "2026-11-21T19:54:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "BBC News",
-          "title": "Man charged with attempted murder after Bradford councillor stabbed",
-          "url": "https://www.bbc.co.uk/news/articles/cmkgv2nlpy8ko",
-          "type": "national",
-          "publishedAt": "2026-11-21"
-        },
-        {
-          "publisher": "Sky News",
-          "title": "Man charged with attempted murder after councillor stabbed in Bradford",
-          "url": "https://news.sky.com/story/man-charged-with-attempted-murder-after-councillor-stabbed-in-bradford-13614648",
-          "type": "national",
-          "publishedAt": "2026-11-21"
-        }
-      ],
-      "status": "active",
-      "occurredUntil": "2026-11-21",
-      "publishedAt": "2026-11-21T19:54:00Z",
-      "updatedAt": "2026-11-21T19:54:00Z"
     }
   ]
 }
