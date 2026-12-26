@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "UKR",
-  "revision": 8,
-  "generatedAt": "2026-12-21T14:35:00Z",
+  "revision": 9,
+  "generatedAt": "2026-12-26T06:30:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -1393,99 +1393,6 @@
       "updatedAt": "2026-12-14T14:40:00Z"
     },
     {
-      "id": "ukr-2026-11-25-sbu-gru-agent-car-bomb-plot",
-      "title": "SBU Detains Suspected Russian Agent Over Car Bomb Plot Against Special Forces Commander",
-      "summary": "The Security Service of Ukraine (SBU) said on 25 November that it had detained a suspected agent of Russia's GRU military intelligence in Khmelnytskyi moments before he could detonate a car bomb targeting a Special Operations Forces commander. The SBU alleges the man, described as a former Ukrainian service member, monitored the officer from a rented flat on GRU orders. The claims are the SBU's and have not been tested in court.",
-      "location": {
-        "city": "Khmelnytskyi",
-        "region": "Khmelnytskyi Oblast",
-        "country": "Ukraine"
-      },
-      "geo": {
-        "latitude": 49.423,
-        "longitude": 26.987,
-        "precision": "city"
-      },
-      "category": "security-operation",
-      "subcategory": "arrests",
-      "occurredOn": "2026-11-25",
-      "firstReportedAt": "2026-11-25",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "reviewedAt": "2026-12-14T14:40:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Kyiv Independent",
-          "title": "SBU detains Russia's GRU agent accused of plotting to kill Ukrainian special forces commander",
-          "url": "https://kyivindependent.com/sbu-detains-russias-gru-agent-accused-of-plotting-to-kill-ukrainian-special-forces-commander/",
-          "type": "national",
-          "publishedAt": "2026-11-25"
-        },
-        {
-          "publisher": "NV (New Voice of Ukraine)",
-          "title": "SBU detains Russian GRU agent red-handed before car bomb attack on elite SOF commander",
-          "url": "https://english.nv.ua/nation/sbu-reported-it-prevented-murder-of-sof-officer-in-khmelnytskyi-50662407.html",
-          "type": "national",
-          "publishedAt": "2026-11-25"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-12-14T14:40:00Z",
-      "updatedAt": "2026-12-14T14:40:00Z"
-    },
-    {
-      "id": "ukr-2026-11-23-chernyshov-new-suspicion",
-      "title": "Former Deputy Prime Minister Chernyshov Faces Third Corruption Case",
-      "summary": "Ukraine's National Anti-Corruption Bureau (NABU) and the Specialised Anti-Corruption Prosecutor's Office said on 23 November that former Deputy Prime Minister Oleksiy Chernyshov had been served a new notice of suspicion. They allege he organised the embezzlement of ministry funds by keeping his personal drivers and security guards on the payroll as civil servants. It is the third corruption case against him; he has not been convicted.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Ukraine"
-      },
-      "geo": null,
-      "category": "politics",
-      "subcategory": "corruption",
-      "occurredOn": "2026-11-23",
-      "firstReportedAt": "2026-11-23",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "reviewedAt": "2026-12-14T14:40:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "The Kyiv Independent",
-          "title": "Ex-deputy prime minister charged in third corruption case in a row",
-          "url": "https://kyivindependent.com/ex-deputy-prime-minister-charged-in-third-corruption-case-in-a-row/",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "publisher": "NV (New Voice of Ukraine)",
-          "title": "Ukraine's ex-deputy PM Chernyshov faces new embezzlement allegations over 'ghost employees'",
-          "url": "https://english.nv.ua/nation/chernyshov-faces-nabu-charges-over-pay-for-personal-drivers-guards-50661713.html",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "publisher": "UNN",
-          "title": "Fictitious employment of drivers and security guards — Chernyshov notified of new suspicion",
-          "url": "https://unn.ua/en/news/fictitious-employment-of-drivers-and-security-guards-chernyshov-served-with-a-new-notice-of-suspicion",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-12-14T14:40:00Z",
-      "updatedAt": "2026-12-14T14:40:00Z"
-    },
-    {
       "id": "ukr-2026-11-22-electricity-exports-halted",
       "title": "Ukraine Halts Electricity Exports As Russian Strikes Strain Power Grid",
       "summary": "Ukraine stopped exporting electricity in late November and sharply increased imports after Russian attacks damaged its energy infrastructure, according to Energy Map data reported by Ukrainian media. Strikes forced nuclear plants to cut output because grid damage prevented them supplying consumers. Outages continued into December: on the morning of 5 December parts of six regions, including Dnipropetrovsk, Odesa and Kharkiv, were without power after Russian strikes.",
@@ -1533,84 +1440,6 @@
       "status": "active",
       "publishedAt": "2026-12-14T14:40:00Z",
       "updatedAt": "2026-12-14T14:40:00Z"
-    },
-    {
-      "id": "ukr-2026-11-22-dymer-apartment-block-strike",
-      "title": "Russian Drone Strike Collapses Apartment Block In Kyiv Region",
-      "summary": "A Russian drone struck a five-storey apartment building in Dymer, Kyiv Oblast, on 22 November, partly collapsing it. Rescuers searched the rubble for more than 24 hours, and Interior Minister Ivan Vyhivskyi said on the evening of 23 November that the search and rescue operation had been completed. Eleven people were killed, including an 11-year-old girl, and five injured people were in hospital.",
-      "location": {
-        "city": "Dymer",
-        "region": "Kyiv Oblast",
-        "country": "Ukraine"
-      },
-      "geo": {
-        "latitude": 50.784,
-        "longitude": 30.308,
-        "precision": "city"
-      },
-      "category": "armed-conflict",
-      "subcategory": "drone-strike",
-      "occurredOn": "2026-11-22",
-      "firstReportedAt": "2026-11-22",
-      "significance": "major-regional",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 6,
-        "reviewedAt": "2026-12-14T14:40:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Ukrinform",
-          "title": "Up to 15 people may be trapped under rubble of damaged building in Dymer",
-          "url": "https://www.ukrinform.net/rubric-ato/4187352-up-to-15-people-may-be-trapped-under-rubble-of-damaged-building-in-dymer.html",
-          "type": "national",
-          "publishedAt": "2026-11-22"
-        },
-        {
-          "publisher": "The Kyiv Independent",
-          "title": "'We live in fear' — Russian attack near Kyiv kills 7, leaves families waiting as rescuers search rubble",
-          "url": "https://kyivindependent.com/apartment-building-destroyed-in-kyiv-oblast-following-russian-drone-attack/",
-          "type": "national",
-          "publishedAt": "2026-11-22"
-        },
-        {
-          "publisher": "112 Ukraine",
-          "title": "Russian strike on Dymer kills 11, rescue operation ongoing",
-          "url": "https://112.ua/en/rosijskij-udar-po-dimeru-zabrav-zitta-11-ludej-ratuvalna-operacia-trivae-200021",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "publisher": "LIGA.net",
-          "title": "Emergency rescue operations completed in Dymer after Russian strike – video",
-          "url": "https://news.liga.net/en/politics/video/emergency-rescue-operations-completed-in-dymer-after-russian-strike-video",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "publisher": "Censor.net",
-          "title": "Emergency and rescue operations in Dymer have been completed: 11 people have died, including child",
-          "url": "https://censor.net/en/news/4035208/emergency-and-rescue-operations-in-dymer-have-been-completed-11-people-have-died-including-child",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "publisher": "UNN",
-          "title": "Rescue operations have been completed in Dymer following the Russian attack: the identities of two of the deceased are still being established – Ministry of Internal Affairs",
-          "url": "https://unn.ua/en/news/rescue-operations-have-been-completed-in-dymer-following-the-russian-attack-the-identities-of-two-of-the-deceased-are-still-being-established-ministry-of-internal-affairs",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        }
-      ],
-      "status": "updated",
-      "occurredUntil": "2026-11-23",
-      "publishedAt": "2026-11-23T15:47:00Z",
-      "updatedAt": "2026-12-14T14:40:00Z",
-      "correction": {
-        "note": "Final toll confirmed: rescue operation completed on 23 November with 11 dead, including a child.",
-        "correctedAt": "2026-12-14T14:40:00Z"
-      }
     }
   ]
 }

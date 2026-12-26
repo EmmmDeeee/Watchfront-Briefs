@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "FRA",
-  "revision": 8,
-  "generatedAt": "2026-12-21T14:35:00Z",
+  "revision": 9,
+  "generatedAt": "2026-12-26T06:30:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -290,64 +290,6 @@
       "status": "active",
       "publishedAt": "2026-12-14T14:40:00Z",
       "updatedAt": "2026-12-14T14:40:00Z"
-    },
-    {
-      "id": "fra-2026-11-21-sixth-weekend-protests",
-      "title": "Sixth Weekend Of Cost-Of-Living Protests Draws Smaller Crowds",
-      "summary": "Unions, student groups and gilets jaunes held a sixth consecutive Saturday of protests against the rising cost of living on 21 November. The Interior Ministry counted 82,500 demonstrators nationwide, including 21,500 in Paris, down from 106,000 a week earlier; the CGT union put turnout at 150,000. The ministry reported 144 arrests by 6 p.m. Public-sector unions have called a further nationwide strike for 1 December.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "France"
-      },
-      "geo": null,
-      "category": "protest",
-      "subcategory": "mass-protest",
-      "occurredOn": "2026-11-21",
-      "firstReportedAt": "2026-11-21",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "motive": {
-          "status": "not-applicable"
-        },
-        "ideology": {
-          "label": "not-applicable",
-          "status": "not-applicable"
-        },
-        "terrorism": {
-          "status": "none"
-        },
-        "reviewedAt": "2026-11-23T15:47:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "ICI",
-          "title": "Mobilisation du 21 novembre : 150.000 manifestants dans la rue selon les syndicats, 82.500 selon le ministère",
-          "url": "https://www.ici.fr/infos/societe/mobilisation-du-21-novembre-syndicats-jeunesse-et-gilets-jaunes-a-nouveau-dans-la-rue-une-contestation-en-baisse-3040493",
-          "type": "national",
-          "publishedAt": "2026-11-21"
-        },
-        {
-          "publisher": "franceinfo",
-          "title": "Mobilisation du 21 novembre : le ministère de l'Intérieur annonce 144 interpellations en France",
-          "url": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-21-novembre-syndicats-et-gilets-jaunes-appellent-a-manifester-pour-la-jeunesse-et-contre-la-vie-chere-pour-le-sixieme-samedi-d-affilee_8293460.html",
-          "type": "national",
-          "publishedAt": "2026-11-21"
-        },
-        {
-          "publisher": "Le Monde",
-          "title": "Une intersyndicale de la fonction publique appelle à une nouvelle journée de grève le 1er décembre",
-          "url": "https://www.lemonde.fr/politique/article/2026/11/20/une-intersyndicale-de-la-fonction-publique-appelle-a-une-nouvelle-journee-de-greve-le-1-decembre_6813641_823448.html",
-          "type": "national",
-          "publishedAt": "2026-11-20"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-11-23T15:47:00Z",
-      "updatedAt": "2026-11-23T15:47:00Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "countryID": "DEU",
-  "revision": 8,
-  "generatedAt": "2026-12-21T14:35:00Z",
+  "revision": 9,
+  "generatedAt": "2026-12-26T06:30:00Z",
   "windowDays": 30,
   "events": [
     {
@@ -598,125 +598,6 @@
       "status": "active",
       "publishedAt": "2026-12-14T14:40:00Z",
       "updatedAt": "2026-12-14T14:40:00Z"
-    },
-    {
-      "id": "deu-2026-11-25-terror-18-arrests",
-      "title": "Federal Prosecutors Arrest Three Teenagers Over Alleged Far-Right Terror Group",
-      "summary": "Germany's Federal Prosecutor had three suspects aged 14 and 15 arrested on 25 November in Teltow-Fläming (Brandenburg), Helmstedt district (Lower Saxony) and Itzehoe (Schleswig-Holstein) on suspicion of membership in a far-right terrorist organisation. Prosecutors say the group grew out of a rapidly radicalising online group called \"Terror 18\" and that an arson attack on a refugee home in Winsen, Lower Saxony, planned for late October was prevented by police. The teenagers were later released subject to conditions.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "terrorism",
-      "subcategory": "arrests",
-      "occurredOn": "2026-11-25",
-      "firstReportedAt": "2026-11-25",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 3,
-        "motive": {
-          "status": "attributed",
-          "attributedTo": "Federal Prosecutor (Generalbundesanwalt)"
-        },
-        "ideology": {
-          "label": "far-right",
-          "status": "attributed",
-          "attributedTo": "Federal Prosecutor (Generalbundesanwalt)"
-        },
-        "terrorism": {
-          "status": "investigated-as",
-          "authority": "Federal Prosecutor (Generalbundesanwalt)"
-        },
-        "reviewedAt": "2026-12-14T14:40:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "evangelisch.de (epd)",
-          "title": "Ermittlungen gegen mutmaßliche Mitglieder rechtsextremer Terrorgruppe",
-          "url": "https://www.evangelisch.de/inhalte/261392/25-11-2026/ermittlungen-gegen-mutmassliche-mitglieder-rechtsextremer-terrorgruppe",
-          "type": "national",
-          "publishedAt": "2026-11-25"
-        },
-        {
-          "publisher": "Jüdische Allgemeine (dpa)",
-          "title": "Razzia bei rechter Terrorgruppe: Jugendliche festgenommen",
-          "url": "https://www.juedische-allgemeine.de/politik/razzia-bei-rechter-terrorgruppe-jugendliche-festgenommen/",
-          "type": "national",
-          "publishedAt": "2026-11-25"
-        },
-        {
-          "publisher": "ZDFheute",
-          "title": "Bundesweite Durchsuchungen bei Neonazi-Gruppe \"Terror 18\"",
-          "url": "https://zdfheute.de/panorama/kriminalitaet/neonazi-terror-18-durchsuchungen-polizei-bka-100.html",
-          "type": "national",
-          "publishedAt": "2026-11-25"
-        },
-        {
-          "publisher": "Stuttgarter Zeitung (dpa)",
-          "title": "Nach Razzia und Festnahme: Mutmaßliche junge Rechtsextremisten vorläufig wieder frei",
-          "url": "https://www.stuttgarter-zeitung.de/panorama/bundesgerichtshof-in-karlsruhe-nach-razzia-und-festnahme-mutmassliche-junge-rechtsextremisten-vorlaeufig-wieder-frei-79783610.html",
-          "type": "national",
-          "publishedAt": "2026-11-26"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-12-14T14:40:00Z",
-      "updatedAt": "2026-12-14T14:40:00Z"
-    },
-    {
-      "id": "deu-2026-11-23-school-bomb-threats",
-      "title": "Emailed Bomb Threats Disrupt Hundreds Of Schools Across Germany",
-      "summary": "Schools in several German states received largely identical bomb threats by email on 23 November, prompting searches, evacuations and some cancelled lessons. Freiburg police said more than 450 schools in Baden-Württemberg alone were targeted, and other states including Saxony, Thuringia and Schleswig-Holstein were also affected; reported national totals vary widely. Police said there was no concrete danger, and investigators have not identified the sender.",
-      "location": {
-        "city": null,
-        "region": null,
-        "country": "Germany"
-      },
-      "geo": null,
-      "category": "security-operation",
-      "subcategory": "emergency-measures",
-      "occurredOn": "2026-11-23",
-      "firstReportedAt": "2026-11-23",
-      "significance": "national",
-      "verification": {
-        "eventConfirmed": true,
-        "independentSources": 2,
-        "motive": {
-          "status": "unknown"
-        },
-        "ideology": {
-          "label": "unknown",
-          "status": "unknown"
-        },
-        "terrorism": {
-          "status": "none"
-        },
-        "reviewedAt": "2026-12-21T14:35:00Z"
-      },
-      "primarySource": 0,
-      "sources": [
-        {
-          "publisher": "Volksstimme (dpa)",
-          "title": "Bombendrohung per Massenmail: Schulen bundesweit betroffen",
-          "url": "https://www.volksstimme.de/panorama/bombendrohung-per-massenmail-schulen-bundesweit-betroffen-4361139",
-          "type": "local",
-          "publishedAt": "2026-11-23"
-        },
-        {
-          "publisher": "News4teachers",
-          "title": "Bundesweite Welle von Bombendrohungen: Hunderte Schulen betroffen – Polizei gibt Entwarnung",
-          "url": "https://www.news4teachers.de/2026/11/bundesweite-welle-von-bombendrohungen-hunderte-schulen-betroffen-polizei-gibt-entwarnung/?amp=1",
-          "type": "national",
-          "publishedAt": "2026-11-23"
-        }
-      ],
-      "status": "active",
-      "publishedAt": "2026-12-14T14:40:00Z",
-      "updatedAt": "2026-12-21T14:35:00Z"
     }
   ]
 }
